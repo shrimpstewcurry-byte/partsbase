@@ -1,4 +1,4 @@
-PartsBase 493件（円） 同期 2026-12-10T23:54:59+00:00
+PartsBase 492件（円） 同期 2026-12-10T23:55:27+00:00
 Palit GeForce GTX 1050 Ti StormX 4GB（末尾7755）｜5500｜ハードオフ 吉川店
 GeForce GTX 1060 6GB｜7700｜ハードオフ 葛飾水元店
 ZOTAC GeForce GTX 1060 6GB｜8800｜ハードオフ 越谷草加バイパス店
@@ -423,7 +423,6 @@ ZOTAC GTX 1060 6GB｜9900｜ハードオフ（支店未確認）
 Diginnos · Core i5-6500 / GTX 750 Ti｜10000｜ジモティー 越谷市大道
 白色コンパクトPCケース ＋ 玄人志向 KRPW-L5-600W/80+（セット）｜2880｜ジモティー 江戸川区西葛西
 Seasonic FOCUS 650W Gold ＋ G-GEAR PCケース（セット）｜3000｜ジモティー 松戸市金ケ作
-Ryzen 5 1600 + ASUS PRIME B450M-K + DDR4 16GB + NVMe 128GB｜17800｜メルカリ
 Seasonic SSR-550FM 550W Gold｜6600｜ハードオフ 葛飾水元店
 ドスパラセレクト 850W-GOLD-ATX31-BK｜9900｜ハードオフ 葛飾水元店
 Elgato Stream Deck +｜24200｜ハードオフ 葛飾水元店
