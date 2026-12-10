@@ -1,4 +1,4 @@
-PartsBase 489件（円） 同期 2026-12-10T07:09:01+00:00
+PartsBase 490件（円） 同期 2026-12-10T07:11:41+00:00
 Palit GeForce GTX 1050 Ti StormX 4GB（末尾7755）｜5500｜ハードオフ 吉川店
 GeForce GTX 1060 6GB｜7700｜ハードオフ 葛飾水元店
 ZOTAC GeForce GTX 1060 6GB｜8800｜ハードオフ 越谷草加バイパス店
@@ -420,6 +420,7 @@ Western Digital WD Blue HDD 500GB · 奥の中央右｜2200｜ハードオフ �
 Western Digital WD Blue WD10JPVX · HDD 1TB（8,597時間）｜3300｜ハードオフ 吉川店
 Core i5-10400F / RTX 2060 SUPER｜59400｜ハードオフ 草加店
 ZOTAC GTX 1060 6GB｜9900｜ハードオフ（支店未確認）
+Ryzen 5 1600 + ASUS PRIME B450M-K + DDR4 16GB + NVMe 128GB｜17800｜メルカリ
 Seasonic SSR-550FM 550W Gold｜6600｜ハードオフ 葛飾水元店
 ドスパラセレクト 850W-GOLD-ATX31-BK｜9900｜ハードオフ 葛飾水元店
 Elgato Stream Deck +｜24200｜ハードオフ 葛飾水元店
