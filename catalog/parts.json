@@ -22378,13 +22378,13 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "使用傷あり（出品者説明）",
-      "memo": "CPU純正クーラー付き、DDR4-2666 16GB×1、Silicon Power A60 NVMe SSD 128GB。出品者によるBIOS起動確認済み、OSなし。I/Oパネル付属は未確認。セット販売のみ。送料込み。検索取得時点の購入可能表示、現時点の在庫は要再確認。",
+      "memo": "CPU純正クーラー付き、DDR4-2666 16GB×1、Silicon Power A60 NVMe SSD 128GB。出品者によるBIOS起動確認済み、OSなし。I/Oパネル付属は未確認。セット販売のみ。送料込み。メルカリで売り切れを確認。価格比較用に記録を保持。",
       "need": "ケース・電源・GPU・OS等",
       "support": "CPU換装時はBIOS対応要確認",
       "perf": "未判定",
       "fps": "",
       "cool": true,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -22393,25 +22393,25 @@
         }
       ],
       "demo": false,
-      "revision": 0,
+      "revision": 1,
       "category": "CPU＋マザーセット",
       "socket": "AM4",
       "memory": "DDR4",
       "specs": "Ryzen 5 1600 / ASUS PRIME B450M-K / DDR4-2666 16GB×1 / NVMe 128GB / 純正CPUクーラー",
-      "stockStatus": "販売中表示（検索取得時点・要再確認）",
+      "stockStatus": "売り切れ",
       "compatibility": {
         "socket": "AM4",
         "memory": "DDR4",
         "bios": "BIOS起動確認済（出品者申告）",
         "support": "CPU換装時はBIOS対応要確認",
         "upgrade": "未確認",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m97288791097",
-      "checkedAt": "2026-12-10",
+      "checkedAt": "2026-12-11",
       "source": "mercari",
       "listingId": "m97288791097",
-      "listingStatus": "販売中表示・最新在庫未確認"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "jimoty-1olv5h",
