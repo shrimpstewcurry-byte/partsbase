@@ -1,5 +1,5 @@
 {
-  "count": 491,
+  "count": 492,
   "currency": "JPY",
   "parts": [
     {
@@ -22461,6 +22461,55 @@
       "listingId": "1olv5h",
       "listingStatus": "取引可能（2026-12-10夜確認）",
       "url": "https://jmty.jp/s/saitama/sale-pcp/article-1olv5h"
+    },
+    {
+      "id": "jimoty-1sspof",
+      "name": "Seasonic FOCUS 650W Gold ＋ G-GEAR PCケース（セット）",
+      "cat": 5,
+      "store": "ジモティー 松戸市金ケ作",
+      "price": 3000,
+      "ship": 0,
+      "travel": 0,
+      "state": "動作品（出品者申告）",
+      "own": "未確保",
+      "bios": "未確認",
+      "upgrade": "未確認",
+      "warranty": "返品・返金不可（出品者説明）",
+      "damage": "中古使用に伴う傷・汚れ・経年劣化の可能性（出品者説明）",
+      "memo": "2026-11-16 18:16:32投稿。Seasonic FOCUS 650W 80PLUS Gold電源、G-GEARケース（CD-ROM付き）のセット価格3,000円。画像からSSR-650FMと推定、型番は要確認。動作確認済み（出品者申告）。電源元箱なし、コードバッグあり。純正モジュラーケーブルの種類・本数、ケース型番・対応規格、使用年数、取引可能かは未確認。セット価格の重複計上防止のため電源カテゴリに1件登録。",
+      "need": "純正PCIe・SATA電源ケーブル付属、ケース規格を確認",
+      "support": "ATX電源（推定型番SSR-650FM）、ケース規格未確認",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-11",
+          "price": 3000
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "電源",
+      "socket": "未確認",
+      "memory": "未確認",
+      "specs": "Seasonic FOCUS 650W 80PLUS Gold（SSR-650FM推定） / G-GEAR PCケース / CD-ROM付き / コードバッグあり",
+      "stockStatus": "出品画面確認（2026-12-11・取引可否未確認）",
+      "compatibility": {
+        "socket": "未確認",
+        "memory": "未確認",
+        "bios": "未確認",
+        "support": "ATX電源（推定）、ケース規格・付属ケーブル未確認",
+        "upgrade": "未確認",
+        "buildExcluded": false
+      },
+      "url": "https://jmty.jp/s/chiba/sale-pcp/article-1sspof",
+      "checkedAt": "2026-12-11",
+      "source": "jimoty",
+      "listingId": "1sspof",
+      "listingStatus": "出品画面確認・取引可否未確認"
     }
   ]
 }
