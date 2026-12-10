@@ -1,5 +1,5 @@
 {
-  "count": 492,
+  "count": 493,
   "currency": "JPY",
   "parts": [
     {
@@ -22509,6 +22509,55 @@
       "checkedAt": "2026-12-11",
       "source": "jimoty",
       "listingId": "1sspof",
+      "listingStatus": "出品画面確認・取引可否未確認"
+    },
+    {
+      "id": "jimoty-1s6k9j",
+      "name": "白色コンパクトPCケース ＋ 玄人志向 KRPW-L5-600W/80+（セット）",
+      "cat": 6,
+      "store": "ジモティー 江戸川区西葛西",
+      "price": 2880,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古（動作未確認）",
+      "own": "未確保",
+      "bios": "未確認",
+      "upgrade": "未確認",
+      "warranty": "未確認",
+      "damage": "出品者申告では非常に綺麗。現物未確認。",
+      "memo": "2026-11-14 09:29:19投稿。白色コンパクトPCケース、光るファン（写真で前面3基確認）、玄人志向600W電源付き。外寸約410×330×185mm（寸法順は出品者記載のまま）。出品者は半年前にGPUとケースを買い替え、不要になったと説明。写真の電源型番はKRPW-L5-600W/80+と読める。初代は2015年7月発売、80PLUS Standard、PCIe 6+2ピン×1、6ピン×1（メーカー仕様）。個体の製造年・使用期間、リビジョン、通電動作、ケース型番・対応マザーボード・GPU長・クーラー高、取引可否は未確認。セット価格重複防止のためケースカテゴリに1件登録。",
+      "need": "ケース対応規格・各クリアランス・電源使用年数と動作・ファン動作確認",
+      "support": "ケース規格未確認、ATX電源、PCIe 6+2ピン×1／6ピン×1（初代型番の公称仕様）",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-11",
+          "price": 2880
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "ケース",
+      "socket": "未確認",
+      "memory": "未確認",
+      "specs": "白色ケース 約410×330×185mm / 発光ファン（前面3基を写真で確認） / 玄人志向 KRPW-L5-600W/80+ 600W 80PLUS Standard（写真型番・メーカー仕様）",
+      "stockStatus": "出品画面確認（2026-12-11・取引可否未確認）",
+      "compatibility": {
+        "socket": "未確認",
+        "memory": "未確認",
+        "bios": "未確認",
+        "support": "ケース対応規格・クリアランス未確認",
+        "upgrade": "未確認",
+        "buildExcluded": false
+      },
+      "url": "https://jmty.jp/s/tokyo/sale-pcp/article-1s6k9j",
+      "checkedAt": "2026-12-11",
+      "source": "jimoty",
+      "listingId": "1s6k9j",
       "listingStatus": "出品画面確認・取引可否未確認"
     }
   ]
