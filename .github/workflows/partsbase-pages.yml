@@ -44,9 +44,11 @@ jobs:
           if len({p['id'] for p in rows}) != len(rows) or any(not p['name'] or 'price' not in p for p in rows):
               raise ValueError('Incomplete product data')
 
+          # Keep sold, hidden records in the authoritative catalog for price history only.
+          rows = [p for p in rows if not (p.get('excluded') is True and p.get('listingStatus') == '売り切れ')]
           root = Path('public')
           root.mkdir(exist_ok=True)
-          (root / 'parts.json').write_bytes(Path('snapshot.json').read_bytes())
+          (root / 'parts.json').write_text(json.dumps({**data, 'count': len(rows), 'parts': rows}, ensure_ascii=False) + '\n', encoding='utf-8')
           at = datetime.now(timezone.utc).isoformat(timespec='seconds')
           metadata = {'last_sync_utc':at,'count':len(rows),'currency':'JPY','source':'github:catalog/parts.json',
                       'sha256':hashlib.sha256(Path('snapshot.json').read_bytes()).hexdigest()}
@@ -127,7 +129,7 @@ jobs:
             echo "Newer catalog exists; skip stale summaries."
             exit 0
           fi
-          if test -f catalog/parts.csv && test -f catalog/prices.txt && test -f catalog/status.json && python -c 'import json,sys; d=json.load(open("catalog/status.json")); sys.exit(0 if d.get("source") == "github:catalog/parts.json" and d.get("sha256") == sys.argv[1] else 1)' "$actual"; then
+          if test -f catalog/parts.csv && test -f catalog/prices.txt && test -f catalog/status.json && python -c 'import json,sys; d=json.load(open("catalog/status.json")); sys.exit(0 if d.get("source") == "github:catalog/parts.json" and d.get("sha256") == sys.argv[1] and d.get("count") == json.load(open("incoming-catalog/status.json")).get("count") else 1)' "$actual"; then
             echo "Summaries already current."
             exit 0
           fi
