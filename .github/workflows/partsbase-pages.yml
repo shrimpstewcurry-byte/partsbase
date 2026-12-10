@@ -5,6 +5,10 @@
 name: PartsBase public catalog
 on:
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/partsbase-pages.yml'
   schedule:
     - cron: '17 * * * *'
 permissions: {}
@@ -83,6 +87,52 @@ jobs:
         with:
           path: public
           retention-days: 1
+      - name: Upload repository catalog
+        uses: actions/upload-artifact@v4
+        with:
+          name: repository-catalog
+          path: |
+            public/parts.json
+            public/parts.csv
+            public/prices.txt
+            public/status.json
+          if-no-files-found: error
+          retention-days: 1
+  sync_repository:
+    needs: collect
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+      - uses: actions/download-artifact@v4
+        with:
+          name: repository-catalog
+          path: incoming-catalog
+      - name: Commit public catalog to repository
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p catalog
+          if cmp -s incoming-catalog/parts.json catalog/parts.json && test -f catalog/parts.csv && test -f catalog/prices.txt && test -f catalog/status.json; then
+            echo "Catalog unchanged; no commit necessary."
+            exit 0
+          fi
+          for file in parts.json parts.csv prices.txt status.json; do
+            cp "incoming-catalog/$file" "catalog/$file"
+          done
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- catalog/parts.json catalog/parts.csv catalog/prices.txt catalog/status.json
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit -m "Sync public PartsBase catalog"
+          git push origin "HEAD:$GITHUB_REF_NAME"
   publish:
     needs: collect
     runs-on: ubuntu-latest
