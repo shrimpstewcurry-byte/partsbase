@@ -1,7 +1,6 @@
-# PartsBaseの公開価格をGitHub Pagesにも掲載するための任意の設定です。
-# 専用の公開リポジトリで Settings > Pages > Source を GitHub Actions に設定し、
-# このファイルを .github/workflows/partsbase-pages.yml に置いて手動実行してください。
-# 公開商品だけを毎時取得します。取得・検証が失敗したときは直前の公開版を維持します。
+# GitHub is the authoritative public catalog. Edit catalog/parts.json to add or update products.
+# Pages and repository summaries are generated from that file; the original site is not required.
+# Never overwrite the authoritative catalog from generated artifacts.
 name: PartsBase public catalog
 on:
   workflow_dispatch:
@@ -9,6 +8,7 @@ on:
     branches: [main]
     paths:
       - '.github/workflows/partsbase-pages.yml'
+      - 'catalog/parts.json'
   schedule:
     - cron: '17 * * * *'
 permissions: {}
@@ -23,9 +23,12 @@ jobs:
     permissions:
       contents: read
     steps:
-      - name: Fetch the public product snapshot
-        run: |
-          curl --fail --silent --show-error --compressed --max-time 45 --retry 3 --retry-all-errors --retry-max-time 120 https://am4-parts-workbench.captivatingfort.chatgpt.site/parts.json -o snapshot.json
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.event.repository.default_branch }}
+          persist-credentials: false
+      - name: Read authoritative repository catalog
+        run: cp catalog/parts.json snapshot.json
       - name: Generate public pages
         shell: python
         run: |
@@ -45,7 +48,7 @@ jobs:
           root.mkdir(exist_ok=True)
           (root / 'parts.json').write_bytes(Path('snapshot.json').read_bytes())
           at = datetime.now(timezone.utc).isoformat(timespec='seconds')
-          metadata = {'last_sync_utc':at,'count':len(rows),'currency':'JPY',
+          metadata = {'last_sync_utc':at,'count':len(rows),'currency':'JPY','source':'github:catalog/parts.json',
                       'sha256':hashlib.sha256(Path('snapshot.json').read_bytes()).hexdigest()}
           (root / 'status.json').write_text(json.dumps(metadata)+'\n',encoding='utf-8')
           fields = ['id','name','price','store','category','specs','stockStatus','memo','url','checkedAt']
@@ -82,7 +85,7 @@ jobs:
           (root / 'index.html').write_text(document('PartsBase 公開商品 '+str(len(rows))+'件',menu+'<p>'+' · '.join(links)+'</p>'),encoding='utf-8')
       - name: Record collection failure
         if: failure()
-        run: echo "取得または検証に失敗しました。直前の公開版を維持します。詳細はこの実行ログを確認してください。" >> "$GITHUB_STEP_SUMMARY"
+        run: echo "リポジトリの商品データの読み取りまたは検証に失敗しました。直前の公開版を維持します。詳細はこの実行ログを確認してください。" >> "$GITHUB_STEP_SUMMARY"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: public
@@ -92,7 +95,6 @@ jobs:
         with:
           name: repository-catalog
           path: |
-            public/parts.json
             public/parts.csv
             public/prices.txt
             public/status.json
@@ -117,21 +119,28 @@ jobs:
         shell: bash
         run: |
           set -euo pipefail
-          mkdir -p catalog
-          if cmp -s incoming-catalog/parts.json catalog/parts.json && test -f catalog/parts.csv && test -f catalog/prices.txt && test -f catalog/status.json; then
-            echo "Catalog unchanged; no commit necessary."
+          # Compare the artifact's input hash to the current canonical data.
+          # If a newer edit arrived, its own workflow will regenerate the summaries.
+          expected=$(python -c 'import json; print(json.load(open("incoming-catalog/status.json"))["sha256"])')
+          actual=$(sha256sum catalog/parts.json | cut -d ' ' -f 1)
+          if [ "$expected" != "$actual" ]; then
+            echo "Newer catalog exists; skip stale summaries."
             exit 0
           fi
-          for file in parts.json parts.csv prices.txt status.json; do
+          if test -f catalog/parts.csv && test -f catalog/prices.txt && test -f catalog/status.json && python -c 'import json,sys; d=json.load(open("catalog/status.json")); sys.exit(0 if d.get("source") == "github:catalog/parts.json" and d.get("sha256") == sys.argv[1] else 1)' "$actual"; then
+            echo "Summaries already current."
+            exit 0
+          fi
+          for file in parts.csv prices.txt status.json; do
             cp "incoming-catalog/$file" "catalog/$file"
           done
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -- catalog/parts.json catalog/parts.csv catalog/prices.txt catalog/status.json
+          git add -- catalog/parts.csv catalog/prices.txt catalog/status.json
           if git diff --cached --quiet; then
             exit 0
           fi
-          git commit -m "Sync public PartsBase catalog"
+          git commit -m "Regenerate PartsBase catalog summaries"
           git push origin "HEAD:$GITHUB_REF_NAME"
   publish:
     needs: collect
