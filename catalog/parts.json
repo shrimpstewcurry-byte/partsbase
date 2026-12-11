@@ -6454,7 +6454,7 @@
       "photo": 2001,
       "socket": "AM4",
       "memory": "未確認",
-      "revision": 0,
+      "revision": 1,
       "category": "CPU",
       "specs": "AMD Ryzen 5 2600X / AM4 / 未確認 / 店頭写真 IMG_2001。2018年。ガイド・ファン・化粧箱付き。 商品番号2014070000106803。",
       "stockStatus": "店頭在庫未確認",
@@ -6465,7 +6465,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "wishlist": true
     },
     {
       "id": "find-yoshikawa-parts-20261201-2014070000105552",
