@@ -1,5 +1,5 @@
 {
-  "count": 507,
+  "count": 509,
   "currency": "JPY",
   "parts": [
     {
@@ -23252,6 +23252,98 @@
         "buildExcluded": false
       },
       "specs": "G.SKILL F4-3600C19D-16GSXWB DDR4-3600 16GB（8GB×2） / DDR4 / 店頭写真 IMG_2307。PC4-28800、DDR4-3600、CL19-20-20-40、1.35V、Intel XMP 2.0対応、3か月保証。リユース品。製造番号19353759154。"
+    },
+    {
+      "id": "find-sezaki-20261211-gskill-f4-3200c16d-16gis",
+      "name": "G.SKILL AEGIS F4-3200C16D-16GIS DDR4-3200 8GB×2",
+      "cat": 3,
+      "store": "ハードオフ 草加瀬崎店",
+      "price": 8800,
+      "ship": 0,
+      "travel": 0,
+      "state": "未確認",
+      "own": "未確保",
+      "bios": "未確認",
+      "upgrade": "未確認",
+      "warranty": "10日間返金保証",
+      "damage": "",
+      "memo": "店頭写真 IMG_2314。DDR4-3200、16GB（8GB×2）、CL16-18-18-38、1.35V、Intel XMP 2.0 Ready。ラベル2020年8月。10日間返金保証。",
+      "need": "",
+      "support": "",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-11",
+          "price": 8800
+        }
+      ],
+      "demo": false,
+      "photo": 2314,
+      "socket": "未確認",
+      "memory": "DDR4",
+      "revision": 0,
+      "category": "メモリ",
+      "stockStatus": "店頭写真確認（2026-12-11）",
+      "checkedAt": "2026-12-11",
+      "compatibility": {
+        "socket": "未確認",
+        "memory": "DDR4",
+        "bios": "未確認",
+        "support": "",
+        "upgrade": "未確認",
+        "buildExcluded": false
+      },
+      "specs": "G.SKILL AEGIS F4-3200C16D-16GIS DDR4-3200 8GB×2 / DDR4 / 店頭写真 IMG_2314。DDR4-3200、16GB（8GB×2）、CL16-18-18-38、1.35V、Intel XMP 2.0 Ready。ラベル2020年8月。10日間返金保証。"
+    },
+    {
+      "id": "find-sezaki-20261211-xpg-ax4u32008g16a-dw50",
+      "name": "ADATA XPG AX4U32008G16A-DW50 DDR4-3200 8GB×1",
+      "cat": 3,
+      "store": "ハードオフ 草加瀬崎店",
+      "price": 4400,
+      "ship": 0,
+      "travel": 0,
+      "state": "未確認",
+      "own": "未確保",
+      "bios": "未確認",
+      "upgrade": "未確認",
+      "warranty": "10日間返金保証",
+      "damage": "",
+      "memo": "店頭写真 IMG_2319。DDR4-3200、8GB×1、CL16-20-20、1.35V。白色ヒートスプレッダ。10日間返金保証。",
+      "need": "",
+      "support": "",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-11",
+          "price": 4400
+        }
+      ],
+      "demo": false,
+      "photo": 2319,
+      "socket": "未確認",
+      "memory": "DDR4",
+      "revision": 0,
+      "category": "メモリ",
+      "stockStatus": "店頭写真確認（2026-12-11）",
+      "checkedAt": "2026-12-11",
+      "compatibility": {
+        "socket": "未確認",
+        "memory": "DDR4",
+        "bios": "未確認",
+        "support": "",
+        "upgrade": "未確認",
+        "buildExcluded": false
+      },
+      "specs": "ADATA XPG AX4U32008G16A-DW50 DDR4-3200 8GB×1 / DDR4 / 店頭写真 IMG_2319。DDR4-3200、8GB×1、CL16-20-20、1.35V。白色ヒートスプレッダ。10日間返金保証。"
     }
   ]
 }
