@@ -1,5 +1,5 @@
 {
-  "count": 509,
+  "count": 511,
   "currency": "JPY",
   "parts": [
     {
@@ -2024,18 +2024,18 @@
       "ship": 0,
       "travel": 0,
       "state": "未確認",
-      "own": "未確保",
+      "own": "購入済み",
       "bios": "未確認",
       "upgrade": "未確認",
       "warranty": "3か月保証",
       "damage": "",
-      "memo": "PC4-3200AA-UA2-11",
+      "memo": "PC4-3200AA-UA2-11。2026-12-11 購入済み。",
       "need": "",
       "support": "",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -2048,18 +2048,21 @@
       "photo": 2177,
       "socket": "未確認",
       "memory": "DDR4",
-      "revision": 0,
+      "revision": 1,
       "category": "メモリ",
       "specs": "SK hynix DDR4-3200 8GB×2 / 未確認 / DDR4 / PC4-3200AA-UA2-11",
-      "stockStatus": "店頭在庫未確認",
+      "stockStatus": "売り切れ（購入済み）",
       "compatibility": {
         "socket": "未確認",
         "memory": "DDR4",
         "bios": "未確認",
         "support": "",
         "upgrade": "未確認",
-        "buildExcluded": false
-      }
+        "buildExcluded": true
+      },
+      "listingStatus": "売り切れ",
+      "checkedAt": "2026-12-11",
+      "wishlist": false
     },
     {
       "id": "mizumoto-2177-27",
@@ -3820,7 +3823,7 @@
       "photo": 2012,
       "socket": "未確認",
       "memory": "未確認",
-      "revision": 0,
+      "revision": 1,
       "category": "GPU",
       "specs": "Palit GeForce GTX 1070 Ti Dual 8GB / 未確認 / 未確認 / 店頭写真 IMG_2012。GDDR5 8GB、256bit。補助電源8ピン×1。DVI×1、HDMI×1、DisplayPort×3。箱・ガイド・ドライバーディスク付き。値札に動作確認済みと記載。 商品番号2014070000109236。",
       "stockStatus": "店頭在庫未確認",
@@ -3831,7 +3834,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "wishlist": true
     },
     {
       "id": "find-yoshikawa-components-20261201-2014070000109202",
@@ -9100,7 +9104,7 @@
       "photo": 1978,
       "socket": "LGA1151 第8・9世代",
       "memory": "未確認",
-      "revision": 0,
+      "revision": 1,
       "category": "中古完成品",
       "specs": "HP OMEN Obelisk · Core i7-9700K / RTX 2070 SUPER / LGA1151 第8・9世代 / 未確認 / 店頭写真 IMG_1978。型番7KL63AA#ABJ。2020年。750W電源。電源ケーブルはケース内に付属。 商品番号2011460000108756。",
       "stockStatus": "店頭在庫未確認",
@@ -9111,7 +9115,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "wishlist": true
     },
     {
       "id": "find-hanada-20261201-2011460000109010",
@@ -23285,7 +23290,7 @@
       "photo": 2314,
       "socket": "未確認",
       "memory": "DDR4",
-      "revision": 0,
+      "revision": 1,
       "category": "メモリ",
       "stockStatus": "店頭写真確認（2026-12-11）",
       "checkedAt": "2026-12-11",
@@ -23297,7 +23302,8 @@
         "upgrade": "未確認",
         "buildExcluded": false
       },
-      "specs": "G.SKILL AEGIS F4-3200C16D-16GIS DDR4-3200 8GB×2 / DDR4 / 店頭写真 IMG_2314。DDR4-3200、16GB（8GB×2）、CL16-18-18-38、1.35V、Intel XMP 2.0 Ready。ラベル2020年8月。10日間返金保証。"
+      "specs": "G.SKILL AEGIS F4-3200C16D-16GIS DDR4-3200 8GB×2 / DDR4 / 店頭写真 IMG_2314。DDR4-3200、16GB（8GB×2）、CL16-18-18-38、1.35V、Intel XMP 2.0 Ready。ラベル2020年8月。10日間返金保証。",
+      "wishlist": true
     },
     {
       "id": "find-sezaki-20261211-xpg-ax4u32008g16a-dw50",
@@ -23344,6 +23350,100 @@
         "buildExcluded": false
       },
       "specs": "ADATA XPG AX4U32008G16A-DW50 DDR4-3200 8GB×1 / DDR4 / 店頭写真 IMG_2319。DDR4-3200、8GB×1、CL16-20-20、1.35V。白色ヒートスプレッダ。10日間返金保証。"
+    },
+    {
+      "ship": 0,
+      "travel": 0,
+      "own": "購入済み",
+      "upgrade": "未確認",
+      "warranty": "未確認",
+      "damage": "",
+      "need": "",
+      "support": "",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-11",
+          "price": 27500
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "id": "purchased-20261211-galleria-i7-7700-gtx1070",
+      "name": "GALLERIA · Core i7-7700 / GTX 1070",
+      "cat": 8,
+      "category": "中古完成品",
+      "store": "ハードオフ（支店未確認）",
+      "price": 27500,
+      "state": "ジャンク",
+      "socket": "LGA1151 第6・7世代",
+      "memory": "DDR4",
+      "specs": "Core i7-7700 / GTX 1070 / DDR4 16GB / HDD 1TB / 電源500W",
+      "memo": "2026-12-11 購入済み。購入店舗の支店名は未確認。",
+      "bios": "OS起動確認済み",
+      "excluded": true,
+      "listingStatus": "売り切れ",
+      "stockStatus": "売り切れ（購入済み）",
+      "checkedAt": "2026-12-11",
+      "wishlist": false,
+      "compatibility": {
+        "socket": "LGA1151 第6・7世代",
+        "memory": "DDR4",
+        "bios": "OS起動確認済み",
+        "support": "",
+        "upgrade": "未確認",
+        "buildExcluded": true
+      }
+    },
+    {
+      "ship": 0,
+      "travel": 0,
+      "own": "購入済み",
+      "upgrade": "未確認",
+      "warranty": "未確認",
+      "damage": "",
+      "need": "",
+      "support": "",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-11",
+          "price": 22000
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "id": "purchased-20261211-sezaki-5600x-mb",
+      "name": "AMD Ryzen 5 5600X ＋ マザーボード",
+      "cat": 9,
+      "category": "CPU＋マザーセット",
+      "store": "ハードオフ 草加瀬崎店",
+      "price": 22000,
+      "state": "中古",
+      "socket": "AM4",
+      "memory": "DDR4",
+      "specs": "Ryzen 5 5600X / AM4 / DDR4 / マザーボード型番未確認",
+      "memo": "2026-12-11 購入済み。マザーボードの型番・動作状況は未確認。",
+      "bios": "未確認",
+      "excluded": true,
+      "listingStatus": "売り切れ",
+      "stockStatus": "売り切れ（購入済み）",
+      "checkedAt": "2026-12-11",
+      "wishlist": false,
+      "compatibility": {
+        "socket": "AM4",
+        "memory": "DDR4",
+        "bios": "未確認",
+        "support": "",
+        "upgrade": "未確認",
+        "buildExcluded": true
+      }
     }
   ]
 }
