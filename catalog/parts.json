@@ -1,5 +1,5 @@
 {
-  "count": 494,
+  "count": 506,
   "currency": "JPY",
   "parts": [
     {
@@ -9262,7 +9262,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_1981。同じキットがIMG_1983・IMG_1984にも写る。",
+      "memo": "店頭写真 IMG_1981。同じキットがIMG_1983・IMG_1984にも写る。 2026-12-11再確認（IMG_2304）：同製品が棚にあることを再確認。今回の写真では価格札が隠れているため、価格は12月1日の記録を維持。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -9277,13 +9277,13 @@
         }
       ],
       "demo": false,
-      "photo": 1981,
+      "photo": 2304,
       "socket": "未確認",
       "memory": "DDR5",
-      "revision": 0,
+      "revision": 1,
       "category": "メモリ",
-      "specs": "ADATA DDR5-4800 16GB（8GB×2） / 未確認 / DDR5 / 店頭写真 IMG_1981。同じキットがIMG_1983・IMG_1984にも写る。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "ADATA DDR5-4800 16GB（8GB×2） / 未確認 / DDR5 / 店頭写真 IMG_1981。同じキットがIMG_1983・IMG_1984にも写る。 2026-12-11再確認（IMG_2304）：同製品が棚にあることを再確認。今回の写真では価格札が隠れているため、価格は12月1日の記録を維持。",
+      "stockStatus": "店頭写真確認（2026-12-11）",
       "compatibility": {
         "socket": "未確認",
         "memory": "DDR5",
@@ -9291,7 +9291,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-11"
     },
     {
       "id": "find-hanada-20261201-hdd-2750",
@@ -9350,9 +9351,9 @@
       "own": "未確保",
       "bios": "未確認",
       "upgrade": "未確認",
-      "warranty": "初期不良10日間返金",
+      "warranty": "初期不良10日間返金保証",
       "damage": "",
-      "memo": "店頭写真 IMG_1983。棚札の1枚あたり価格。個別の型番・形状は未確認。",
+      "memo": "店頭写真 IMG_1983。棚札の1枚あたり価格。個別の型番・形状は未確認。 2026-12-11再確認（IMG_2303）：4GB 1枚2200円。初期不良10日間返金保証。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -9364,17 +9365,21 @@
         {
           "date": "2026-12-01",
           "price": 2200
+        },
+        {
+          "date": "2026-12-11",
+          "price": 2200
         }
       ],
       "demo": false,
-      "photo": 1983,
+      "photo": 2303,
       "socket": "未確認",
       "memory": "DDR4",
       "buildExcluded": true,
-      "revision": 0,
+      "revision": 1,
       "category": "メモリ",
-      "specs": "DDR4メモリ各種 4GB（1枚） / 未確認 / DDR4 / 店頭写真 IMG_1983。棚札の1枚あたり価格。個別の型番・形状は未確認。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "DDR4メモリ各種 4GB（1枚） / 未確認 / DDR4 / 店頭写真 IMG_1983。棚札の1枚あたり価格。個別の型番・形状は未確認。 2026-12-11再確認（IMG_2303）：4GB 1枚2200円。初期不良10日間返金保証。",
+      "stockStatus": "店頭写真確認（2026-12-11）",
       "compatibility": {
         "socket": "未確認",
         "memory": "DDR4",
@@ -9382,7 +9387,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": true
-      }
+      },
+      "checkedAt": "2026-12-11"
     },
     {
       "id": "find-hanada-20261201-ddr4-assorted-8gb",
@@ -9396,9 +9402,9 @@
       "own": "未確保",
       "bios": "未確認",
       "upgrade": "未確認",
-      "warranty": "初期不良10日間返金",
+      "warranty": "初期不良10日間返金保証",
       "damage": "",
-      "memo": "店頭写真 IMG_1983。棚札の1枚あたり価格。個別の型番・形状は未確認。",
+      "memo": "店頭写真 IMG_1983。棚札の1枚あたり価格。個別の型番・形状は未確認。 2026-12-11再確認（IMG_2303）：8GB 1枚5500円。初期不良10日間返金保証。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -9410,17 +9416,21 @@
         {
           "date": "2026-12-01",
           "price": 5500
+        },
+        {
+          "date": "2026-12-11",
+          "price": 5500
         }
       ],
       "demo": false,
-      "photo": 1983,
+      "photo": 2303,
       "socket": "未確認",
       "memory": "DDR4",
       "buildExcluded": true,
-      "revision": 0,
+      "revision": 1,
       "category": "メモリ",
-      "specs": "DDR4メモリ各種 8GB（1枚） / 未確認 / DDR4 / 店頭写真 IMG_1983。棚札の1枚あたり価格。個別の型番・形状は未確認。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "DDR4メモリ各種 8GB（1枚） / 未確認 / DDR4 / 店頭写真 IMG_1983。棚札の1枚あたり価格。個別の型番・形状は未確認。 2026-12-11再確認（IMG_2303）：8GB 1枚5500円。初期不良10日間返金保証。",
+      "stockStatus": "店頭写真確認（2026-12-11）",
       "compatibility": {
         "socket": "未確認",
         "memory": "DDR4",
@@ -9428,7 +9438,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": true
-      }
+      },
+      "checkedAt": "2026-12-11"
     },
     {
       "id": "find-hanada-20261201-ddr4-assorted-16gb",
@@ -9442,9 +9453,9 @@
       "own": "未確保",
       "bios": "未確認",
       "upgrade": "未確認",
-      "warranty": "初期不良10日間返金",
+      "warranty": "初期不良10日間返金保証",
       "damage": "",
-      "memo": "店頭写真 IMG_1983。棚札の1枚あたり価格。個別の型番・形状は未確認。",
+      "memo": "店頭写真 IMG_1983。棚札の1枚あたり価格。個別の型番・形状は未確認。 2026-12-11再確認（IMG_2303）：16GB 1枚11000円。初期不良10日間返金保証。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -9456,17 +9467,21 @@
         {
           "date": "2026-12-01",
           "price": 11000
+        },
+        {
+          "date": "2026-12-11",
+          "price": 11000
         }
       ],
       "demo": false,
-      "photo": 1983,
+      "photo": 2303,
       "socket": "未確認",
       "memory": "DDR4",
       "buildExcluded": true,
-      "revision": 0,
+      "revision": 1,
       "category": "メモリ",
-      "specs": "DDR4メモリ各種 16GB（1枚） / 未確認 / DDR4 / 店頭写真 IMG_1983。棚札の1枚あたり価格。個別の型番・形状は未確認。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "DDR4メモリ各種 16GB（1枚） / 未確認 / DDR4 / 店頭写真 IMG_1983。棚札の1枚あたり価格。個別の型番・形状は未確認。 2026-12-11再確認（IMG_2303）：16GB 1枚11000円。初期不良10日間返金保証。",
+      "stockStatus": "店頭写真確認（2026-12-11）",
       "compatibility": {
         "socket": "未確認",
         "memory": "DDR4",
@@ -9474,7 +9489,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": true
-      }
+      },
+      "checkedAt": "2026-12-11"
     },
     {
       "id": "find-hanada-20261201-ddr4-sodimm-32gb-back",
@@ -9490,7 +9506,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_1984。並んでいる32GBセットの奥側。メーカー・型番は未確認。",
+      "memo": "店頭写真 IMG_1984。並んでいる32GBセットの奥側。メーカー・型番は未確認。 2026-12-11再確認（IMG_2304）：奥側の16GB×2、22000円。型番・速度未確定。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -9502,17 +9518,21 @@
         {
           "date": "2026-12-01",
           "price": 22000
+        },
+        {
+          "date": "2026-12-11",
+          "price": 22000
         }
       ],
       "demo": false,
-      "photo": 1984,
+      "photo": 2304,
       "socket": "未確認",
       "memory": "DDR4",
       "buildExcluded": true,
-      "revision": 0,
+      "revision": 1,
       "category": "メモリ",
-      "specs": "ノートPC用 DDR4 SO-DIMM 32GB（16GB×2・奥のセット） / 未確認 / DDR4 / 店頭写真 IMG_1984。並んでいる32GBセットの奥側。メーカー・型番は未確認。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "ノートPC用 DDR4 SO-DIMM 32GB（16GB×2・奥のセット） / 未確認 / DDR4 / 店頭写真 IMG_1984。並んでいる32GBセットの奥側。メーカー・型番は未確認。 2026-12-11再確認（IMG_2304）：奥側の16GB×2、22000円。型番・速度未確定。",
+      "stockStatus": "店頭写真確認（2026-12-11）",
       "compatibility": {
         "socket": "未確認",
         "memory": "DDR4",
@@ -9520,7 +9540,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": true
-      }
+      },
+      "checkedAt": "2026-12-11"
     },
     {
       "id": "find-hanada-20261201-ddr4-sodimm-32gb-front",
@@ -9536,7 +9557,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_1984。並んでいる32GBセットの手前側。メーカー・型番は未確認。",
+      "memo": "店頭写真 IMG_1984。並んでいる32GBセットの手前側。メーカー・型番は未確認。 2026-12-11再確認（IMG_2304）：手前側の16GB×2、22000円。型番・速度未確定。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -9548,17 +9569,21 @@
         {
           "date": "2026-12-01",
           "price": 22000
+        },
+        {
+          "date": "2026-12-11",
+          "price": 22000
         }
       ],
       "demo": false,
-      "photo": 1984,
+      "photo": 2304,
       "socket": "未確認",
       "memory": "DDR4",
       "buildExcluded": true,
-      "revision": 0,
+      "revision": 1,
       "category": "メモリ",
-      "specs": "ノートPC用 DDR4 SO-DIMM 32GB（16GB×2・手前のセット） / 未確認 / DDR4 / 店頭写真 IMG_1984。並んでいる32GBセットの手前側。メーカー・型番は未確認。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "ノートPC用 DDR4 SO-DIMM 32GB（16GB×2・手前のセット） / 未確認 / DDR4 / 店頭写真 IMG_1984。並んでいる32GBセットの手前側。メーカー・型番は未確認。 2026-12-11再確認（IMG_2304）：手前側の16GB×2、22000円。型番・速度未確定。",
+      "stockStatus": "店頭写真確認（2026-12-11）",
       "compatibility": {
         "socket": "未確認",
         "memory": "DDR4",
@@ -9566,7 +9591,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": true
-      }
+      },
+      "checkedAt": "2026-12-11"
     },
     {
       "id": "find-hanada-20261201-micron-ddr4-sodimm-16gb",
@@ -9582,7 +9608,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_1984。白いMicronラベルのあるセット。型番は未確認。",
+      "memo": "店頭写真 IMG_1984。白いMicronラベルのあるセット。型番は未確認。 2026-12-11再確認（IMG_2304）：Micronラベル、8GB×2、11000円。型番・速度未確定。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -9594,17 +9620,21 @@
         {
           "date": "2026-12-01",
           "price": 11000
+        },
+        {
+          "date": "2026-12-11",
+          "price": 11000
         }
       ],
       "demo": false,
-      "photo": 1984,
+      "photo": 2304,
       "socket": "未確認",
       "memory": "DDR4",
       "buildExcluded": true,
-      "revision": 0,
+      "revision": 1,
       "category": "メモリ",
-      "specs": "Micron ノートPC用 DDR4 SO-DIMM 16GB（8GB×2） / 未確認 / DDR4 / 店頭写真 IMG_1984。白いMicronラベルのあるセット。型番は未確認。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "Micron ノートPC用 DDR4 SO-DIMM 16GB（8GB×2） / 未確認 / DDR4 / 店頭写真 IMG_1984。白いMicronラベルのあるセット。型番は未確認。 2026-12-11再確認（IMG_2304）：Micronラベル、8GB×2、11000円。型番・速度未確定。",
+      "stockStatus": "店頭写真確認（2026-12-11）",
       "compatibility": {
         "socket": "未確認",
         "memory": "DDR4",
@@ -9612,7 +9642,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": true
-      }
+      },
+      "checkedAt": "2026-12-11"
     },
     {
       "id": "find-hanada-20261201-ddr4-sodimm-16gb-other",
@@ -9628,7 +9659,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_1984。並んでいる16GBセットの手前側。メーカー・型番は未確認。",
+      "memo": "店頭写真 IMG_1984。並んでいる16GBセットの手前側。メーカー・型番は未確認。 2026-12-11再確認（IMG_2304）：手前側の8GB×2、11000円。メーカー・速度未確定。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -9640,17 +9671,21 @@
         {
           "date": "2026-12-01",
           "price": 11000
+        },
+        {
+          "date": "2026-12-11",
+          "price": 11000
         }
       ],
       "demo": false,
-      "photo": 1984,
+      "photo": 2304,
       "socket": "未確認",
       "memory": "DDR4",
       "buildExcluded": true,
-      "revision": 0,
+      "revision": 1,
       "category": "メモリ",
-      "specs": "ノートPC用 DDR4 SO-DIMM 16GB（8GB×2） / 未確認 / DDR4 / 店頭写真 IMG_1984。並んでいる16GBセットの手前側。メーカー・型番は未確認。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "ノートPC用 DDR4 SO-DIMM 16GB（8GB×2） / 未確認 / DDR4 / 店頭写真 IMG_1984。並んでいる16GBセットの手前側。メーカー・型番は未確認。 2026-12-11再確認（IMG_2304）：手前側の8GB×2、11000円。メーカー・速度未確定。",
+      "stockStatus": "店頭写真確認（2026-12-11）",
       "compatibility": {
         "socket": "未確認",
         "memory": "DDR4",
@@ -9658,11 +9693,12 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": true
-      }
+      },
+      "checkedAt": "2026-12-11"
     },
     {
       "id": "find-hanada-20261201-adata-ddr4-sodimm-8gb",
-      "name": "ADATA ノートPC用 DDR4 SO-DIMM 8GB（4GB×2）",
+      "name": "ADATA AD4S2666W4G19-BSSF DDR4-2666 SO-DIMM 4GB×2",
       "cat": 3,
       "store": "ハードオフ 越谷花田店",
       "price": 4400,
@@ -9674,7 +9710,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_1984。並んでいる8GBセットの奥側。ラベルにDDR4-2666。",
+      "memo": "店頭写真 IMG_1984。並んでいる8GBセットの奥側。ラベルにDDR4-2666。 2026-12-11再確認（IMG_2304）：ラベルにAD4S2666W4G19-BSSF、DDR4 2666(19)。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -9686,17 +9722,21 @@
         {
           "date": "2026-12-01",
           "price": 4400
+        },
+        {
+          "date": "2026-12-11",
+          "price": 4400
         }
       ],
       "demo": false,
-      "photo": 1984,
+      "photo": 2304,
       "socket": "未確認",
       "memory": "DDR4",
       "buildExcluded": true,
-      "revision": 0,
+      "revision": 1,
       "category": "メモリ",
-      "specs": "ADATA ノートPC用 DDR4 SO-DIMM 8GB（4GB×2） / 未確認 / DDR4 / 店頭写真 IMG_1984。並んでいる8GBセットの奥側。ラベルにDDR4-2666。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "ADATA AD4S2666W4G19-BSSF DDR4-2666 SO-DIMM 4GB×2 / 未確認 / DDR4 / 店頭写真 IMG_1984。並んでいる8GBセットの奥側。ラベルにDDR4-2666。 2026-12-11再確認（IMG_2304）：ラベルにAD4S2666W4G19-BSSF、DDR4 2666(19)。",
+      "stockStatus": "店頭写真確認（2026-12-11）",
       "compatibility": {
         "socket": "未確認",
         "memory": "DDR4",
@@ -9704,11 +9744,12 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": true
-      }
+      },
+      "checkedAt": "2026-12-11"
     },
     {
       "id": "find-hanada-20261201-samsung-ddr4-sodimm-8gb",
-      "name": "Samsung ノートPC用 DDR4 SO-DIMM 8GB（4GB×2）",
+      "name": "Samsung DDR4-2133 SO-DIMM 4GB×2",
       "cat": 3,
       "store": "ハードオフ 越谷花田店",
       "price": 4400,
@@ -9720,7 +9761,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_1984。並んでいる8GBセットの手前側。",
+      "memo": "店頭写真 IMG_1984。並んでいる8GBセットの手前側。 2026-12-11再確認（IMG_2304）：PC4-2133P、型番 M471A5143DB0-CPB と読める。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -9732,17 +9773,21 @@
         {
           "date": "2026-12-01",
           "price": 4400
+        },
+        {
+          "date": "2026-12-11",
+          "price": 4400
         }
       ],
       "demo": false,
-      "photo": 1984,
+      "photo": 2304,
       "socket": "未確認",
       "memory": "DDR4",
       "buildExcluded": true,
-      "revision": 0,
+      "revision": 1,
       "category": "メモリ",
-      "specs": "Samsung ノートPC用 DDR4 SO-DIMM 8GB（4GB×2） / 未確認 / DDR4 / 店頭写真 IMG_1984。並んでいる8GBセットの手前側。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "Samsung DDR4-2133 SO-DIMM 4GB×2 / 未確認 / DDR4 / 店頭写真 IMG_1984。並んでいる8GBセットの手前側。 2026-12-11再確認（IMG_2304）：PC4-2133P、型番 M471A5143DB0-CPB と読める。",
+      "stockStatus": "店頭写真確認（2026-12-11）",
       "compatibility": {
         "socket": "未確認",
         "memory": "DDR4",
@@ -9750,7 +9795,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": true
-      }
+      },
+      "checkedAt": "2026-12-11"
     },
     {
       "id": "find-hanada-20261201-buffalo-external-ssd-1tb",
@@ -22608,6 +22654,558 @@
       "source": "dospara",
       "listingId": "IC501875",
       "listingStatus": "販売中"
+    },
+    {
+      "id": "find-hanada-20261211-unknown-left-top",
+      "name": "DDR4 8GB×2（メーカー・速度未確認）",
+      "cat": 3,
+      "store": "ハードオフ 越谷花田店",
+      "price": 8800,
+      "ship": 0,
+      "travel": 0,
+      "state": "未確認",
+      "own": "未確保",
+      "bios": "未確認",
+      "upgrade": "未確認",
+      "warranty": "未確認",
+      "damage": "",
+      "memo": "店頭写真 IMG_2301。左上のセット。ラベル反射で判読不可。",
+      "need": "",
+      "support": "",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-11",
+          "price": 8800
+        }
+      ],
+      "demo": false,
+      "photo": 2301,
+      "socket": "未確認",
+      "memory": "DDR4",
+      "revision": 0,
+      "category": "メモリ",
+      "stockStatus": "店頭写真確認（2026-12-11）",
+      "checkedAt": "2026-12-11",
+      "compatibility": {
+        "socket": "未確認",
+        "memory": "DDR4",
+        "bios": "未確認",
+        "support": "",
+        "upgrade": "未確認",
+        "buildExcluded": false
+      },
+      "specs": "DDR4 8GB×2（メーカー・速度未確認） / 未確認 / DDR4 / 店頭写真 IMG_2301。左上のセット。ラベル反射で判読不可。"
+    },
+    {
+      "id": "find-hanada-20261211-crucial-left-middle",
+      "name": "Crucial DDR4-2133 8GB×2",
+      "cat": 3,
+      "store": "ハードオフ 越谷花田店",
+      "price": 8800,
+      "ship": 0,
+      "travel": 0,
+      "state": "未確認",
+      "own": "未確保",
+      "bios": "未確認",
+      "upgrade": "未確認",
+      "warranty": "未確認",
+      "damage": "",
+      "memo": "店頭写真 IMG_2301。左中段・青ラベル。2133と読める。詳細型番未確認。",
+      "need": "",
+      "support": "",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-11",
+          "price": 8800
+        }
+      ],
+      "demo": false,
+      "photo": 2301,
+      "socket": "未確認",
+      "memory": "DDR4",
+      "revision": 0,
+      "category": "メモリ",
+      "stockStatus": "店頭写真確認（2026-12-11）",
+      "checkedAt": "2026-12-11",
+      "compatibility": {
+        "socket": "未確認",
+        "memory": "DDR4",
+        "bios": "未確認",
+        "support": "",
+        "upgrade": "未確認",
+        "buildExcluded": false
+      },
+      "specs": "Crucial DDR4-2133 8GB×2 / 未確認 / DDR4 / 店頭写真 IMG_2301。左中段・青ラベル。2133と読める。詳細型番未確認。"
+    },
+    {
+      "id": "find-hanada-20261211-crucial-left-bottom",
+      "name": "Crucial DDR4-2133 8GB×2",
+      "cat": 3,
+      "store": "ハードオフ 越谷花田店",
+      "price": 8800,
+      "ship": 0,
+      "travel": 0,
+      "state": "未確認",
+      "own": "未確保",
+      "bios": "未確認",
+      "upgrade": "未確認",
+      "warranty": "未確認",
+      "damage": "",
+      "memo": "店頭写真 IMG_2301。左下段・白ラベル。2133と読める。詳細型番未確認。",
+      "need": "",
+      "support": "",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-11",
+          "price": 8800
+        }
+      ],
+      "demo": false,
+      "photo": 2301,
+      "socket": "未確認",
+      "memory": "DDR4",
+      "revision": 0,
+      "category": "メモリ",
+      "stockStatus": "店頭写真確認（2026-12-11）",
+      "checkedAt": "2026-12-11",
+      "compatibility": {
+        "socket": "未確認",
+        "memory": "DDR4",
+        "bios": "未確認",
+        "support": "",
+        "upgrade": "未確認",
+        "buildExcluded": false
+      },
+      "specs": "Crucial DDR4-2133 8GB×2 / 未確認 / DDR4 / 店頭写真 IMG_2301。左下段・白ラベル。2133と読める。詳細型番未確認。"
+    },
+    {
+      "id": "find-hanada-20261211-hyperx-8800",
+      "name": "HyperX FURY DDR4 8GB×2",
+      "cat": 3,
+      "store": "ハードオフ 越谷花田店",
+      "price": 8800,
+      "ship": 0,
+      "travel": 0,
+      "state": "未確認",
+      "own": "未確保",
+      "bios": "未確認",
+      "upgrade": "未確認",
+      "warranty": "未確認",
+      "damage": "",
+      "memo": "店頭写真 IMG_2301。上段中央・黒ヒートシンク。速度・型番未確認。",
+      "need": "",
+      "support": "",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-11",
+          "price": 8800
+        }
+      ],
+      "demo": false,
+      "photo": 2301,
+      "socket": "未確認",
+      "memory": "DDR4",
+      "revision": 0,
+      "category": "メモリ",
+      "stockStatus": "店頭写真確認（2026-12-11）",
+      "checkedAt": "2026-12-11",
+      "compatibility": {
+        "socket": "未確認",
+        "memory": "DDR4",
+        "bios": "未確認",
+        "support": "",
+        "upgrade": "未確認",
+        "buildExcluded": false
+      },
+      "specs": "HyperX FURY DDR4 8GB×2 / 未確認 / DDR4 / 店頭写真 IMG_2301。上段中央・黒ヒートシンク。速度・型番未確認。"
+    },
+    {
+      "id": "find-hanada-20261211-crucial-cfd-2666",
+      "name": "Crucial / CFD DDR4-2666 8GB×2",
+      "cat": 3,
+      "store": "ハードオフ 越谷花田店",
+      "price": 8800,
+      "ship": 0,
+      "travel": 0,
+      "state": "未確認",
+      "own": "未確保",
+      "bios": "未確認",
+      "upgrade": "未確認",
+      "warranty": "未確認",
+      "damage": "",
+      "memo": "店頭写真 IMG_2301。中央・青ラベル。W4U2666CM-8Gと読めるが細部要確認。",
+      "need": "",
+      "support": "",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-11",
+          "price": 8800
+        }
+      ],
+      "demo": false,
+      "photo": 2301,
+      "socket": "未確認",
+      "memory": "DDR4",
+      "revision": 0,
+      "category": "メモリ",
+      "stockStatus": "店頭写真確認（2026-12-11）",
+      "checkedAt": "2026-12-11",
+      "compatibility": {
+        "socket": "未確認",
+        "memory": "DDR4",
+        "bios": "未確認",
+        "support": "",
+        "upgrade": "未確認",
+        "buildExcluded": false
+      },
+      "specs": "Crucial / CFD DDR4-2666 8GB×2 / 未確認 / DDR4 / 店頭写真 IMG_2301。中央・青ラベル。W4U2666CM-8Gと読めるが細部要確認。"
+    },
+    {
+      "id": "find-hanada-20261211-hynix-jjr8n",
+      "name": "SK hynix DDR4-2666 8GB×2",
+      "cat": 3,
+      "store": "ハードオフ 越谷花田店",
+      "price": 8800,
+      "ship": 0,
+      "travel": 0,
+      "state": "未確認",
+      "own": "未確保",
+      "bios": "未確認",
+      "upgrade": "未確認",
+      "warranty": "未確認",
+      "damage": "",
+      "memo": "店頭写真 IMG_2301。中央下段。ラベル PC4-2666V、HMA81GU6JJR8N-VKと読める。",
+      "need": "",
+      "support": "",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-11",
+          "price": 8800
+        }
+      ],
+      "demo": false,
+      "photo": 2301,
+      "socket": "未確認",
+      "memory": "DDR4",
+      "revision": 0,
+      "category": "メモリ",
+      "stockStatus": "店頭写真確認（2026-12-11）",
+      "checkedAt": "2026-12-11",
+      "compatibility": {
+        "socket": "未確認",
+        "memory": "DDR4",
+        "bios": "未確認",
+        "support": "",
+        "upgrade": "未確認",
+        "buildExcluded": false
+      },
+      "specs": "SK hynix DDR4-2666 8GB×2 / 未確認 / DDR4 / 店頭写真 IMG_2301。中央下段。ラベル PC4-2666V、HMA81GU6JJR8N-VKと読める。"
+    },
+    {
+      "id": "find-hanada-20261211-hyperx-11000",
+      "name": "HyperX FURY DDR4 8GB×2",
+      "cat": 3,
+      "store": "ハードオフ 越谷花田店",
+      "price": 11000,
+      "ship": 0,
+      "travel": 0,
+      "state": "未確認",
+      "own": "未確保",
+      "bios": "未確認",
+      "upgrade": "未確認",
+      "warranty": "未確認",
+      "damage": "",
+      "memo": "店頭写真 IMG_2302。上段中央・黒ヒートシンク。8800円のセットとは別。速度・型番未確認。",
+      "need": "",
+      "support": "",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-11",
+          "price": 11000
+        }
+      ],
+      "demo": false,
+      "photo": 2302,
+      "socket": "未確認",
+      "memory": "DDR4",
+      "revision": 0,
+      "category": "メモリ",
+      "stockStatus": "店頭写真確認（2026-12-11）",
+      "checkedAt": "2026-12-11",
+      "compatibility": {
+        "socket": "未確認",
+        "memory": "DDR4",
+        "bios": "未確認",
+        "support": "",
+        "upgrade": "未確認",
+        "buildExcluded": false
+      },
+      "specs": "HyperX FURY DDR4 8GB×2 / 未確認 / DDR4 / 店頭写真 IMG_2302。上段中央・黒ヒートシンク。8800円のセットとは別。速度・型番未確認。"
+    },
+    {
+      "id": "find-hanada-20261211-red-heatsink",
+      "name": "DDR4 8GB×2（赤色ヒートシンク）",
+      "cat": 3,
+      "store": "ハードオフ 越谷花田店",
+      "price": 11000,
+      "ship": 0,
+      "travel": 0,
+      "state": "未確認",
+      "own": "未確保",
+      "bios": "未確認",
+      "upgrade": "未確認",
+      "warranty": "未確認",
+      "damage": "",
+      "memo": "店頭写真 IMG_2302。中央赤色セット。メーカー・速度未確認。",
+      "need": "",
+      "support": "",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-11",
+          "price": 11000
+        }
+      ],
+      "demo": false,
+      "photo": 2302,
+      "socket": "未確認",
+      "memory": "DDR4",
+      "revision": 0,
+      "category": "メモリ",
+      "stockStatus": "店頭写真確認（2026-12-11）",
+      "checkedAt": "2026-12-11",
+      "compatibility": {
+        "socket": "未確認",
+        "memory": "DDR4",
+        "bios": "未確認",
+        "support": "",
+        "upgrade": "未確認",
+        "buildExcluded": false
+      },
+      "specs": "DDR4 8GB×2（赤色ヒートシンク） / 未確認 / DDR4 / 店頭写真 IMG_2302。中央赤色セット。メーカー・速度未確認。"
+    },
+    {
+      "id": "find-hanada-20261211-plain-green",
+      "name": "DDR4 8GB×2（緑基板・裏面）",
+      "cat": 3,
+      "store": "ハードオフ 越谷花田店",
+      "price": 11000,
+      "ship": 0,
+      "travel": 0,
+      "state": "未確認",
+      "own": "未確保",
+      "bios": "未確認",
+      "upgrade": "未確認",
+      "warranty": "未確認",
+      "damage": "",
+      "memo": "店頭写真 IMG_2302。中央下段。メーカー・速度未確認。",
+      "need": "",
+      "support": "",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-11",
+          "price": 11000
+        }
+      ],
+      "demo": false,
+      "photo": 2302,
+      "socket": "未確認",
+      "memory": "DDR4",
+      "revision": 0,
+      "category": "メモリ",
+      "stockStatus": "店頭写真確認（2026-12-11）",
+      "checkedAt": "2026-12-11",
+      "compatibility": {
+        "socket": "未確認",
+        "memory": "DDR4",
+        "bios": "未確認",
+        "support": "",
+        "upgrade": "未確認",
+        "buildExcluded": false
+      },
+      "specs": "DDR4 8GB×2（緑基板・裏面） / 未確認 / DDR4 / 店頭写真 IMG_2302。中央下段。メーカー・速度未確認。"
+    },
+    {
+      "id": "find-hanada-20261211-right-top",
+      "name": "DDR4 8GB×2（右列上段）",
+      "cat": 3,
+      "store": "ハードオフ 越谷花田店",
+      "price": 11000,
+      "ship": 0,
+      "travel": 0,
+      "state": "未確認",
+      "own": "未確保",
+      "bios": "未確認",
+      "upgrade": "未確認",
+      "warranty": "未確認",
+      "damage": "",
+      "memo": "店頭写真 IMG_2302。右列上段。白ラベルの細部判読不可。",
+      "need": "",
+      "support": "",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-11",
+          "price": 11000
+        }
+      ],
+      "demo": false,
+      "photo": 2302,
+      "socket": "未確認",
+      "memory": "DDR4",
+      "revision": 0,
+      "category": "メモリ",
+      "stockStatus": "店頭写真確認（2026-12-11）",
+      "checkedAt": "2026-12-11",
+      "compatibility": {
+        "socket": "未確認",
+        "memory": "DDR4",
+        "bios": "未確認",
+        "support": "",
+        "upgrade": "未確認",
+        "buildExcluded": false
+      },
+      "specs": "DDR4 8GB×2（右列上段） / 未確認 / DDR4 / 店頭写真 IMG_2302。右列上段。白ラベルの細部判読不可。"
+    },
+    {
+      "id": "find-hanada-20261211-samsung-right-middle",
+      "name": "Samsung DDR4 8GB×2（右列中段）",
+      "cat": 3,
+      "store": "ハードオフ 越谷花田店",
+      "price": 11000,
+      "ship": 0,
+      "travel": 0,
+      "state": "未確認",
+      "own": "未確保",
+      "bios": "未確認",
+      "upgrade": "未確認",
+      "warranty": "未確認",
+      "damage": "",
+      "memo": "店頭写真 IMG_2302。右列中段。速度・型番未確認。",
+      "need": "",
+      "support": "",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-11",
+          "price": 11000
+        }
+      ],
+      "demo": false,
+      "photo": 2302,
+      "socket": "未確認",
+      "memory": "DDR4",
+      "revision": 0,
+      "category": "メモリ",
+      "stockStatus": "店頭写真確認（2026-12-11）",
+      "checkedAt": "2026-12-11",
+      "compatibility": {
+        "socket": "未確認",
+        "memory": "DDR4",
+        "bios": "未確認",
+        "support": "",
+        "upgrade": "未確認",
+        "buildExcluded": false
+      },
+      "specs": "Samsung DDR4 8GB×2（右列中段） / 未確認 / DDR4 / 店頭写真 IMG_2302。右列中段。速度・型番未確認。"
+    },
+    {
+      "id": "find-hanada-20261211-samsung-right-bottom",
+      "name": "Samsung DDR4 8GB×2（右列下段）",
+      "cat": 3,
+      "store": "ハードオフ 越谷花田店",
+      "price": 11000,
+      "ship": 0,
+      "travel": 0,
+      "state": "未確認",
+      "own": "未確保",
+      "bios": "未確認",
+      "upgrade": "未確認",
+      "warranty": "未確認",
+      "damage": "",
+      "memo": "店頭写真 IMG_2302。右列下段。型番末尾CTD、2666の可能性あり。ラベル細部不鮮明のため速度未確定。",
+      "need": "",
+      "support": "",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-11",
+          "price": 11000
+        }
+      ],
+      "demo": false,
+      "photo": 2302,
+      "socket": "未確認",
+      "memory": "DDR4",
+      "revision": 0,
+      "category": "メモリ",
+      "stockStatus": "店頭写真確認（2026-12-11）",
+      "checkedAt": "2026-12-11",
+      "compatibility": {
+        "socket": "未確認",
+        "memory": "DDR4",
+        "bios": "未確認",
+        "support": "",
+        "upgrade": "未確認",
+        "buildExcluded": false
+      },
+      "specs": "Samsung DDR4 8GB×2（右列下段） / 未確認 / DDR4 / 店頭写真 IMG_2302。右列下段。型番末尾CTD、2666の可能性あり。ラベル細部不鮮明のため速度未確定。"
     }
   ]
 }
