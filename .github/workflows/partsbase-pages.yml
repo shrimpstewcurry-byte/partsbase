@@ -45,6 +45,7 @@ jobs:
               raise ValueError('Incomplete product data')
 
           # Keep sold, hidden records in the authoritative catalog for price history only.
+          sold_rows = [p for p in rows if p.get('listingStatus') == '売り切れ']
           rows = [p for p in rows if not (p.get('excluded') is True and p.get('listingStatus') == '売り切れ')]
           root = Path('public')
           root.mkdir(exist_ok=True)
@@ -84,7 +85,14 @@ jobs:
           prices = [p['name']+'｜'+(str(p['price']) if p['price'] is not None else '不明')+'｜'+str(p.get('store') or '店舗未確認') for p in rows]
           (root / 'prices.txt').write_text('PartsBase '+str(len(rows))+'件（円） 同期 '+at+'\n'+'\n'.join(prices)+'\n',encoding='utf-8')
           menu = '<p><a href="prices.txt">価格早見表</a> · <a href="catalog.html">全件HTML</a> · <a href="parts.json">公開JSON</a> · <a href="parts.csv">CSV</a> · <a href="status.json">同期状況</a></p>'
-          (root / 'index.html').write_text(document('PartsBase 公開商品 '+str(len(rows))+'件',menu+'<p>'+' · '.join(links)+'</p>'),encoding='utf-8')
+          wanted = [p for p in rows if p.get('wishlist') is True]
+          wanted.sort(key=lambda p: (p.get('price') is None, -(p.get('price') or 0)))
+          total = sum(p['price'] for p in wanted if isinstance(p.get('price'), (int,float)))
+          wanted_summary = '<p>'+str(len(wanted))+'件 · 合計 '+format(total,',')+'円（価格判明分）</p>'
+          (root / 'wishlist.html').write_text(document('PartsBase 特に欲しい物リスト','<p><a href="index.html">目次</a></p>'+wanted_summary+table(wanted)),encoding='utf-8')
+          (root / 'sold.html').write_text(document('PartsBase 売り切れ・購入済み履歴','<p><a href="index.html">目次</a></p>'+table(sold_rows)),encoding='utf-8')
+          extra_menu = '<p><a href="wishlist.html">特に欲しい物リスト</a> · <a href="sold.html">売り切れ・購入済み履歴</a></p>'
+          (root / 'index.html').write_text(document('PartsBase 公開商品 '+str(len(rows))+'件',extra_menu+'<h2>特に欲しい物リスト</h2>'+wanted_summary+table(wanted)+menu+'<p>'+' · '.join(links)+'</p>'),encoding='utf-8')
       - name: Record collection failure
         if: failure()
         run: echo "リポジトリの商品データの読み取りまたは検証に失敗しました。直前の公開版を維持します。詳細はこの実行ログを確認してください。" >> "$GITHUB_STEP_SUMMARY"
