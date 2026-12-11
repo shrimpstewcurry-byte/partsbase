@@ -1,5 +1,5 @@
 {
-  "count": 506,
+  "count": 507,
   "currency": "JPY",
   "parts": [
     {
@@ -23206,6 +23206,52 @@
         "buildExcluded": false
       },
       "specs": "Samsung DDR4 8GB×2（右列下段） / 未確認 / DDR4 / 店頭写真 IMG_2302。右列下段。型番末尾CTD、2666の可能性あり。ラベル細部不鮮明のため速度未確定。"
+    },
+    {
+      "id": "find-sokanishi-20261211-gskill-f4-3600c19d-16gsxwb",
+      "name": "G.SKILL F4-3600C19D-16GSXWB DDR4-3600 16GB（8GB×2）",
+      "cat": 3,
+      "store": "ハードオフ 草加西店",
+      "price": 11000,
+      "ship": 0,
+      "travel": 0,
+      "state": "リユース品",
+      "own": "未確保",
+      "bios": "未確認",
+      "upgrade": "未確認",
+      "warranty": "3か月",
+      "damage": "",
+      "memo": "店頭写真 IMG_2307。PC4-28800、DDR4-3600、CL19-20-20-40、1.35V、Intel XMP 2.0対応、3か月保証。リユース品。製造番号19353759154。",
+      "need": "",
+      "support": "",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-11",
+          "price": 11000
+        }
+      ],
+      "demo": false,
+      "photo": 2307,
+      "socket": "未確認",
+      "memory": "DDR4",
+      "revision": 0,
+      "category": "メモリ",
+      "stockStatus": "店頭写真確認（2026-12-11）",
+      "checkedAt": "2026-12-11",
+      "compatibility": {
+        "socket": "未確認",
+        "memory": "DDR4",
+        "bios": "未確認",
+        "support": "",
+        "upgrade": "未確認",
+        "buildExcluded": false
+      },
+      "specs": "G.SKILL F4-3600C19D-16GSXWB DDR4-3600 16GB（8GB×2） / DDR4 / 店頭写真 IMG_2307。PC4-28800、DDR4-3600、CL19-20-20-40、1.35V、Intel XMP 2.0対応、3か月保証。リユース品。製造番号19353759154。"
     }
   ]
 }
