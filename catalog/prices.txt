@@ -1,4 +1,4 @@
-PartsBase 505件（円） 同期 2026-12-11T05:06:05+00:00
+PartsBase 506件（円） 同期 2026-12-11T05:26:22+00:00
 MSI MAG A650BNL · 650W Bronze｜5910｜ドスパラ通販
 Palit GeForce GTX 1050 Ti StormX 4GB（末尾7755）｜5500｜ハードオフ 吉川店
 GeForce GTX 1060 6GB｜7700｜ハードオフ 葛飾水元店
@@ -300,6 +300,7 @@ GIGABYTE GeForce GTX 1050 Ti D5 4G · GV-N105TD5-4GD｜11000｜ハードオフ �
 店舗組立PC · Core i5-7400 / GTX 460｜14300｜ハードオフ 草加西店
 自作PC · Core i7-4770K / GTX 970｜22000｜ハードオフ 草加西店
 Yuki Aim Polar 65 (Katana)｜22000｜ハードオフ 草加西店
+G.SKILL F4-3600C19D-16GSXWB DDR4-3600 16GB（8GB×2）｜11000｜ハードオフ 草加西店
 拡張カード（型番・用途未確認）｜110｜ハードオフ（支店未確認）
 MSI X570 GAMING PLUS ＋ Ryzen 5 2600｜16500｜店舗未確認
 Gateway DX4380-N78F/G · AMD A10-6700 / Radeon HD 8570 2GB｜8800｜ハードオフ 吉川店
