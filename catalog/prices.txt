@@ -1,4 +1,4 @@
-PartsBase 506件（円） 同期 2026-12-11T05:26:22+00:00
+PartsBase 508件（円） 同期 2026-12-11T11:18:03+00:00
 MSI MAG A650BNL · 650W Bronze｜5910｜ドスパラ通販
 Palit GeForce GTX 1050 Ti StormX 4GB（末尾7755）｜5500｜ハードオフ 吉川店
 GeForce GTX 1060 6GB｜7700｜ハードオフ 葛飾水元店
@@ -186,6 +186,8 @@ Ryzen 5 3600｜8800｜ハードオフ（支店未確認）
 Radeon R9 270｜3300｜ハードオフ（支店未確認）
 Ryzen 7 3700X / GTX 1660 SUPER｜49500｜ハードオフ 越谷南店
 自作PC · i5-10400F / RTX 2070 SUPER｜77000｜ハードオフ（支店未確認）
+G.SKILL AEGIS F4-3200C16D-16GIS DDR4-3200 8GB×2｜8800｜ハードオフ 草加瀬崎店
+ADATA XPG AX4U32008G16A-DW50 DDR4-3200 8GB×1｜4400｜ハードオフ 草加瀬崎店
 Core i7-7700｜5500｜ハードオフ 草加瀬崎店
 Core i7-8700K｜11000｜ハードオフ 草加瀬崎店
 ASRock H310CM-HDV/2.0 ＋ Core i5-9400｜7700｜ハードオフ 草加瀬崎店
