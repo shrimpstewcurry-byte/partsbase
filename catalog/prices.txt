@@ -1,4 +1,4 @@
-PartsBase 493件（円） 同期 2026-12-11T03:15:48+00:00
+PartsBase 505件（円） 同期 2026-12-11T05:06:05+00:00
 MSI MAG A650BNL · 650W Bronze｜5910｜ドスパラ通販
 Palit GeForce GTX 1050 Ti StormX 4GB（末尾7755）｜5500｜ハードオフ 吉川店
 GeForce GTX 1060 6GB｜7700｜ハードオフ 葛飾水元店
@@ -67,7 +67,7 @@ ASUS H97-PRO｜1100｜ハードオフ（支店未確認）
 HP OMEN Obelisk · Core i7-9700K / RTX 2070 SUPER｜44000｜ハードオフ 越谷花田店
 GALLERIA RT5 · Ryzen 5 2600 / RTX 2060｜55000｜ハードオフ 越谷花田店
 HP M01-F0107JP · Ryzen 3 3200G / Vega 8｜27500｜ハードオフ 越谷花田店
-ADATA ノートPC用 DDR4 SO-DIMM 8GB（4GB×2）｜4400｜ハードオフ 越谷花田店
+ADATA AD4S2666W4G19-BSSF DDR4-2666 SO-DIMM 4GB×2｜4400｜ハードオフ 越谷花田店
 ADATA DDR5-4800 16GB（8GB×2）｜27500｜ハードオフ 越谷花田店
 BUFFALO 外付けSSD 1TB · 詳細型番未確認｜11000｜ハードオフ 越谷花田店
 BUFFALO SSD-PUT250U3-BKC · 外付けSSD 250GB｜5500｜ハードオフ 越谷花田店
@@ -83,10 +83,22 @@ M.2 SSD 1TB · 型番未確認（電源投入911回）｜22000｜ハードオフ
 Micron ノートPC用 DDR4 SO-DIMM 16GB（8GB×2）｜11000｜ハードオフ 越谷花田店
 Nextorage M.2 SSD 1TB · ヒートシンク付き｜22000｜ハードオフ 越谷花田店
 Palit GeForce GTX 1060 StormX｜6600｜ハードオフ 越谷花田店
-Samsung ノートPC用 DDR4 SO-DIMM 8GB（4GB×2）｜4400｜ハードオフ 越谷花田店
+Samsung DDR4-2133 SO-DIMM 4GB×2｜4400｜ハードオフ 越谷花田店
 SPD M.2 SSD 512GB · 詳細型番未確認｜11000｜ハードオフ 越谷花田店
 WINTEN M.2 SATA SSD 512GB｜11000｜ハードオフ 越谷花田店
 XREAL ARグラス · Beamの箱あり｜33000｜ハードオフ 越谷花田店
+Crucial / CFD DDR4-2666 8GB×2｜8800｜ハードオフ 越谷花田店
+Crucial DDR4-2133 8GB×2｜8800｜ハードオフ 越谷花田店
+Crucial DDR4-2133 8GB×2｜8800｜ハードオフ 越谷花田店
+SK hynix DDR4-2666 8GB×2｜8800｜ハードオフ 越谷花田店
+HyperX FURY DDR4 8GB×2｜11000｜ハードオフ 越谷花田店
+HyperX FURY DDR4 8GB×2｜8800｜ハードオフ 越谷花田店
+DDR4 8GB×2（緑基板・裏面）｜11000｜ハードオフ 越谷花田店
+DDR4 8GB×2（赤色ヒートシンク）｜11000｜ハードオフ 越谷花田店
+DDR4 8GB×2（右列上段）｜11000｜ハードオフ 越谷花田店
+Samsung DDR4 8GB×2（右列下段）｜11000｜ハードオフ 越谷花田店
+Samsung DDR4 8GB×2（右列中段）｜11000｜ハードオフ 越谷花田店
+DDR4 8GB×2（メーカー・速度未確認）｜8800｜ハードオフ 越谷花田店
 HP QV996AV · Core i5-3570｜4400｜ハードオフ 吉川店
 HP Z210 · Xeon E3-1225｜1650｜ハードオフ 吉川店
 Lenovo M720e · i5-9400｜16500｜ハードオフ（支店未確認）
