@@ -1,5 +1,5 @@
 {
-  "count": 511,
+  "count": 518,
   "currency": "JPY",
   "parts": [
     {
@@ -3262,7 +3262,7 @@
       "upgrade": "未確認",
       "warranty": "3か月保証",
       "damage": "",
-      "memo": "店頭写真 IMG_2017。2023年、Micro ATX、Intel B760、LGA1700、DDR4。値札にBIOS起動確認済み、本体のみと記載。 商品番号2014070000108603。",
+      "memo": "店頭写真 IMG_2017。2023年、Micro ATX、Intel B760、LGA1700、DDR4。値札にBIOS起動確認済み、本体のみと記載。 商品番号2014070000108603。 2026-12-12 店頭写真 IMG_2350。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -3274,6 +3274,10 @@
         {
           "date": "2026-12-01",
           "price": 8800
+        },
+        {
+          "date": "2026-12-12",
+          "price": 8800
         }
       ],
       "demo": false,
@@ -3282,8 +3286,8 @@
       "memory": "DDR4",
       "revision": 0,
       "category": "マザーボード",
-      "specs": "ASUS PRIME B760M-A D4 / LGA1700 / DDR4 / 店頭写真 IMG_2017。2023年、Micro ATX、Intel B760、LGA1700、DDR4。値札にBIOS起動確認済み、本体のみと記載。 商品番号2014070000108603。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "ASUS PRIME B760M-A D4 / LGA1700 / DDR4 / 店頭写真 IMG_2017。2023年、Micro ATX、Intel B760、LGA1700、DDR4。値札にBIOS起動確認済み、本体のみと記載。 商品番号2014070000108603。 2026-12-12 店頭写真 IMG_2350。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "LGA1700",
         "memory": "DDR4",
@@ -3291,7 +3295,9 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "unknownPrice": false,
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-desktops-20261201-2014070000100543",
@@ -3758,7 +3764,7 @@
       "upgrade": "未確認",
       "warranty": "3か月保証",
       "damage": "",
-      "memo": "店頭写真 IMG_2007。AM4、3.6GHz。化粧箱・ガイド・ファン付き。値札に動作未確認、返金保証の記載あり。 商品番号2014070000109125。",
+      "memo": "店頭写真 IMG_2007。AM4、3.6GHz。化粧箱・ガイド・ファン付き。値札に動作未確認、返金保証の記載あり。 商品番号2014070000109125。 2026-12-12 店頭写真 IMG_2345。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -3770,6 +3776,10 @@
         {
           "date": "2026-12-01",
           "price": 13200
+        },
+        {
+          "date": "2026-12-12",
+          "price": 13200
         }
       ],
       "demo": false,
@@ -3779,8 +3789,8 @@
       "memory": "未確認",
       "revision": 0,
       "category": "CPU",
-      "specs": "AMD Ryzen 7 3700X / AM4 / 未確認 / 店頭写真 IMG_2007。AM4、3.6GHz。化粧箱・ガイド・ファン付き。値札に動作未確認、返金保証の記載あり。 商品番号2014070000109125。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "AMD Ryzen 7 3700X / AM4 / 未確認 / 店頭写真 IMG_2007。AM4、3.6GHz。化粧箱・ガイド・ファン付き。値札に動作未確認、返金保証の記載あり。 商品番号2014070000109125。 2026-12-12 店頭写真 IMG_2345。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "AM4",
         "memory": "未確認",
@@ -3788,7 +3798,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-components-20261201-2014070000109236",
@@ -4082,7 +4093,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2006。手前左。電源投入2,927回、使用16,425時間。型番未確認。",
+      "memo": "店頭写真 IMG_2006。手前左。電源投入2,927回、使用16,425時間。型番未確認。 2026-12-12 店頭写真 IMG_2345。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -4094,6 +4105,10 @@
         {
           "date": "2026-12-01",
           "price": 2750
+        },
+        {
+          "date": "2026-12-12",
+          "price": 2750
         }
       ],
       "demo": false,
@@ -4103,8 +4118,8 @@
       "memory": "未確認",
       "revision": 0,
       "category": "SSD／HDD",
-      "specs": "M.2 SSD 128GB（16,425時間） / 未確認 / 未確認 / 店頭写真 IMG_2006。手前左。電源投入2,927回、使用16,425時間。型番未確認。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "M.2 SSD 128GB（16,425時間） / 未確認 / 未確認 / 店頭写真 IMG_2006。手前左。電源投入2,927回、使用16,425時間。型番未確認。 2026-12-12 店頭写真 IMG_2345。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "未確認",
@@ -4112,7 +4127,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-components-20261201-m2-128-1399",
@@ -4128,7 +4144,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2006。手前中央左。電源投入2,136回、使用1,399時間。型番未確認。",
+      "memo": "店頭写真 IMG_2006。手前中央左。電源投入2,136回、使用1,399時間。型番未確認。 2026-12-12 店頭写真 IMG_2345。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -4140,6 +4156,10 @@
         {
           "date": "2026-12-01",
           "price": 2750
+        },
+        {
+          "date": "2026-12-12",
+          "price": 2750
         }
       ],
       "demo": false,
@@ -4149,8 +4169,8 @@
       "memory": "未確認",
       "revision": 0,
       "category": "SSD／HDD",
-      "specs": "M.2 SSD 128GB（1,399時間） / 未確認 / 未確認 / 店頭写真 IMG_2006。手前中央左。電源投入2,136回、使用1,399時間。型番未確認。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "M.2 SSD 128GB（1,399時間） / 未確認 / 未確認 / 店頭写真 IMG_2006。手前中央左。電源投入2,136回、使用1,399時間。型番未確認。 2026-12-12 店頭写真 IMG_2345。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "未確認",
@@ -4158,7 +4178,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-components-20261201-m2-128-1962",
@@ -4174,7 +4195,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2006。手前中央右。電源投入1,519回、使用1,962時間。型番未確認。",
+      "memo": "店頭写真 IMG_2006。手前中央右。電源投入1,519回、使用1,962時間。型番未確認。 2026-12-12 店頭写真 IMG_2345。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -4186,6 +4207,10 @@
         {
           "date": "2026-12-01",
           "price": 2750
+        },
+        {
+          "date": "2026-12-12",
+          "price": 2750
         }
       ],
       "demo": false,
@@ -4195,8 +4220,8 @@
       "memory": "未確認",
       "revision": 0,
       "category": "SSD／HDD",
-      "specs": "SK hynix M.2 SSD 128GB（1,962時間） / 未確認 / 未確認 / 店頭写真 IMG_2006。手前中央右。電源投入1,519回、使用1,962時間。型番未確認。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "SK hynix M.2 SSD 128GB（1,962時間） / 未確認 / 未確認 / 店頭写真 IMG_2006。手前中央右。電源投入1,519回、使用1,962時間。型番未確認。 2026-12-12 店頭写真 IMG_2345。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "未確認",
@@ -4204,7 +4229,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-components-20261201-m2-500-11673",
@@ -4220,7 +4246,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2006。奥の白札。電源投入2,612回、使用11,673時間。型番未確認。",
+      "memo": "店頭写真 IMG_2006。奥の白札。電源投入2,612回、使用11,673時間。型番未確認。 2026-12-12 店頭写真 IMG_2345。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -4232,6 +4258,10 @@
         {
           "date": "2026-12-01",
           "price": 7700
+        },
+        {
+          "date": "2026-12-12",
+          "price": 7700
         }
       ],
       "demo": false,
@@ -4241,8 +4271,8 @@
       "memory": "未確認",
       "revision": 0,
       "category": "SSD／HDD",
-      "specs": "M.2 SSD 500GB（11,673時間） / 未確認 / 未確認 / 店頭写真 IMG_2006。奥の白札。電源投入2,612回、使用11,673時間。型番未確認。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "M.2 SSD 500GB（11,673時間） / 未確認 / 未確認 / 店頭写真 IMG_2006。奥の白札。電源投入2,612回、使用11,673時間。型番未確認。 2026-12-12 店頭写真 IMG_2345。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "未確認",
@@ -4250,7 +4280,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-components-20261201-2014070000109727",
@@ -4266,7 +4297,7 @@
       "upgrade": "未確認",
       "warranty": "3か月保証",
       "damage": "",
-      "memo": "店頭写真 IMG_2006。電源投入281回、使用13,942時間。本体のみ。 商品番号2014070000109727。",
+      "memo": "店頭写真 IMG_2006。電源投入281回、使用13,942時間。本体のみ。 商品番号2014070000109727。 2026-12-12 店頭写真 IMG_2346。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -4278,6 +4309,10 @@
         {
           "date": "2026-12-01",
           "price": 11000
+        },
+        {
+          "date": "2026-12-12",
+          "price": 11000
         }
       ],
       "demo": false,
@@ -4287,8 +4322,8 @@
       "memory": "未確認",
       "revision": 0,
       "category": "SSD／HDD",
-      "specs": "Western Digital SDBPNTY-512G-1012 · M.2 SSD 512GB（末尾9727） / 未確認 / 未確認 / 店頭写真 IMG_2006。電源投入281回、使用13,942時間。本体のみ。 商品番号2014070000109727。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "Western Digital SDBPNTY-512G-1012 · M.2 SSD 512GB（末尾9727） / 未確認 / 未確認 / 店頭写真 IMG_2006。電源投入281回、使用13,942時間。本体のみ。 商品番号2014070000109727。 2026-12-12 店頭写真 IMG_2346。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "未確認",
@@ -4296,7 +4331,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-components-20261201-2014070000109726",
@@ -4312,7 +4348,7 @@
       "upgrade": "未確認",
       "warranty": "3か月保証",
       "damage": "",
-      "memo": "店頭写真 IMG_2006。電源投入816回、使用805時間。本体のみ。 商品番号2014070000109726。",
+      "memo": "店頭写真 IMG_2006。電源投入816回、使用805時間。本体のみ。 商品番号2014070000109726。 2026-12-12 店頭写真 IMG_2345。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -4324,6 +4360,10 @@
         {
           "date": "2026-12-01",
           "price": 11000
+        },
+        {
+          "date": "2026-12-12",
+          "price": 11000
         }
       ],
       "demo": false,
@@ -4333,8 +4373,8 @@
       "memory": "未確認",
       "revision": 0,
       "category": "SSD／HDD",
-      "specs": "Western Digital SDBPNTY-512G-1012 · M.2 SSD 512GB（末尾9726） / 未確認 / 未確認 / 店頭写真 IMG_2006。電源投入816回、使用805時間。本体のみ。 商品番号2014070000109726。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "Western Digital SDBPNTY-512G-1012 · M.2 SSD 512GB（末尾9726） / 未確認 / 未確認 / 店頭写真 IMG_2006。電源投入816回、使用805時間。本体のみ。 商品番号2014070000109726。 2026-12-12 店頭写真 IMG_2345。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "未確認",
@@ -4342,7 +4382,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-components-20261201-2014070000109262",
@@ -4358,7 +4399,7 @@
       "upgrade": "未確認",
       "warranty": "3か月保証",
       "damage": "",
-      "memo": "店頭写真 IMG_2006。M.2 2280、PCIe Gen4。ヒートシンク付き。電源投入2,785回、使用5,117時間。 商品番号2014070000109262。",
+      "memo": "店頭写真 IMG_2006。M.2 2280、PCIe Gen4。ヒートシンク付き。電源投入2,785回、使用5,117時間。 商品番号2014070000109262。 2026-12-12 店頭写真 IMG_2346。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -4370,6 +4411,10 @@
         {
           "date": "2026-12-01",
           "price": 33000
+        },
+        {
+          "date": "2026-12-12",
+          "price": 33000
         }
       ],
       "demo": false,
@@ -4379,8 +4424,8 @@
       "memory": "未確認",
       "revision": 0,
       "category": "SSD／HDD",
-      "specs": "G-STRATEGY NV47002TBY3G1 · M.2 SSD 2TB / 未確認 / 未確認 / 店頭写真 IMG_2006。M.2 2280、PCIe Gen4。ヒートシンク付き。電源投入2,785回、使用5,117時間。 商品番号2014070000109262。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "G-STRATEGY NV47002TBY3G1 · M.2 SSD 2TB / 未確認 / 未確認 / 店頭写真 IMG_2006。M.2 2280、PCIe Gen4。ヒートシンク付き。電源投入2,785回、使用5,117時間。 商品番号2014070000109262。 2026-12-12 店頭写真 IMG_2346。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "未確認",
@@ -4388,7 +4433,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-components-20261201-buffalo-ssd-put500u3-bka",
@@ -4404,7 +4450,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2006。スティック型。化粧箱・ガイド付き。保証欄は写真外。",
+      "memo": "店頭写真 IMG_2006。スティック型。化粧箱・ガイド付き。保証欄は写真外。 2026-12-12 店頭写真 IMG_2346。保証3か月、電源投入350回、使用177時間と値札に記載。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -4416,6 +4462,10 @@
         {
           "date": "2026-12-01",
           "price": 8800
+        },
+        {
+          "date": "2026-12-12",
+          "price": 8800
         }
       ],
       "demo": false,
@@ -4426,8 +4476,8 @@
       "buildExcluded": true,
       "revision": 0,
       "category": "SSD／HDD",
-      "specs": "Buffalo SSD-PUT500U3-BKA · 外付けSSD 500GB / 未確認 / 未確認 / 店頭写真 IMG_2006。スティック型。化粧箱・ガイド付き。保証欄は写真外。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "Buffalo SSD-PUT500U3-BKA · 外付けSSD 500GB / 未確認 / 未確認 / 店頭写真 IMG_2006。スティック型。化粧箱・ガイド付き。保証欄は写真外。 2026-12-12 店頭写真 IMG_2346。保証3か月、電源投入350回、使用177時間と値札に記載。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "未確認",
@@ -4435,7 +4485,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": true
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-components-20261201-hfs512gde9x080n-521",
@@ -4451,7 +4502,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2007。上段左。電源投入521回。使用時間と保証欄は隣の値札で隠れている。本体のみ。",
+      "memo": "店頭写真 IMG_2007。上段左。電源投入521回。使用時間と保証欄は隣の値札で隠れている。本体のみ。 2026-12-12 店頭写真 IMG_2346。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -4463,6 +4514,10 @@
         {
           "date": "2026-12-01",
           "price": 11000
+        },
+        {
+          "date": "2026-12-12",
+          "price": 11000
         }
       ],
       "demo": false,
@@ -4472,8 +4527,8 @@
       "memory": "未確認",
       "revision": 0,
       "category": "SSD／HDD",
-      "specs": "SK hynix HFS512GDE9X080N FA · M.2 SSD 512GB（投入521回） / 未確認 / 未確認 / 店頭写真 IMG_2007。上段左。電源投入521回。使用時間と保証欄は隣の値札で隠れている。本体のみ。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "SK hynix HFS512GDE9X080N FA · M.2 SSD 512GB（投入521回） / 未確認 / 未確認 / 店頭写真 IMG_2007。上段左。電源投入521回。使用時間と保証欄は隣の値札で隠れている。本体のみ。 2026-12-12 店頭写真 IMG_2346。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "未確認",
@@ -4481,7 +4536,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-components-20261201-2014070000109728",
@@ -4497,7 +4553,7 @@
       "upgrade": "未確認",
       "warranty": "3か月保証",
       "damage": "",
-      "memo": "店頭写真 IMG_2007。電源投入628回、使用11,978時間。本体のみ。 商品番号2014070000109728。",
+      "memo": "店頭写真 IMG_2007。電源投入628回、使用11,978時間。本体のみ。 商品番号2014070000109728。 2026-12-12 店頭写真 IMG_2346。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -4509,6 +4565,10 @@
         {
           "date": "2026-12-01",
           "price": 11000
+        },
+        {
+          "date": "2026-12-12",
+          "price": 11000
         }
       ],
       "demo": false,
@@ -4519,8 +4579,8 @@
       "extraPhoto": 2009,
       "revision": 0,
       "category": "SSD／HDD",
-      "specs": "SK hynix HFS512GDE9X080N FA · M.2 SSD 512GB（末尾9728） / 未確認 / 未確認 / 店頭写真 IMG_2007。電源投入628回、使用11,978時間。本体のみ。 商品番号2014070000109728。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "SK hynix HFS512GDE9X080N FA · M.2 SSD 512GB（末尾9728） / 未確認 / 未確認 / 店頭写真 IMG_2007。電源投入628回、使用11,978時間。本体のみ。 商品番号2014070000109728。 2026-12-12 店頭写真 IMG_2346。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "未確認",
@@ -4528,7 +4588,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-components-20261201-kxg60znv512g-927",
@@ -4544,7 +4605,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2007。上段中央左。電源投入927回。使用時間と保証欄は隣の値札で隠れている。本体のみ。",
+      "memo": "店頭写真 IMG_2007。上段中央左。電源投入927回。使用時間と保証欄は隣の値札で隠れている。本体のみ。 2026-12-12 店頭写真 IMG_2346。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -4556,6 +4617,10 @@
         {
           "date": "2026-12-01",
           "price": 11000
+        },
+        {
+          "date": "2026-12-12",
+          "price": 11000
         }
       ],
       "demo": false,
@@ -4565,8 +4630,8 @@
       "memory": "未確認",
       "revision": 0,
       "category": "SSD／HDD",
-      "specs": "Kioxia KXG60ZNV512G · M.2 SSD 512GB（投入927回） / 未確認 / 未確認 / 店頭写真 IMG_2007。上段中央左。電源投入927回。使用時間と保証欄は隣の値札で隠れている。本体のみ。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "Kioxia KXG60ZNV512G · M.2 SSD 512GB（投入927回） / 未確認 / 未確認 / 店頭写真 IMG_2007。上段中央左。電源投入927回。使用時間と保証欄は隣の値札で隠れている。本体のみ。 2026-12-12 店頭写真 IMG_2346。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "未確認",
@@ -4574,7 +4639,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-components-20261201-2014070000109731",
@@ -4627,7 +4693,7 @@
       "name": "M.2 SSD 1TB · アダプター・ヒートシンク付き",
       "cat": 4,
       "store": "ハードオフ 吉川店",
-      "price": null,
+      "price": 16500,
       "ship": 0,
       "travel": 0,
       "state": "未確認",
@@ -4636,7 +4702,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2009。電源投入4,503回、使用12,359時間。型番・価格は判読困難。",
+      "memo": "店頭写真 IMG_2009。電源投入4,503回、使用12,359時間。型番・価格は判読困難。 2026-12-12 店頭写真 IMG_2341。PCIeアダプター・ヒートシンク付き。電源投入4,503回、使用12,359時間。型番未確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -4644,16 +4710,21 @@
       "cool": false,
       "excluded": false,
       "checks": [],
-      "history": [],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "price": 16500
+        }
+      ],
       "demo": false,
-      "unknownPrice": true,
+      "unknownPrice": false,
       "photo": 2009,
       "socket": "未確認",
       "memory": "未確認",
       "revision": 0,
       "category": "SSD／HDD",
-      "specs": "M.2 SSD 1TB · アダプター・ヒートシンク付き / 未確認 / 未確認 / 店頭写真 IMG_2009。電源投入4,503回、使用12,359時間。型番・価格は判読困難。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "M.2 SSD 1TB · アダプター・ヒートシンク付き / 未確認 / 未確認 / 店頭写真 IMG_2009。電源投入4,503回、使用12,359時間。型番・価格は判読困難。 2026-12-12 店頭写真 IMG_2341。PCIeアダプター・ヒートシンク付き。電源投入4,503回、使用12,359時間。型番未確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "未確認",
@@ -4661,7 +4732,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-components-20261201-cfd-panram-value",
@@ -4677,7 +4749,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2008。パッケージ入りデスクトップ用DIMM。容量と型番は判読困難。",
+      "memo": "店頭写真 IMG_2008。パッケージ入りデスクトップ用DIMM。容量と型番は判読困難。 2026-12-12 店頭写真 IMG_2346。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -4689,6 +4761,10 @@
         {
           "date": "2026-12-01",
           "price": 5500
+        },
+        {
+          "date": "2026-12-12",
+          "price": 5500
         }
       ],
       "demo": false,
@@ -4698,8 +4774,8 @@
       "memory": "DDR4",
       "revision": 0,
       "category": "メモリ",
-      "specs": "CFD Panram Value Series · DDR4（容量未確認） / 未確認 / DDR4 / 店頭写真 IMG_2008。パッケージ入りデスクトップ用DIMM。容量と型番は判読困難。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "CFD Panram Value Series · DDR4（容量未確認） / 未確認 / DDR4 / 店頭写真 IMG_2008。パッケージ入りデスクトップ用DIMM。容量と型番は判読困難。 2026-12-12 店頭写真 IMG_2346。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "DDR4",
@@ -4707,7 +4783,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-components-20261201-2014070000109530",
@@ -4771,7 +4848,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2008。値札はDDR4と表記。モジュールの型番とIntelの検証リストでDDR3L-1600を確認。",
+      "memo": "店頭写真 IMG_2008。値札はDDR4と表記。モジュールの型番とIntelの検証リストでDDR3L-1600を確認。 2026-12-12 店頭写真 IMG_2341。今回も値札DDR4表記だが、既存の型番判定DDR3Lを維持。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -4783,6 +4860,10 @@
         {
           "date": "2026-12-01",
           "price": 11000
+        },
+        {
+          "date": "2026-12-12",
+          "price": 11000
         }
       ],
       "demo": false,
@@ -4793,8 +4874,8 @@
       "buildExcluded": true,
       "revision": 0,
       "category": "メモリ",
-      "specs": "Samsung M471B1G73DB0-YK0 · DDR3L SO-DIMM 8GB×2 / 未確認 / DDR3L / 店頭写真 IMG_2008。値札はDDR4と表記。モジュールの型番とIntelの検証リストでDDR3L-1600を確認。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "Samsung M471B1G73DB0-YK0 · DDR3L SO-DIMM 8GB×2 / 未確認 / DDR3L / 店頭写真 IMG_2008。値札はDDR4と表記。モジュールの型番とIntelの検証リストでDDR3L-1600を確認。 2026-12-12 店頭写真 IMG_2341。今回も値札DDR4表記だが、既存の型番判定DDR3Lを維持。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "DDR3L",
@@ -4802,7 +4883,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": true
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-components-20261201-m378a5244c80-upright",
@@ -4818,7 +4900,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2008。奥の縦置き袋。デスクトップ用DIMM。",
+      "memo": "店頭写真 IMG_2008。奥の縦置き袋。デスクトップ用DIMM。 2026-12-12 店頭写真 IMG_2341。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -4830,6 +4912,10 @@
         {
           "date": "2026-12-01",
           "price": 2200
+        },
+        {
+          "date": "2026-12-12",
+          "price": 2200
         }
       ],
       "demo": false,
@@ -4839,8 +4925,8 @@
       "memory": "DDR4",
       "revision": 0,
       "category": "メモリ",
-      "specs": "Samsung M378A5244C80 · DDR4-2666 4GB（奥） / 未確認 / DDR4 / 店頭写真 IMG_2008。奥の縦置き袋。デスクトップ用DIMM。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "Samsung M378A5244C80 · DDR4-2666 4GB（奥） / 未確認 / DDR4 / 店頭写真 IMG_2008。奥の縦置き袋。デスクトップ用DIMM。 2026-12-12 店頭写真 IMG_2341。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "DDR4",
@@ -4848,7 +4934,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-components-20261201-m378a5244c80-flat",
@@ -4864,7 +4951,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2010。手前左から2番目。同じ型番の奥の個体とは別の袋。",
+      "memo": "店頭写真 IMG_2010。手前左から2番目。同じ型番の奥の個体とは別の袋。 2026-12-12 店頭写真 IMG_2347。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -4876,6 +4963,10 @@
         {
           "date": "2026-12-01",
           "price": 2200
+        },
+        {
+          "date": "2026-12-12",
+          "price": 2200
         }
       ],
       "demo": false,
@@ -4885,8 +4976,8 @@
       "memory": "DDR4",
       "revision": 0,
       "category": "メモリ",
-      "specs": "Samsung M378A5244C80 · DDR4-2666 4GB（手前） / 未確認 / DDR4 / 店頭写真 IMG_2010。手前左から2番目。同じ型番の奥の個体とは別の袋。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "Samsung M378A5244C80 · DDR4-2666 4GB（手前） / 未確認 / DDR4 / 店頭写真 IMG_2010。手前左から2番目。同じ型番の奥の個体とは別の袋。 2026-12-12 店頭写真 IMG_2347。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "DDR4",
@@ -4894,7 +4985,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-components-20261201-m391a4g43mb1",
@@ -4910,7 +5002,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2008。値札の型番表記はM391A4G43MB1。ECCの有無と正確な型番は現物確認が必要。",
+      "memo": "店頭写真 IMG_2008。値札の型番表記はM391A4G43MB1。ECCの有無と正確な型番は現物確認が必要。 2026-12-12 店頭写真 IMG_2348。値札8GB表記。実容量・ECC対応は型番と現物で要確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -4922,6 +5014,10 @@
         {
           "date": "2026-12-01",
           "price": 4950
+        },
+        {
+          "date": "2026-12-12",
+          "price": 4950
         }
       ],
       "demo": false,
@@ -4932,8 +5028,8 @@
       "buildExcluded": true,
       "revision": 0,
       "category": "メモリ",
-      "specs": "Samsung DDR4-2666 8GB · Lenovoラベル付き / 未確認 / DDR4 / 店頭写真 IMG_2008。値札の型番表記はM391A4G43MB1。ECCの有無と正確な型番は現物確認が必要。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "Samsung DDR4-2666 8GB · Lenovoラベル付き / 未確認 / DDR4 / 店頭写真 IMG_2008。値札の型番表記はM391A4G43MB1。ECCの有無と正確な型番は現物確認が必要。 2026-12-12 店頭写真 IMG_2348。値札8GB表記。実容量・ECC対応は型番と現物で要確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "DDR4",
@@ -4941,7 +5037,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": true
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-components-20261201-hma41gs6afr8n",
@@ -4957,7 +5054,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2008。手前の中央左。ノート用SO-DIMM。",
+      "memo": "店頭写真 IMG_2008。手前の中央左。ノート用SO-DIMM。 2026-12-12 店頭写真 IMG_2347。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -4969,6 +5066,10 @@
         {
           "date": "2026-12-01",
           "price": 5500
+        },
+        {
+          "date": "2026-12-12",
+          "price": 5500
         }
       ],
       "demo": false,
@@ -4979,8 +5080,8 @@
       "buildExcluded": true,
       "revision": 0,
       "category": "メモリ",
-      "specs": "SK hynix HMA41GS6AFR8N · DDR4-2133 SO-DIMM 8GB / 未確認 / DDR4 / 店頭写真 IMG_2008。手前の中央左。ノート用SO-DIMM。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "SK hynix HMA41GS6AFR8N · DDR4-2133 SO-DIMM 8GB / 未確認 / DDR4 / 店頭写真 IMG_2008。手前の中央左。ノート用SO-DIMM。 2026-12-12 店頭写真 IMG_2347。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "DDR4",
@@ -4988,7 +5089,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": true
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-components-20261201-hma81gs6afr8n",
@@ -5004,7 +5106,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2008。手前の中央右。ノート用SO-DIMM。",
+      "memo": "店頭写真 IMG_2008。手前の中央右。ノート用SO-DIMM。 2026-12-12 店頭写真 IMG_2347。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -5016,6 +5118,10 @@
         {
           "date": "2026-12-01",
           "price": 5500
+        },
+        {
+          "date": "2026-12-12",
+          "price": 5500
         }
       ],
       "demo": false,
@@ -5026,8 +5132,8 @@
       "buildExcluded": true,
       "revision": 0,
       "category": "メモリ",
-      "specs": "SK hynix HMA81GS6AFR8N · DDR4-2133 SO-DIMM 8GB / 未確認 / DDR4 / 店頭写真 IMG_2008。手前の中央右。ノート用SO-DIMM。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "SK hynix HMA81GS6AFR8N · DDR4-2133 SO-DIMM 8GB / 未確認 / DDR4 / 店頭写真 IMG_2008。手前の中央右。ノート用SO-DIMM。 2026-12-12 店頭写真 IMG_2347。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "DDR4",
@@ -5035,7 +5141,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": true
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-components-20261201-m471a1k43bb0-back",
@@ -5051,7 +5158,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2008。手前の棚の中央奥。ノート用SO-DIMM。",
+      "memo": "店頭写真 IMG_2008。手前の棚の中央奥。ノート用SO-DIMM。 2026-12-12 店頭写真 IMG_2347。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -5063,6 +5170,10 @@
         {
           "date": "2026-12-01",
           "price": 5500
+        },
+        {
+          "date": "2026-12-12",
+          "price": 5500
         }
       ],
       "demo": false,
@@ -5073,8 +5184,8 @@
       "buildExcluded": true,
       "revision": 0,
       "category": "メモリ",
-      "specs": "Samsung M471A1K43BB0 · DDR4-2133 SO-DIMM 8GB（奥） / 未確認 / DDR4 / 店頭写真 IMG_2008。手前の棚の中央奥。ノート用SO-DIMM。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "Samsung M471A1K43BB0 · DDR4-2133 SO-DIMM 8GB（奥） / 未確認 / DDR4 / 店頭写真 IMG_2008。手前の棚の中央奥。ノート用SO-DIMM。 2026-12-12 店頭写真 IMG_2347。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "DDR4",
@@ -5082,7 +5193,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": true
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-components-20261201-m471a1k43bb0-front",
@@ -5098,7 +5210,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2008。前列右寄り。ノート用SO-DIMM。中央奥の同型番とは別の袋。",
+      "memo": "店頭写真 IMG_2008。前列右寄り。ノート用SO-DIMM。中央奥の同型番とは別の袋。 2026-12-12 店頭写真 IMG_2347。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -5110,6 +5222,10 @@
         {
           "date": "2026-12-01",
           "price": 5500
+        },
+        {
+          "date": "2026-12-12",
+          "price": 5500
         }
       ],
       "demo": false,
@@ -5120,8 +5236,8 @@
       "buildExcluded": true,
       "revision": 0,
       "category": "メモリ",
-      "specs": "Samsung M471A1K43BB0 · DDR4-2133 SO-DIMM 8GB（手前） / 未確認 / DDR4 / 店頭写真 IMG_2008。前列右寄り。ノート用SO-DIMM。中央奥の同型番とは別の袋。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "Samsung M471A1K43BB0 · DDR4-2133 SO-DIMM 8GB（手前） / 未確認 / DDR4 / 店頭写真 IMG_2008。前列右寄り。ノート用SO-DIMM。中央奥の同型番とは別の袋。 2026-12-12 店頭写真 IMG_2347。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "DDR4",
@@ -5129,7 +5245,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": true
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-components-20261201-m471a5244cb0-ctd",
@@ -5145,7 +5262,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2008。手前左。ノート用SO-DIMM。",
+      "memo": "店頭写真 IMG_2008。手前左。ノート用SO-DIMM。 2026-12-12 店頭写真 IMG_2347。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -5157,6 +5274,10 @@
         {
           "date": "2026-12-01",
           "price": 5500
+        },
+        {
+          "date": "2026-12-12",
+          "price": 5500
         }
       ],
       "demo": false,
@@ -5167,8 +5288,8 @@
       "buildExcluded": true,
       "revision": 0,
       "category": "メモリ",
-      "specs": "Samsung M471A5244CB0-CTD · DDR4 SO-DIMM 4GB×2 / 未確認 / DDR4 / 店頭写真 IMG_2008。手前左。ノート用SO-DIMM。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "Samsung M471A5244CB0-CTD · DDR4 SO-DIMM 4GB×2 / 未確認 / DDR4 / 店頭写真 IMG_2008。手前左。ノート用SO-DIMM。 2026-12-12 店頭写真 IMG_2347。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "DDR4",
@@ -5176,7 +5297,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": true
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-components-20261201-mta4atf51264hz-left",
@@ -5192,7 +5314,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2008。前列左寄り。ノート用SO-DIMM。",
+      "memo": "店頭写真 IMG_2008。前列左寄り。ノート用SO-DIMM。 2026-12-12 店頭写真 IMG_2347。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -5204,6 +5326,10 @@
         {
           "date": "2026-12-01",
           "price": 2750
+        },
+        {
+          "date": "2026-12-12",
+          "price": 2750
         }
       ],
       "demo": false,
@@ -5214,8 +5340,8 @@
       "buildExcluded": true,
       "revision": 0,
       "category": "メモリ",
-      "specs": "Micron MTA4ATF51264HZ · DDR4-2400 SO-DIMM 4GB / 未確認 / DDR4 / 店頭写真 IMG_2008。前列左寄り。ノート用SO-DIMM。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "Micron MTA4ATF51264HZ · DDR4-2400 SO-DIMM 4GB / 未確認 / DDR4 / 店頭写真 IMG_2008。前列左寄り。ノート用SO-DIMM。 2026-12-12 店頭写真 IMG_2347。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "DDR4",
@@ -5223,7 +5349,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": true
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-components-20261201-mta4atf5-center",
@@ -5239,7 +5366,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2008。前列中央。ノート用SO-DIMM。型番の後半は隠れている。",
+      "memo": "店頭写真 IMG_2008。前列中央。ノート用SO-DIMM。型番の後半は隠れている。 2026-12-12 店頭写真 IMG_2347。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -5251,6 +5378,10 @@
         {
           "date": "2026-12-01",
           "price": 2750
+        },
+        {
+          "date": "2026-12-12",
+          "price": 2750
         }
       ],
       "demo": false,
@@ -5261,8 +5392,8 @@
       "buildExcluded": true,
       "revision": 0,
       "category": "メモリ",
-      "specs": "Micron MTA4ATF5… · DDR4-2400 SO-DIMM 4GB / 未確認 / DDR4 / 店頭写真 IMG_2008。前列中央。ノート用SO-DIMM。型番の後半は隠れている。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "Micron MTA4ATF5… · DDR4-2400 SO-DIMM 4GB / 未確認 / DDR4 / 店頭写真 IMG_2008。前列中央。ノート用SO-DIMM。型番の後半は隠れている。 2026-12-12 店頭写真 IMG_2347。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "DDR4",
@@ -5270,7 +5401,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": true
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-components-20261201-hma451u6afr8n-left",
@@ -5286,7 +5418,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2010。手前左端。デスクトップ用DIMM。",
+      "memo": "店頭写真 IMG_2010。手前左端。デスクトップ用DIMM。 2026-12-12 店頭写真 IMG_2347。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -5298,6 +5430,10 @@
         {
           "date": "2026-12-01",
           "price": 2200
+        },
+        {
+          "date": "2026-12-12",
+          "price": 2200
         }
       ],
       "demo": false,
@@ -5307,8 +5443,8 @@
       "memory": "DDR4",
       "revision": 0,
       "category": "メモリ",
-      "specs": "SK hynix HMA451U6AFR8N · DDR4-2133 4GB（左） / 未確認 / DDR4 / 店頭写真 IMG_2010。手前左端。デスクトップ用DIMM。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "SK hynix HMA451U6AFR8N · DDR4-2133 4GB（左） / 未確認 / DDR4 / 店頭写真 IMG_2010。手前左端。デスクトップ用DIMM。 2026-12-12 店頭写真 IMG_2347。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "DDR4",
@@ -5316,7 +5452,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-components-20261201-hma451u6afr8n-right",
@@ -5332,7 +5469,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2010。手前左から4番目。同型番の左端とは別の袋。",
+      "memo": "店頭写真 IMG_2010。手前左から4番目。同型番の左端とは別の袋。 2026-12-12 店頭写真 IMG_2348。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -5344,6 +5481,10 @@
         {
           "date": "2026-12-01",
           "price": 2200
+        },
+        {
+          "date": "2026-12-12",
+          "price": 2200
         }
       ],
       "demo": false,
@@ -5353,8 +5494,8 @@
       "memory": "DDR4",
       "revision": 0,
       "category": "メモリ",
-      "specs": "SK hynix HMA451U6AFR8N · DDR4-2133 4GB（右） / 未確認 / DDR4 / 店頭写真 IMG_2010。手前左から4番目。同型番の左端とは別の袋。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "SK hynix HMA451U6AFR8N · DDR4-2133 4GB（右） / 未確認 / DDR4 / 店頭写真 IMG_2010。手前左から4番目。同型番の左端とは別の袋。 2026-12-12 店頭写真 IMG_2348。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "DDR4",
@@ -5362,7 +5503,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-components-20261201-hma451u7afr8n",
@@ -5378,7 +5520,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2010。値札にはPC4-2400Tと記載。ECCの有無と詳細規格は現物確認が必要。",
+      "memo": "店頭写真 IMG_2010。値札にはPC4-2400Tと記載。ECCの有無と詳細規格は現物確認が必要。 2026-12-12 店頭写真 IMG_2348。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -5390,6 +5532,10 @@
         {
           "date": "2026-12-01",
           "price": 2200
+        },
+        {
+          "date": "2026-12-12",
+          "price": 2200
         }
       ],
       "demo": false,
@@ -5400,8 +5546,8 @@
       "buildExcluded": true,
       "revision": 0,
       "category": "メモリ",
-      "specs": "SK hynix HMA451U7AFR8N · DDR4 4GB / 未確認 / DDR4 / 店頭写真 IMG_2010。値札にはPC4-2400Tと記載。ECCの有無と詳細規格は現物確認が必要。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "SK hynix HMA451U7AFR8N · DDR4 4GB / 未確認 / DDR4 / 店頭写真 IMG_2010。値札にはPC4-2400Tと記載。ECCの有無と詳細規格は現物確認が必要。 2026-12-12 店頭写真 IMG_2348。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "DDR4",
@@ -5409,7 +5555,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": true
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-components-20261201-hma851u6afr6n",
@@ -5425,7 +5572,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2010。手前右端。デスクトップ用DIMM。",
+      "memo": "店頭写真 IMG_2010。手前右端。デスクトップ用DIMM。 2026-12-12 店頭写真 IMG_2348。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -5437,6 +5584,10 @@
         {
           "date": "2026-12-01",
           "price": 2200
+        },
+        {
+          "date": "2026-12-12",
+          "price": 2200
         }
       ],
       "demo": false,
@@ -5446,8 +5597,8 @@
       "memory": "DDR4",
       "revision": 0,
       "category": "メモリ",
-      "specs": "SK hynix HMA851U6AFR6N · DDR4-2400 4GB / 未確認 / DDR4 / 店頭写真 IMG_2010。手前右端。デスクトップ用DIMM。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "SK hynix HMA851U6AFR6N · DDR4-2400 4GB / 未確認 / DDR4 / 店頭写真 IMG_2010。手前右端。デスクトップ用DIMM。 2026-12-12 店頭写真 IMG_2348。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "DDR4",
@@ -5455,14 +5606,15 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-components-20261201-w4u2666ps-8",
       "name": "CFD Panram W4U2666PS · DDR4 8GB表記",
       "cat": 3,
       "store": "ハードオフ 吉川店",
-      "price": null,
+      "price": 8800,
       "ship": 0,
       "travel": 0,
       "state": "未確認",
@@ -5471,7 +5623,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2009。背面左の黒いDIMM。型番末尾、枚数、価格は前の商品で隠れている。",
+      "memo": "店頭写真 IMG_2009。背面左の黒いDIMM。型番末尾、枚数、価格は前の商品で隠れている。 2026-12-12 店頭写真 IMG_2341。黒色DIMMが2枚見える。PC4-21300（DDR4-2666）、8GB表記。型番末尾は不鮮明。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -5479,16 +5631,21 @@
       "cool": false,
       "excluded": false,
       "checks": [],
-      "history": [],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "price": 8800
+        }
+      ],
       "demo": false,
-      "unknownPrice": true,
+      "unknownPrice": false,
       "photo": 2009,
       "socket": "未確認",
       "memory": "DDR4",
       "revision": 0,
       "category": "メモリ",
-      "specs": "CFD Panram W4U2666PS · DDR4 8GB表記 / 未確認 / DDR4 / 店頭写真 IMG_2009。背面左の黒いDIMM。型番末尾、枚数、価格は前の商品で隠れている。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "CFD Panram W4U2666PS · DDR4 8GB表記 / 未確認 / DDR4 / 店頭写真 IMG_2009。背面左の黒いDIMM。型番末尾、枚数、価格は前の商品で隠れている。 2026-12-12 店頭写真 IMG_2341。黒色DIMMが2枚見える。PC4-21300（DDR4-2666）、8GB表記。型番末尾は不鮮明。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "DDR4",
@@ -5496,7 +5653,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-components-20261201-c06pa30905310d48c",
@@ -5512,7 +5670,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2009。奥列中央の緑色DIMM。メーカーは判読困難。",
+      "memo": "店頭写真 IMG_2009。奥列中央の緑色DIMM。メーカーは判読困難。 2026-12-12 店頭写真 IMG_2341。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -5524,6 +5682,10 @@
         {
           "date": "2026-12-01",
           "price": 8800
+        },
+        {
+          "date": "2026-12-12",
+          "price": 8800
         }
       ],
       "demo": false,
@@ -5534,8 +5696,8 @@
       "extraPhoto": 2011,
       "revision": 0,
       "category": "メモリ",
-      "specs": "C06PA30905310D48C · DDR4-2666 8GB×2 / 未確認 / DDR4 / 店頭写真 IMG_2009。奥列中央の緑色DIMM。メーカーは判読困難。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "C06PA30905310D48C · DDR4-2666 8GB×2 / 未確認 / DDR4 / 店頭写真 IMG_2009。奥列中央の緑色DIMM。メーカーは判読困難。 2026-12-12 店頭写真 IMG_2341。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "DDR4",
@@ -5543,7 +5705,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-components-20261201-sp008gblfu213b02",
@@ -5559,7 +5722,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2009。奥列右寄り。デスクトップ用DIMM。",
+      "memo": "店頭写真 IMG_2009。奥列右寄り。デスクトップ用DIMM。 2026-12-12 店頭写真 IMG_2341。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -5571,6 +5734,10 @@
         {
           "date": "2026-12-01",
           "price": 4400
+        },
+        {
+          "date": "2026-12-12",
+          "price": 4400
         }
       ],
       "demo": false,
@@ -5580,8 +5747,8 @@
       "memory": "DDR4",
       "revision": 0,
       "category": "メモリ",
-      "specs": "Silicon Power SP008GBLFU213B02 · DDR4-2133 8GB / 未確認 / DDR4 / 店頭写真 IMG_2009。奥列右寄り。デスクトップ用DIMM。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "Silicon Power SP008GBLFU213B02 · DDR4-2133 8GB / 未確認 / DDR4 / 店頭写真 IMG_2009。奥列右寄り。デスクトップ用DIMM。 2026-12-12 店頭写真 IMG_2341。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "DDR4",
@@ -5589,7 +5756,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-components-20261201-m378a1k43cb2-ctd",
@@ -5605,7 +5773,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2011。奥列中央。デスクトップ用DIMM。",
+      "memo": "店頭写真 IMG_2011。奥列中央。デスクトップ用DIMM。 2026-12-12 店頭写真 IMG_2341。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -5617,6 +5785,10 @@
         {
           "date": "2026-12-01",
           "price": 4400
+        },
+        {
+          "date": "2026-12-12",
+          "price": 4400
         }
       ],
       "demo": false,
@@ -5626,8 +5798,8 @@
       "memory": "DDR4",
       "revision": 0,
       "category": "メモリ",
-      "specs": "Samsung M378A1K43CB2-CTD · DDR4-2666 8GB / 未確認 / DDR4 / 店頭写真 IMG_2011。奥列中央。デスクトップ用DIMM。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "Samsung M378A1K43CB2-CTD · DDR4-2666 8GB / 未確認 / DDR4 / 店頭写真 IMG_2011。奥列中央。デスクトップ用DIMM。 2026-12-12 店頭写真 IMG_2341。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "DDR4",
@@ -5635,7 +5807,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-components-20261201-hma81gu6jjr8n",
@@ -5651,7 +5824,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2011。PC4-2666V-UA2-11。デスクトップ用DIMM。",
+      "memo": "店頭写真 IMG_2011。PC4-2666V-UA2-11。デスクトップ用DIMM。 2026-12-12 店頭写真 IMG_2348。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -5663,6 +5836,10 @@
         {
           "date": "2026-12-01",
           "price": 8800
+        },
+        {
+          "date": "2026-12-12",
+          "price": 8800
         }
       ],
       "demo": false,
@@ -5672,8 +5849,8 @@
       "memory": "DDR4",
       "revision": 0,
       "category": "メモリ",
-      "specs": "SK hynix HMA81GU6JJR8N · DDR4-2666 8GB×2 / 未確認 / DDR4 / 店頭写真 IMG_2011。PC4-2666V-UA2-11。デスクトップ用DIMM。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "SK hynix HMA81GU6JJR8N · DDR4-2666 8GB×2 / 未確認 / DDR4 / 店頭写真 IMG_2011。PC4-2666V-UA2-11。デスクトップ用DIMM。 2026-12-12 店頭写真 IMG_2348。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "DDR4",
@@ -5681,7 +5858,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-components-20261201-corsair-vengeance-lpx-4gbx2",
@@ -5697,7 +5875,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2011。手前右寄りの2枚組。速度・型番は判読困難。",
+      "memo": "店頭写真 IMG_2011。手前右寄りの2枚組。速度・型番は判読困難。 2026-12-12 店頭写真 IMG_2348。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -5709,6 +5887,10 @@
         {
           "date": "2026-12-01",
           "price": 5500
+        },
+        {
+          "date": "2026-12-12",
+          "price": 5500
         }
       ],
       "demo": false,
@@ -5718,8 +5900,8 @@
       "memory": "DDR4",
       "revision": 0,
       "category": "メモリ",
-      "specs": "Corsair Vengeance LPX · DDR4 4GB×2 / 未確認 / DDR4 / 店頭写真 IMG_2011。手前右寄りの2枚組。速度・型番は判読困難。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "Corsair Vengeance LPX · DDR4 4GB×2 / 未確認 / DDR4 / 店頭写真 IMG_2011。手前右寄りの2枚組。速度・型番は判読困難。 2026-12-12 店頭写真 IMG_2348。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "DDR4",
@@ -5727,7 +5909,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-components-20261201-dpalwdx011",
@@ -5743,7 +5926,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2011。PC4-2666V-RD1-11。Registered DIMM。",
+      "memo": "店頭写真 IMG_2011。PC4-2666V-RD1-11。Registered DIMM。 2026-12-12 店頭写真 IMG_2348。RDIMMのため一般的なデスクトップ用UDIMMとは互換性が異なる。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -5755,6 +5938,10 @@
         {
           "date": "2026-12-01",
           "price": 8800
+        },
+        {
+          "date": "2026-12-12",
+          "price": 8800
         }
       ],
       "demo": false,
@@ -5765,8 +5952,8 @@
       "buildExcluded": true,
       "revision": 0,
       "category": "メモリ",
-      "specs": "DPALWDX011 · DDR4-2666 RDIMM 8GB×2 / 未確認 / DDR4 / 店頭写真 IMG_2011。PC4-2666V-RD1-11。Registered DIMM。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "DPALWDX011 · DDR4-2666 RDIMM 8GB×2 / 未確認 / DDR4 / 店頭写真 IMG_2011。PC4-2666V-RD1-11。Registered DIMM。 2026-12-12 店頭写真 IMG_2348。RDIMMのため一般的なデスクトップ用UDIMMとは互換性が異なる。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "DDR4",
@@ -5774,7 +5961,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": true
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-components-20261201-cmk16gx4m4b3000c15",
@@ -5790,7 +5978,7 @@
       "upgrade": "未確認",
       "warranty": "3か月保証",
       "damage": "",
-      "memo": "店頭写真 IMG_2011。計16GB、PC4-24000。本体のみ。 IMG_2020で商品番号2014070000108844を確認。",
+      "memo": "店頭写真 IMG_2011。計16GB、PC4-24000。本体のみ。 IMG_2020で商品番号2014070000108844を確認。 2026-12-12 店頭写真 IMG_2348。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -5802,6 +5990,10 @@
         {
           "date": "2026-12-01",
           "price": 12100
+        },
+        {
+          "date": "2026-12-12",
+          "price": 12100
         }
       ],
       "demo": false,
@@ -5812,8 +6004,8 @@
       "extraPhoto": 2020,
       "revision": 0,
       "category": "メモリ",
-      "specs": "Corsair Vengeance LPX CMK16GX4M4B3000C15 · DDR4-3000 4GB×4 / 未確認 / DDR4 / 店頭写真 IMG_2011。計16GB、PC4-24000。本体のみ。 IMG_2020で商品番号2014070000108844を確認。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "Corsair Vengeance LPX CMK16GX4M4B3000C15 · DDR4-3000 4GB×4 / 未確認 / DDR4 / 店頭写真 IMG_2011。計16GB、PC4-24000。本体のみ。 IMG_2020で商品番号2014070000108844を確認。 2026-12-12 店頭写真 IMG_2348。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "DDR4",
@@ -5821,7 +6013,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-parts-20261201-2014070000100511",
@@ -6528,7 +6721,7 @@
       "upgrade": "未確認",
       "warranty": "3か月保証",
       "damage": "",
-      "memo": "店頭写真 IMG_2005。CPU本体のみ。値札にBIOS起動確認済みと記載。保証欄は写真外。 IMG_2007で3か月保証を確認。商品番号2014070000109571。",
+      "memo": "店頭写真 IMG_2005。CPU本体のみ。値札にBIOS起動確認済みと記載。保証欄は写真外。 IMG_2007で3か月保証を確認。商品番号2014070000109571。 2026-12-12 店頭写真 IMG_2345。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -6540,6 +6733,10 @@
         {
           "date": "2026-12-01",
           "price": 7700
+        },
+        {
+          "date": "2026-12-12",
+          "price": 7700
         }
       ],
       "demo": false,
@@ -6550,8 +6747,8 @@
       "extraPhoto": 2007,
       "revision": 0,
       "category": "CPU",
-      "specs": "Intel Core i3-10100 / LGA1200 / 未確認 / 店頭写真 IMG_2005。CPU本体のみ。値札にBIOS起動確認済みと記載。保証欄は写真外。 IMG_2007で3か月保証を確認。商品番号2014070000109571。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "Intel Core i3-10100 / LGA1200 / 未確認 / 店頭写真 IMG_2005。CPU本体のみ。値札にBIOS起動確認済みと記載。保証欄は写真外。 IMG_2007で3か月保証を確認。商品番号2014070000109571。 2026-12-12 店頭写真 IMG_2345。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "LGA1200",
         "memory": "未確認",
@@ -6559,7 +6756,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-parts-20261201-i7-10700",
@@ -6575,7 +6773,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2005。2020年。CPU本体のみ。値札にBIOS起動確認済みと記載。保証欄は手前の値札で隠れている。",
+      "memo": "店頭写真 IMG_2005。2020年。CPU本体のみ。値札にBIOS起動確認済みと記載。保証欄は手前の値札で隠れている。 2026-12-12 店頭写真 IMG_2344。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -6587,6 +6785,10 @@
         {
           "date": "2026-12-01",
           "price": 22000
+        },
+        {
+          "date": "2026-12-12",
+          "price": 22000
         }
       ],
       "demo": false,
@@ -6596,8 +6798,8 @@
       "memory": "未確認",
       "revision": 0,
       "category": "CPU",
-      "specs": "Intel Core i7-10700 / LGA1200 / 未確認 / 店頭写真 IMG_2005。2020年。CPU本体のみ。値札にBIOS起動確認済みと記載。保証欄は手前の値札で隠れている。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "Intel Core i7-10700 / LGA1200 / 未確認 / 店頭写真 IMG_2005。2020年。CPU本体のみ。値札にBIOS起動確認済みと記載。保証欄は手前の値札で隠れている。 2026-12-12 店頭写真 IMG_2344。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "LGA1200",
         "memory": "未確認",
@@ -6605,7 +6807,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-parts-20261201-2014070000109058",
@@ -6621,7 +6824,7 @@
       "upgrade": "未確認",
       "warranty": "3か月保証",
       "damage": "",
-      "memo": "店頭写真 IMG_2005。2020年。CPU本体のみ。値札に起動確認済みと記載。 商品番号2014070000109058。",
+      "memo": "店頭写真 IMG_2005。2020年。CPU本体のみ。値札に起動確認済みと記載。 商品番号2014070000109058。 2026-12-12 店頭写真 IMG_2344。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -6633,6 +6836,10 @@
         {
           "date": "2026-12-01",
           "price": 11000
+        },
+        {
+          "date": "2026-12-12",
+          "price": 11000
         }
       ],
       "demo": false,
@@ -6642,8 +6849,8 @@
       "memory": "未確認",
       "revision": 0,
       "category": "CPU",
-      "specs": "Intel Core i5-10500T / LGA1200 / 未確認 / 店頭写真 IMG_2005。2020年。CPU本体のみ。値札に起動確認済みと記載。 商品番号2014070000109058。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "Intel Core i5-10500T / LGA1200 / 未確認 / 店頭写真 IMG_2005。2020年。CPU本体のみ。値札に起動確認済みと記載。 商品番号2014070000109058。 2026-12-12 店頭写真 IMG_2344。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "LGA1200",
         "memory": "未確認",
@@ -6651,7 +6858,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-parts-20261201-casio-ex-word",
@@ -6851,7 +7059,7 @@
       "upgrade": "未確認",
       "warranty": "3か月保証",
       "damage": "",
-      "memo": "店頭写真 IMG_2005。値札に2.5インチ超薄型と記載。 商品番号2014070000109703。 IMG_2021の値札に電源投入937回、使用1,981時間と記載。",
+      "memo": "店頭写真 IMG_2005。値札に2.5インチ超薄型と記載。 商品番号2014070000109703。 IMG_2021の値札に電源投入937回、使用1,981時間と記載。 2026-12-12 店頭写真 IMG_2344。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -6862,6 +7070,10 @@
       "history": [
         {
           "date": "2026-12-01",
+          "price": 6600
+        },
+        {
+          "date": "2026-12-12",
           "price": 6600
         }
       ],
@@ -6874,8 +7086,8 @@
       "extraPhoto": 2021,
       "revision": 0,
       "category": "SSD／HDD",
-      "specs": "UnionSine HD2510 · 外付けHDD 1TB / 未確認 / 未確認 / 店頭写真 IMG_2005。値札に2.5インチ超薄型と記載。 商品番号2014070000109703。 IMG_2021の値札に電源投入937回、使用1,981時間と記載。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "UnionSine HD2510 · 外付けHDD 1TB / 未確認 / 未確認 / 店頭写真 IMG_2005。値札に2.5インチ超薄型と記載。 商品番号2014070000109703。 IMG_2021の値札に電源投入937回、使用1,981時間と記載。 2026-12-12 店頭写真 IMG_2344。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "未確認",
@@ -6883,7 +7095,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": true
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-parts-20261201-2014070000109724",
@@ -6899,7 +7112,7 @@
       "upgrade": "未確認",
       "warranty": "3か月保証",
       "damage": "",
-      "memo": "店頭写真 IMG_2004。2.5インチSATA、値札に未開封と記載。 商品番号2014070000109724。",
+      "memo": "店頭写真 IMG_2004。2.5インチSATA、値札に未開封と記載。 商品番号2014070000109724。 2026-12-12 店頭写真 IMG_2344。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -6911,6 +7124,10 @@
         {
           "date": "2026-12-01",
           "price": 5500
+        },
+        {
+          "date": "2026-12-12",
+          "price": 5500
         }
       ],
       "demo": false,
@@ -6920,8 +7137,8 @@
       "memory": "未確認",
       "revision": 0,
       "category": "SSD／HDD",
-      "specs": "Western Digital SDATB8Y-256G-1016 · SATA SSD 256GB（末尾9724） / 未確認 / 未確認 / 店頭写真 IMG_2004。2.5インチSATA、値札に未開封と記載。 商品番号2014070000109724。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "Western Digital SDATB8Y-256G-1016 · SATA SSD 256GB（末尾9724） / 未確認 / 未確認 / 店頭写真 IMG_2004。2.5インチSATA、値札に未開封と記載。 商品番号2014070000109724。 2026-12-12 店頭写真 IMG_2344。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "未確認",
@@ -6929,7 +7146,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-parts-20261201-2014070000109725",
@@ -6945,7 +7163,7 @@
       "upgrade": "未確認",
       "warranty": "3か月保証",
       "damage": "",
-      "memo": "店頭写真 IMG_2004。2.5インチSATA、値札に未開封と記載。 商品番号2014070000109725。",
+      "memo": "店頭写真 IMG_2004。2.5インチSATA、値札に未開封と記載。 商品番号2014070000109725。 2026-12-12 店頭写真 IMG_2344。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -6957,6 +7175,10 @@
         {
           "date": "2026-12-01",
           "price": 5500
+        },
+        {
+          "date": "2026-12-12",
+          "price": 5500
         }
       ],
       "demo": false,
@@ -6967,8 +7189,8 @@
       "extraPhoto": 2021,
       "revision": 0,
       "category": "SSD／HDD",
-      "specs": "Western Digital SDATB8Y-256G-1016 · SATA SSD 256GB（末尾9725） / 未確認 / 未確認 / 店頭写真 IMG_2004。2.5インチSATA、値札に未開封と記載。 商品番号2014070000109725。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "Western Digital SDATB8Y-256G-1016 · SATA SSD 256GB（末尾9725） / 未確認 / 未確認 / 店頭写真 IMG_2004。2.5インチSATA、値札に未開封と記載。 商品番号2014070000109725。 2026-12-12 店頭写真 IMG_2344。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "未確認",
@@ -6976,7 +7198,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-parts-20261201-2014070000109722",
@@ -7038,7 +7261,7 @@
       "upgrade": "未確認",
       "warranty": "3か月保証",
       "damage": "",
-      "memo": "店頭写真 IMG_2004。2.5インチ、値札に未開封と記載。 商品番号2014070000109723。",
+      "memo": "店頭写真 IMG_2004。2.5インチ、値札に未開封と記載。 商品番号2014070000109723。 2026-12-12 店頭写真 IMG_2344。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -7050,6 +7273,10 @@
         {
           "date": "2026-12-01",
           "price": 5500
+        },
+        {
+          "date": "2026-12-12",
+          "price": 5500
         }
       ],
       "demo": false,
@@ -7059,8 +7286,8 @@
       "memory": "未確認",
       "revision": 0,
       "category": "SSD／HDD",
-      "specs": "Micron MTFDDAK256TDL · SATA SSD 256GB（末尾9723） / 未確認 / 未確認 / 店頭写真 IMG_2004。2.5インチ、値札に未開封と記載。 商品番号2014070000109723。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "Micron MTFDDAK256TDL · SATA SSD 256GB（末尾9723） / 未確認 / 未確認 / 店頭写真 IMG_2004。2.5インチ、値札に未開封と記載。 商品番号2014070000109723。 2026-12-12 店頭写真 IMG_2344。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "未確認",
@@ -7068,7 +7295,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-parts-20261201-2014070000109720",
@@ -7084,7 +7312,7 @@
       "upgrade": "未確認",
       "warranty": "3か月保証",
       "damage": "",
-      "memo": "店頭写真 IMG_2005。2.5インチSATA、本体のみ。IMG_2004の上段にも写る同一個体。 商品番号2014070000109720。",
+      "memo": "店頭写真 IMG_2005。2.5インチSATA、本体のみ。IMG_2004の上段にも写る同一個体。 商品番号2014070000109720。 2026-12-12 店頭写真 IMG_2345。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -7096,6 +7324,10 @@
         {
           "date": "2026-12-01",
           "price": 8250
+        },
+        {
+          "date": "2026-12-12",
+          "price": 8250
         }
       ],
       "demo": false,
@@ -7105,8 +7337,8 @@
       "memory": "未確認",
       "revision": 0,
       "category": "SSD／HDD",
-      "specs": "Samsung MZ7LN512C · SATA SSD 512GB（末尾9720） / 未確認 / 未確認 / 店頭写真 IMG_2005。2.5インチSATA、本体のみ。IMG_2004の上段にも写る同一個体。 商品番号2014070000109720。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "Samsung MZ7LN512C · SATA SSD 512GB（末尾9720） / 未確認 / 未確認 / 店頭写真 IMG_2005。2.5インチSATA、本体のみ。IMG_2004の上段にも写る同一個体。 商品番号2014070000109720。 2026-12-12 店頭写真 IMG_2345。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "未確認",
@@ -7114,7 +7346,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-parts-20261201-samsung-mz7ln512c-lower",
@@ -7130,7 +7363,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2004。2.5インチSATA、本体のみ。上段のMZ7LN512Cとは製造番号が異なる。保証欄は写真外。 IMG_2007の下段で商品番号2014070000109721を確認。",
+      "memo": "店頭写真 IMG_2004。2.5インチSATA、本体のみ。上段のMZ7LN512Cとは製造番号が異なる。保証欄は写真外。 IMG_2007の下段で商品番号2014070000109721を確認。 2026-12-12 店頭写真 IMG_2345。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -7142,6 +7375,10 @@
         {
           "date": "2026-12-01",
           "price": 8250
+        },
+        {
+          "date": "2026-12-12",
+          "price": 8250
         }
       ],
       "demo": false,
@@ -7152,8 +7389,8 @@
       "extraPhoto": 2007,
       "revision": 0,
       "category": "SSD／HDD",
-      "specs": "Samsung MZ7LN512C · SATA SSD 512GB（下段） / 未確認 / 未確認 / 店頭写真 IMG_2004。2.5インチSATA、本体のみ。上段のMZ7LN512Cとは製造番号が異なる。保証欄は写真外。 IMG_2007の下段で商品番号2014070000109721を確認。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "Samsung MZ7LN512C · SATA SSD 512GB（下段） / 未確認 / 未確認 / 店頭写真 IMG_2004。2.5インチSATA、本体のみ。上段のMZ7LN512Cとは製造番号が異なる。保証欄は写真外。 IMG_2007の下段で商品番号2014070000109721を確認。 2026-12-12 店頭写真 IMG_2345。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "未確認",
@@ -7161,7 +7398,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-parts-20261201-seagate-1tb-4400",
@@ -7177,7 +7415,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2002。中央の銀色のHDD。使用記録と詳細型番は前の個体で隠れている。",
+      "memo": "店頭写真 IMG_2002。中央の銀色のHDD。使用記録と詳細型番は前の個体で隠れている。 2026-12-12 店頭写真 IMG_2342。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -7189,6 +7427,10 @@
         {
           "date": "2026-12-01",
           "price": 4400
+        },
+        {
+          "date": "2026-12-12",
+          "price": 4400
         }
       ],
       "demo": false,
@@ -7198,8 +7440,8 @@
       "memory": "未確認",
       "revision": 0,
       "category": "SSD／HDD",
-      "specs": "Seagate HDD 1TB · 中段の個体 / 未確認 / 未確認 / 店頭写真 IMG_2002。中央の銀色のHDD。使用記録と詳細型番は前の個体で隠れている。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "Seagate HDD 1TB · 中段の個体 / 未確認 / 未確認 / 店頭写真 IMG_2002。中央の銀色のHDD。使用記録と詳細型番は前の個体で隠れている。 2026-12-12 店頭写真 IMG_2342。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "未確認",
@@ -7207,7 +7449,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-parts-20261201-wd-blue-500gb-second",
@@ -7306,7 +7549,7 @@
       "name": "HDD 2TB · 横置きの個体",
       "cat": 4,
       "store": "ハードオフ 吉川店",
-      "price": null,
+      "price": 6600,
       "ship": 0,
       "travel": 0,
       "state": "未確認",
@@ -7315,7 +7558,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2003。左手前に横置きの個体。税込価格・型番・使用記録の詳細は判読困難。",
+      "memo": "店頭写真 IMG_2003。左手前に横置きの個体。税込価格・型番・使用記録の詳細は判読困難。 2026-12-12 店頭写真 IMG_2342。Seagate BarraCuda、電源投入6,307回、使用20,556時間と読める。詳細型番未確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -7323,16 +7566,21 @@
       "cool": false,
       "excluded": false,
       "checks": [],
-      "history": [],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "price": 6600
+        }
+      ],
       "demo": false,
-      "unknownPrice": true,
+      "unknownPrice": false,
       "photo": 2003,
       "socket": "未確認",
       "memory": "未確認",
       "revision": 0,
       "category": "SSD／HDD",
-      "specs": "HDD 2TB · 横置きの個体 / 未確認 / 未確認 / 店頭写真 IMG_2003。左手前に横置きの個体。税込価格・型番・使用記録の詳細は判読困難。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "HDD 2TB · 横置きの個体 / 未確認 / 未確認 / 店頭写真 IMG_2003。左手前に横置きの個体。税込価格・型番・使用記録の詳細は判読困難。 2026-12-12 店頭写真 IMG_2342。Seagate BarraCuda、電源投入6,307回、使用20,556時間と読める。詳細型番未確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "未確認",
@@ -7340,7 +7588,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-parts-20261201-toshiba-500-9815",
@@ -7356,7 +7605,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2002。値札の使用時間9,815時間、電源投入4,874回。",
+      "memo": "店頭写真 IMG_2002。値札の使用時間9,815時間、電源投入4,874回。 2026-12-12 店頭写真 IMG_2342。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -7368,6 +7617,10 @@
         {
           "date": "2026-12-01",
           "price": 2200
+        },
+        {
+          "date": "2026-12-12",
+          "price": 2200
         }
       ],
       "demo": false,
@@ -7377,8 +7630,8 @@
       "memory": "未確認",
       "revision": 0,
       "category": "SSD／HDD",
-      "specs": "Toshiba HDD 500GB（9,815時間） / 未確認 / 未確認 / 店頭写真 IMG_2002。値札の使用時間9,815時間、電源投入4,874回。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "Toshiba HDD 500GB（9,815時間） / 未確認 / 未確認 / 店頭写真 IMG_2002。値札の使用時間9,815時間、電源投入4,874回。 2026-12-12 店頭写真 IMG_2342。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "未確認",
@@ -7386,7 +7639,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-parts-20261201-hitachi-500-874",
@@ -7402,7 +7656,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2002。値札の使用時間874時間、電源投入390回。",
+      "memo": "店頭写真 IMG_2002。値札の使用時間874時間、電源投入390回。 2026-12-12 店頭写真 IMG_2342。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -7414,6 +7668,10 @@
         {
           "date": "2026-12-01",
           "price": 2200
+        },
+        {
+          "date": "2026-12-12",
+          "price": 2200
         }
       ],
       "demo": false,
@@ -7423,8 +7681,8 @@
       "memory": "未確認",
       "revision": 0,
       "category": "SSD／HDD",
-      "specs": "Hitachi HDD 500GB（874時間） / 未確認 / 未確認 / 店頭写真 IMG_2002。値札の使用時間874時間、電源投入390回。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "Hitachi HDD 500GB（874時間） / 未確認 / 未確認 / 店頭写真 IMG_2002。値札の使用時間874時間、電源投入390回。 2026-12-12 店頭写真 IMG_2342。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "未確認",
@@ -7432,7 +7690,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-parts-20261201-toshiba-mq01abf050-420",
@@ -7448,7 +7707,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2002。値札の使用時間420時間、電源投入468回。",
+      "memo": "店頭写真 IMG_2002。値札の使用時間420時間、電源投入468回。 2026-12-12 店頭写真 IMG_2342。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -7460,6 +7719,10 @@
         {
           "date": "2026-12-01",
           "price": 2200
+        },
+        {
+          "date": "2026-12-12",
+          "price": 2200
         }
       ],
       "demo": false,
@@ -7469,8 +7732,8 @@
       "memory": "未確認",
       "revision": 0,
       "category": "SSD／HDD",
-      "specs": "Toshiba MQ01ABF050 · HDD 500GB（420時間） / 未確認 / 未確認 / 店頭写真 IMG_2002。値札の使用時間420時間、電源投入468回。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "Toshiba MQ01ABF050 · HDD 500GB（420時間） / 未確認 / 未確認 / 店頭写真 IMG_2002。値札の使用時間420時間、電源投入468回。 2026-12-12 店頭写真 IMG_2342。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "未確認",
@@ -7478,7 +7741,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-parts-20261201-hgst-1tb-11426",
@@ -7494,7 +7758,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2002。値札の使用時間11,426時間、電源投入16,136回。",
+      "memo": "店頭写真 IMG_2002。値札の使用時間11,426時間、電源投入16,136回。 2026-12-12 店頭写真 IMG_2342。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -7506,6 +7770,10 @@
         {
           "date": "2026-12-01",
           "price": 3300
+        },
+        {
+          "date": "2026-12-12",
+          "price": 3300
         }
       ],
       "demo": false,
@@ -7515,8 +7783,8 @@
       "memory": "未確認",
       "revision": 0,
       "category": "SSD／HDD",
-      "specs": "HGST HDD 1TB（11,426時間） / 未確認 / 未確認 / 店頭写真 IMG_2002。値札の使用時間11,426時間、電源投入16,136回。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "HGST HDD 1TB（11,426時間） / 未確認 / 未確認 / 店頭写真 IMG_2002。値札の使用時間11,426時間、電源投入16,136回。 2026-12-12 店頭写真 IMG_2342。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "未確認",
@@ -7524,7 +7792,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-parts-20261201-wd10jpvx-8597",
@@ -7540,7 +7809,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2002。値札の使用時間8,597時間、電源投入821回。",
+      "memo": "店頭写真 IMG_2002。値札の使用時間8,597時間、電源投入821回。 2026-12-12 店頭写真 IMG_2342。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -7552,6 +7821,10 @@
         {
           "date": "2026-12-01",
           "price": 3300
+        },
+        {
+          "date": "2026-12-12",
+          "price": 3300
         }
       ],
       "demo": false,
@@ -7561,8 +7834,8 @@
       "memory": "未確認",
       "revision": 0,
       "category": "SSD／HDD",
-      "specs": "Western Digital WD Blue WD10JPVX · HDD 1TB（8,597時間） / 未確認 / 未確認 / 店頭写真 IMG_2002。値札の使用時間8,597時間、電源投入821回。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "Western Digital WD Blue WD10JPVX · HDD 1TB（8,597時間） / 未確認 / 未確認 / 店頭写真 IMG_2002。値札の使用時間8,597時間、電源投入821回。 2026-12-12 店頭写真 IMG_2342。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "未確認",
@@ -7570,7 +7843,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-parts-20261201-hgst-1tb-1305",
@@ -7586,7 +7860,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2002。値札の使用時間1,305時間、電源投入559回。",
+      "memo": "店頭写真 IMG_2002。値札の使用時間1,305時間、電源投入559回。 2026-12-12 店頭写真 IMG_2342。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -7598,6 +7872,10 @@
         {
           "date": "2026-12-01",
           "price": 3300
+        },
+        {
+          "date": "2026-12-12",
+          "price": 3300
         }
       ],
       "demo": false,
@@ -7607,8 +7885,8 @@
       "memory": "未確認",
       "revision": 0,
       "category": "SSD／HDD",
-      "specs": "HGST HDD 1TB（1,305時間） / 未確認 / 未確認 / 店頭写真 IMG_2002。値札の使用時間1,305時間、電源投入559回。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "HGST HDD 1TB（1,305時間） / 未確認 / 未確認 / 店頭写真 IMG_2002。値札の使用時間1,305時間、電源投入559回。 2026-12-12 店頭写真 IMG_2342。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "未確認",
@@ -7616,7 +7894,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-parts-20261201-hgst-1tb-2247",
@@ -7632,7 +7911,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2002。値札の使用時間2,247時間、電源投入1,533回。",
+      "memo": "店頭写真 IMG_2002。値札の使用時間2,247時間、電源投入1,533回。 2026-12-12 店頭写真 IMG_2343。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -7644,6 +7923,10 @@
         {
           "date": "2026-12-01",
           "price": 3300
+        },
+        {
+          "date": "2026-12-12",
+          "price": 3300
         }
       ],
       "demo": false,
@@ -7653,8 +7936,8 @@
       "memory": "未確認",
       "revision": 0,
       "category": "SSD／HDD",
-      "specs": "HGST HDD 1TB（2,247時間） / 未確認 / 未確認 / 店頭写真 IMG_2002。値札の使用時間2,247時間、電源投入1,533回。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "HGST HDD 1TB（2,247時間） / 未確認 / 未確認 / 店頭写真 IMG_2002。値札の使用時間2,247時間、電源投入1,533回。 2026-12-12 店頭写真 IMG_2343。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "未確認",
@@ -7662,7 +7945,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-parts-20261201-hgst-1tb-1442",
@@ -7678,7 +7962,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2002。値札の使用時間1,442時間、電源投入568回。",
+      "memo": "店頭写真 IMG_2002。値札の使用時間1,442時間、電源投入568回。 2026-12-12 店頭写真 IMG_2343。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -7690,6 +7974,10 @@
         {
           "date": "2026-12-01",
           "price": 3300
+        },
+        {
+          "date": "2026-12-12",
+          "price": 3300
         }
       ],
       "demo": false,
@@ -7699,8 +7987,8 @@
       "memory": "未確認",
       "revision": 0,
       "category": "SSD／HDD",
-      "specs": "HGST HDD 1TB（1,442時間） / 未確認 / 未確認 / 店頭写真 IMG_2002。値札の使用時間1,442時間、電源投入568回。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "HGST HDD 1TB（1,442時間） / 未確認 / 未確認 / 店頭写真 IMG_2002。値札の使用時間1,442時間、電源投入568回。 2026-12-12 店頭写真 IMG_2343。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "未確認",
@@ -7708,7 +7996,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-parts-20261201-hgst-1tb-2104",
@@ -7724,7 +8013,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2002。値札の使用時間2,104時間、電源投入709回。",
+      "memo": "店頭写真 IMG_2002。値札の使用時間2,104時間、電源投入709回。 2026-12-12 店頭写真 IMG_2342。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -7736,6 +8025,10 @@
         {
           "date": "2026-12-01",
           "price": 3300
+        },
+        {
+          "date": "2026-12-12",
+          "price": 3300
         }
       ],
       "demo": false,
@@ -7745,8 +8038,8 @@
       "memory": "未確認",
       "revision": 0,
       "category": "SSD／HDD",
-      "specs": "HGST HDD 1TB（2,104時間） / 未確認 / 未確認 / 店頭写真 IMG_2002。値札の使用時間2,104時間、電源投入709回。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "HGST HDD 1TB（2,104時間） / 未確認 / 未確認 / 店頭写真 IMG_2002。値札の使用時間2,104時間、電源投入709回。 2026-12-12 店頭写真 IMG_2342。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "未確認",
@@ -7754,7 +8047,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-parts-20261201-hgst-1tb-1816",
@@ -7770,7 +8064,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2004。値札の使用時間1,816時間、電源投入143回。",
+      "memo": "店頭写真 IMG_2004。値札の使用時間1,816時間、電源投入143回。 2026-12-12 店頭写真 IMG_2343。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -7782,6 +8076,10 @@
         {
           "date": "2026-12-01",
           "price": 3300
+        },
+        {
+          "date": "2026-12-12",
+          "price": 3300
         }
       ],
       "demo": false,
@@ -7791,8 +8089,8 @@
       "memory": "未確認",
       "revision": 0,
       "category": "SSD／HDD",
-      "specs": "HGST HDD 1TB（1,816時間） / 未確認 / 未確認 / 店頭写真 IMG_2004。値札の使用時間1,816時間、電源投入143回。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "HGST HDD 1TB（1,816時間） / 未確認 / 未確認 / 店頭写真 IMG_2004。値札の使用時間1,816時間、電源投入143回。 2026-12-12 店頭写真 IMG_2343。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "未確認",
@@ -7800,7 +8098,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-parts-20261201-hgst-1tb-1290",
@@ -7862,7 +8161,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2002。値札の使用時間1,508時間、電源投入312回。",
+      "memo": "店頭写真 IMG_2002。値札の使用時間1,508時間、電源投入312回。 2026-12-12 店頭写真 IMG_2343。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -7874,6 +8173,10 @@
         {
           "date": "2026-12-01",
           "price": 3300
+        },
+        {
+          "date": "2026-12-12",
+          "price": 3300
         }
       ],
       "demo": false,
@@ -7883,8 +8186,8 @@
       "memory": "未確認",
       "revision": 0,
       "category": "SSD／HDD",
-      "specs": "HGST HDD 1TB（1,508時間） / 未確認 / 未確認 / 店頭写真 IMG_2002。値札の使用時間1,508時間、電源投入312回。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "HGST HDD 1TB（1,508時間） / 未確認 / 未確認 / 店頭写真 IMG_2002。値札の使用時間1,508時間、電源投入312回。 2026-12-12 店頭写真 IMG_2343。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "未確認",
@@ -7892,7 +8195,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-parts-20261201-seagate-1tb-3980",
@@ -7908,7 +8212,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2002。値札の使用時間3,980時間、電源投入1,316回。",
+      "memo": "店頭写真 IMG_2002。値札の使用時間3,980時間、電源投入1,316回。 2026-12-12 店頭写真 IMG_2342。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -7920,6 +8224,10 @@
         {
           "date": "2026-12-01",
           "price": 3300
+        },
+        {
+          "date": "2026-12-12",
+          "price": 3300
         }
       ],
       "demo": false,
@@ -7929,8 +8237,8 @@
       "memory": "未確認",
       "revision": 0,
       "category": "SSD／HDD",
-      "specs": "Seagate HDD 1TB（3,980時間） / 未確認 / 未確認 / 店頭写真 IMG_2002。値札の使用時間3,980時間、電源投入1,316回。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "Seagate HDD 1TB（3,980時間） / 未確認 / 未確認 / 店頭写真 IMG_2002。値札の使用時間3,980時間、電源投入1,316回。 2026-12-12 店頭写真 IMG_2342。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "未確認",
@@ -7938,7 +8246,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-parts-20261201-hitachi-1tb-1889",
@@ -7954,7 +8263,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2002。値札の使用時間1,889時間、電源投入6回。",
+      "memo": "店頭写真 IMG_2002。値札の使用時間1,889時間、電源投入6回。 2026-12-12 店頭写真 IMG_2343。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -7966,6 +8275,10 @@
         {
           "date": "2026-12-01",
           "price": 3300
+        },
+        {
+          "date": "2026-12-12",
+          "price": 3300
         }
       ],
       "demo": false,
@@ -7975,8 +8288,8 @@
       "memory": "未確認",
       "revision": 0,
       "category": "SSD／HDD",
-      "specs": "Hitachi HDD 1TB（1,889時間） / 未確認 / 未確認 / 店頭写真 IMG_2002。値札の使用時間1,889時間、電源投入6回。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "Hitachi HDD 1TB（1,889時間） / 未確認 / 未確認 / 店頭写真 IMG_2002。値札の使用時間1,889時間、電源投入6回。 2026-12-12 店頭写真 IMG_2343。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "未確認",
@@ -7984,7 +8297,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-parts-20261201-hdd-1tb-1024",
@@ -8000,7 +8314,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2004。値札の使用時間1,024時間、電源投入1,178回。",
+      "memo": "店頭写真 IMG_2004。値札の使用時間1,024時間、電源投入1,178回。 2026-12-12 店頭写真 IMG_2343。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -8012,6 +8326,10 @@
         {
           "date": "2026-12-01",
           "price": 3300
+        },
+        {
+          "date": "2026-12-12",
+          "price": 3300
         }
       ],
       "demo": false,
@@ -8021,8 +8339,8 @@
       "memory": "未確認",
       "revision": 0,
       "category": "SSD／HDD",
-      "specs": "HDD 1TB（1,024時間） / 未確認 / 未確認 / 店頭写真 IMG_2004。値札の使用時間1,024時間、電源投入1,178回。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "HDD 1TB（1,024時間） / 未確認 / 未確認 / 店頭写真 IMG_2004。値札の使用時間1,024時間、電源投入1,178回。 2026-12-12 店頭写真 IMG_2343。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "未確認",
@@ -8030,7 +8348,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-parts-20261201-toshiba-2tb-11484",
@@ -8046,7 +8365,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2003。値札の使用時間11,484時間、電源投入1,688回。",
+      "memo": "店頭写真 IMG_2003。値札の使用時間11,484時間、電源投入1,688回。 2026-12-12 店頭写真 IMG_2342。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -8058,6 +8377,10 @@
         {
           "date": "2026-12-01",
           "price": 6600
+        },
+        {
+          "date": "2026-12-12",
+          "price": 6600
         }
       ],
       "demo": false,
@@ -8067,8 +8390,8 @@
       "memory": "未確認",
       "revision": 0,
       "category": "SSD／HDD",
-      "specs": "Toshiba HDD 2TB（11,484時間） / 未確認 / 未確認 / 店頭写真 IMG_2003。値札の使用時間11,484時間、電源投入1,688回。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "Toshiba HDD 2TB（11,484時間） / 未確認 / 未確認 / 店頭写真 IMG_2003。値札の使用時間11,484時間、電源投入1,688回。 2026-12-12 店頭写真 IMG_2342。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "未確認",
@@ -8076,7 +8399,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-parts-20261201-wd-500-3552",
@@ -8092,7 +8416,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2003。値札の使用時間3,552時間、電源投入1,611回。",
+      "memo": "店頭写真 IMG_2003。値札の使用時間3,552時間、電源投入1,611回。 2026-12-12 店頭写真 IMG_2342。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -8104,6 +8428,10 @@
         {
           "date": "2026-12-01",
           "price": 2200
+        },
+        {
+          "date": "2026-12-12",
+          "price": 2200
         }
       ],
       "demo": false,
@@ -8113,8 +8441,8 @@
       "memory": "未確認",
       "revision": 0,
       "category": "SSD／HDD",
-      "specs": "Western Digital HDD 500GB（3,552時間） / 未確認 / 未確認 / 店頭写真 IMG_2003。値札の使用時間3,552時間、電源投入1,611回。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "Western Digital HDD 500GB（3,552時間） / 未確認 / 未確認 / 店頭写真 IMG_2003。値札の使用時間3,552時間、電源投入1,611回。 2026-12-12 店頭写真 IMG_2342。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "未確認",
@@ -8122,7 +8450,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-parts-20261201-seagate-500-6191",
@@ -8138,7 +8467,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2003。値札の使用時間6,191時間、電源投入49回。",
+      "memo": "店頭写真 IMG_2003。値札の使用時間6,191時間、電源投入49回。 2026-12-12 店頭写真 IMG_2342。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -8150,6 +8479,10 @@
         {
           "date": "2026-12-01",
           "price": 2200
+        },
+        {
+          "date": "2026-12-12",
+          "price": 2200
         }
       ],
       "demo": false,
@@ -8159,8 +8492,8 @@
       "memory": "未確認",
       "revision": 0,
       "category": "SSD／HDD",
-      "specs": "Seagate HDD 500GB（6,191時間） / 未確認 / 未確認 / 店頭写真 IMG_2003。値札の使用時間6,191時間、電源投入49回。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "Seagate HDD 500GB（6,191時間） / 未確認 / 未確認 / 店頭写真 IMG_2003。値札の使用時間6,191時間、電源投入49回。 2026-12-12 店頭写真 IMG_2342。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "未確認",
@@ -8168,7 +8501,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-parts-20261201-wd-blue-500-2992",
@@ -8184,7 +8518,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2003。値札の使用時間2,992時間、電源投入1,187回。",
+      "memo": "店頭写真 IMG_2003。値札の使用時間2,992時間、電源投入1,187回。 2026-12-12 店頭写真 IMG_2343。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -8196,6 +8530,10 @@
         {
           "date": "2026-12-01",
           "price": 2200
+        },
+        {
+          "date": "2026-12-12",
+          "price": 2200
         }
       ],
       "demo": false,
@@ -8205,8 +8543,8 @@
       "memory": "未確認",
       "revision": 0,
       "category": "SSD／HDD",
-      "specs": "Western Digital WD Blue HDD 500GB（2,992時間） / 未確認 / 未確認 / 店頭写真 IMG_2003。値札の使用時間2,992時間、電源投入1,187回。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "Western Digital WD Blue HDD 500GB（2,992時間） / 未確認 / 未確認 / 店頭写真 IMG_2003。値札の使用時間2,992時間、電源投入1,187回。 2026-12-12 店頭写真 IMG_2343。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "未確認",
@@ -8214,14 +8552,15 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-parts-20261201-hdd-500-2106",
       "name": "HDD 500GB（2,106時間）",
       "cat": 4,
       "store": "ハードオフ 吉川店",
-      "price": null,
+      "price": 2200,
       "ship": 0,
       "travel": 0,
       "state": "未確認",
@@ -8230,7 +8569,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2005。値札の使用時間2,106時間、電源投入2,192回。",
+      "memo": "店頭写真 IMG_2005。値札の使用時間2,106時間、電源投入2,192回。 2026-12-12 店頭写真 IMG_2343。電源投入2,192回、使用2,106時間。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -8238,16 +8577,21 @@
       "cool": false,
       "excluded": false,
       "checks": [],
-      "history": [],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "price": 2200
+        }
+      ],
       "demo": false,
-      "unknownPrice": true,
+      "unknownPrice": false,
       "photo": 2005,
       "socket": "未確認",
       "memory": "未確認",
       "revision": 0,
       "category": "SSD／HDD",
-      "specs": "HDD 500GB（2,106時間） / 未確認 / 未確認 / 店頭写真 IMG_2005。値札の使用時間2,106時間、電源投入2,192回。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "HDD 500GB（2,106時間） / 未確認 / 未確認 / 店頭写真 IMG_2005。値札の使用時間2,106時間、電源投入2,192回。 2026-12-12 店頭写真 IMG_2343。電源投入2,192回、使用2,106時間。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "未確認",
@@ -8255,7 +8599,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-parts-20261201-crucial-500-18789",
@@ -8365,7 +8710,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2004。値札の使用時間18,036時間。",
+      "memo": "店頭写真 IMG_2004。値札の使用時間18,036時間。 2026-12-12 店頭写真 IMG_2344。電源投入306回、使用18,036時間。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -8377,6 +8722,10 @@
         {
           "date": "2026-12-01",
           "price": 6600
+        },
+        {
+          "date": "2026-12-12",
+          "price": 6600
         }
       ],
       "demo": false,
@@ -8386,8 +8735,8 @@
       "memory": "未確認",
       "revision": 0,
       "category": "SSD／HDD",
-      "specs": "Crucial 2.5インチ SSD 500GB（18,036時間） / 未確認 / 未確認 / 店頭写真 IMG_2004。値札の使用時間18,036時間。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "Crucial 2.5インチ SSD 500GB（18,036時間） / 未確認 / 未確認 / 店頭写真 IMG_2004。値札の使用時間18,036時間。 2026-12-12 店頭写真 IMG_2344。電源投入306回、使用18,036時間。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "未確認",
@@ -8395,7 +8744,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-parts-20261201-crucial-500-16529",
@@ -8411,7 +8761,7 @@
       "upgrade": "未確認",
       "warranty": "未確認",
       "damage": "",
-      "memo": "店頭写真 IMG_2004。値札の使用時間16,529時間、電源投入329回。",
+      "memo": "店頭写真 IMG_2004。値札の使用時間16,529時間、電源投入329回。 2026-12-12 店頭写真 IMG_2343。同一商品・価格を再確認。",
       "need": "",
       "support": "",
       "perf": "未判定",
@@ -8423,6 +8773,10 @@
         {
           "date": "2026-12-01",
           "price": 6600
+        },
+        {
+          "date": "2026-12-12",
+          "price": 6600
         }
       ],
       "demo": false,
@@ -8432,8 +8786,8 @@
       "memory": "未確認",
       "revision": 0,
       "category": "SSD／HDD",
-      "specs": "Crucial 2.5インチ SSD 500GB（16,529時間） / 未確認 / 未確認 / 店頭写真 IMG_2004。値札の使用時間16,529時間、電源投入329回。",
-      "stockStatus": "店頭在庫未確認",
+      "specs": "Crucial 2.5インチ SSD 500GB（16,529時間） / 未確認 / 未確認 / 店頭写真 IMG_2004。値札の使用時間16,529時間、電源投入329回。 2026-12-12 店頭写真 IMG_2343。同一商品・価格を再確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
       "compatibility": {
         "socket": "未確認",
         "memory": "未確認",
@@ -8441,7 +8795,8 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": false
-      }
+      },
+      "checkedAt": "2026-12-12"
     },
     {
       "id": "find-yoshikawa-20261201-2014070000109544",
@@ -23444,6 +23799,330 @@
         "support": "",
         "upgrade": "未確認",
         "buildExcluded": true
+      }
+    },
+    {
+      "id": "find-yoshikawa-20261212-2014070000109824",
+      "name": "Intel Core i7-12700K",
+      "cat": 0,
+      "store": "ハードオフ 吉川店",
+      "price": 38500,
+      "ship": 0,
+      "travel": 0,
+      "state": "未確認",
+      "own": "未確保",
+      "bios": "未確認",
+      "upgrade": "未確認",
+      "warranty": "3か月保証",
+      "damage": "",
+      "memo": "2026-12-12 店頭写真 IMG_2345。12コア20スレッド、値札3.6GHz。本体のみ。商品番号2014070000109824。",
+      "need": "",
+      "support": "",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "price": 38500
+        }
+      ],
+      "demo": false,
+      "unknownPrice": false,
+      "photo": 2345,
+      "socket": "LGA1700",
+      "memory": "未確認",
+      "revision": 0,
+      "category": "CPU",
+      "specs": "Intel Core i7-12700K / LGA1700 / 未確認 / 2026-12-12 店頭写真 IMG_2345。12コア20スレッド、値札3.6GHz。本体のみ。商品番号2014070000109824。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
+      "checkedAt": "2026-12-12",
+      "compatibility": {
+        "socket": "LGA1700",
+        "memory": "未確認",
+        "bios": "未確認",
+        "support": "",
+        "upgrade": "未確認",
+        "buildExcluded": false
+      }
+    },
+    {
+      "id": "find-yoshikawa-20261212-2014070000108426",
+      "name": "Kingston FURY KF552C36BBEAK2-32 · DDR5-5200 16GB×2",
+      "cat": 3,
+      "store": "ハードオフ 吉川店",
+      "price": 33000,
+      "ship": 0,
+      "travel": 0,
+      "state": "未確認",
+      "own": "未確保",
+      "bios": "未確認",
+      "upgrade": "未確認",
+      "warranty": "3か月保証",
+      "damage": "",
+      "memo": "2026-12-12 店頭写真 IMG_2348。PC5-41600、合計32GB。商品番号2014070000108426。",
+      "need": "",
+      "support": "",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "price": 33000
+        }
+      ],
+      "demo": false,
+      "unknownPrice": false,
+      "photo": 2348,
+      "socket": "未確認",
+      "memory": "DDR5",
+      "revision": 0,
+      "category": "メモリ",
+      "specs": "Kingston FURY KF552C36BBEAK2-32 · DDR5-5200 16GB×2 / 未確認 / DDR5 / 2026-12-12 店頭写真 IMG_2348。PC5-41600、合計32GB。商品番号2014070000108426。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
+      "checkedAt": "2026-12-12",
+      "compatibility": {
+        "socket": "未確認",
+        "memory": "DDR5",
+        "bios": "未確認",
+        "support": "",
+        "upgrade": "未確認",
+        "buildExcluded": false
+      }
+    },
+    {
+      "id": "find-yoshikawa-20261212-2014070000109823",
+      "name": "G.SKILL F4-3200C16D-32GIS · DDR4-3200 16GB×2",
+      "cat": 3,
+      "store": "ハードオフ 吉川店",
+      "price": 22000,
+      "ship": 0,
+      "travel": 0,
+      "state": "未確認",
+      "own": "未確保",
+      "bios": "未確認",
+      "upgrade": "未確認",
+      "warranty": "3か月保証",
+      "damage": "",
+      "memo": "2026-12-12 店頭写真 IMG_2348。PC4-25600、合計32GB。本体のみ。商品番号2014070000109823。",
+      "need": "",
+      "support": "",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "price": 22000
+        }
+      ],
+      "demo": false,
+      "unknownPrice": false,
+      "photo": 2348,
+      "socket": "未確認",
+      "memory": "DDR4",
+      "revision": 0,
+      "category": "メモリ",
+      "specs": "G.SKILL F4-3200C16D-32GIS · DDR4-3200 16GB×2 / 未確認 / DDR4 / 2026-12-12 店頭写真 IMG_2348。PC4-25600、合計32GB。本体のみ。商品番号2014070000109823。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
+      "checkedAt": "2026-12-12",
+      "compatibility": {
+        "socket": "未確認",
+        "memory": "DDR4",
+        "bios": "未確認",
+        "support": "",
+        "upgrade": "未確認",
+        "buildExcluded": false
+      }
+    },
+    {
+      "id": "find-yoshikawa-20261212-scythe-sptrpn-500",
+      "name": "Scythe SPTRPN-500 · 500W 電源",
+      "cat": 5,
+      "store": "ハードオフ 吉川店",
+      "price": 7700,
+      "ship": 0,
+      "travel": 0,
+      "state": "未確認",
+      "own": "未確保",
+      "bios": "未確認",
+      "upgrade": "未確認",
+      "warranty": "3か月保証",
+      "damage": "",
+      "memo": "2026-12-12 店頭写真 IMG_2349。80 PLUS Platinum、2013年表記、ATX/EPS対応。値札に未開封品と記載。",
+      "need": "",
+      "support": "",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "price": 7700
+        }
+      ],
+      "demo": false,
+      "unknownPrice": false,
+      "photo": 2349,
+      "socket": "未確認",
+      "memory": "未確認",
+      "revision": 0,
+      "category": "電源",
+      "specs": "Scythe SPTRPN-500 · 500W 電源 / 未確認 / 未確認 / 2026-12-12 店頭写真 IMG_2349。80 PLUS Platinum、2013年表記、ATX/EPS対応。値札に未開封品と記載。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
+      "checkedAt": "2026-12-12",
+      "compatibility": {
+        "socket": "未確認",
+        "memory": "未確認",
+        "bios": "未確認",
+        "support": "",
+        "upgrade": "未確認",
+        "buildExcluded": false
+      }
+    },
+    {
+      "id": "find-yoshikawa-20261212-apexgaming-aj-850m",
+      "name": "Apexgaming AJ-850M · 850W 電源",
+      "cat": 5,
+      "store": "ハードオフ 吉川店",
+      "price": 8800,
+      "ship": 0,
+      "travel": 0,
+      "state": "未確認",
+      "own": "未確保",
+      "bios": "未確認",
+      "upgrade": "未確認",
+      "warranty": "3か月保証",
+      "damage": "",
+      "memo": "2026-12-12 店頭写真 IMG_2349。80 PLUS Gold、フルモジュラー。箱に日本製コンデンサ表記。ケーブルの完備は未確認。",
+      "need": "",
+      "support": "",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "price": 8800
+        }
+      ],
+      "demo": false,
+      "unknownPrice": false,
+      "photo": 2349,
+      "socket": "未確認",
+      "memory": "未確認",
+      "revision": 0,
+      "category": "電源",
+      "specs": "Apexgaming AJ-850M · 850W 電源 / 未確認 / 未確認 / 2026-12-12 店頭写真 IMG_2349。80 PLUS Gold、フルモジュラー。箱に日本製コンデンサ表記。ケーブルの完備は未確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
+      "checkedAt": "2026-12-12",
+      "compatibility": {
+        "socket": "未確認",
+        "memory": "未確認",
+        "bios": "未確認",
+        "support": "",
+        "upgrade": "未確認",
+        "buildExcluded": false
+      }
+    },
+    {
+      "id": "find-yoshikawa-20261212-acbel-ipower85",
+      "name": "AcBel iPOWER85 · ATX電源",
+      "cat": 5,
+      "store": "ハードオフ 吉川店",
+      "price": 2200,
+      "ship": 0,
+      "travel": 0,
+      "state": "未確認",
+      "own": "未確保",
+      "bios": "未確認",
+      "upgrade": "未確認",
+      "warranty": "3か月保証",
+      "damage": "",
+      "memo": "2026-12-12 店頭写真 IMG_2349。80 PLUS Bronze、2013年表記。容量の値札表記に不明瞭な箇所があるため定格出力は要現物確認。",
+      "need": "",
+      "support": "",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-12",
+          "price": 2200
+        }
+      ],
+      "demo": false,
+      "unknownPrice": false,
+      "photo": 2349,
+      "socket": "未確認",
+      "memory": "未確認",
+      "revision": 0,
+      "category": "電源",
+      "specs": "AcBel iPOWER85 · ATX電源 / 未確認 / 未確認 / 2026-12-12 店頭写真 IMG_2349。80 PLUS Bronze、2013年表記。容量の値札表記に不明瞭な箇所があるため定格出力は要現物確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
+      "checkedAt": "2026-12-12",
+      "compatibility": {
+        "socket": "未確認",
+        "memory": "未確認",
+        "bios": "未確認",
+        "support": "",
+        "upgrade": "未確認",
+        "buildExcluded": false
+      }
+    },
+    {
+      "id": "find-yoshikawa-20261212-galax-gtx950-exoc-white",
+      "name": "GALAX GeForce GTX 950 EXOC White 2GB",
+      "cat": 2,
+      "store": "ハードオフ 吉川店",
+      "price": null,
+      "ship": 0,
+      "travel": 0,
+      "state": "未確認",
+      "own": "未確保",
+      "bios": "未確認",
+      "upgrade": "未確認",
+      "warranty": "未確認",
+      "damage": "",
+      "memo": "2026-12-12 店頭写真 IMG_2350。箱の表記：GDDR5 2GB、補助電源6ピン、PCIe 3.0。価格・保証・箱内現物未確認。",
+      "need": "",
+      "support": "",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [],
+      "demo": false,
+      "unknownPrice": true,
+      "photo": 2350,
+      "socket": "未確認",
+      "memory": "未確認",
+      "revision": 0,
+      "category": "GPU",
+      "specs": "GALAX GeForce GTX 950 EXOC White 2GB / 未確認 / 未確認 / 2026-12-12 店頭写真 IMG_2350。箱の表記：GDDR5 2GB、補助電源6ピン、PCIe 3.0。価格・保証・箱内現物未確認。",
+      "stockStatus": "店頭写真で確認（2026-12-12）",
+      "checkedAt": "2026-12-12",
+      "compatibility": {
+        "socket": "未確認",
+        "memory": "未確認",
+        "bios": "未確認",
+        "support": "",
+        "upgrade": "未確認",
+        "buildExcluded": false
       }
     }
   ]
