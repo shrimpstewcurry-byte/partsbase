@@ -1,5 +1,5 @@
 {
-  "count": 518,
+  "count": 519,
   "currency": "JPY",
   "parts": [
     {
@@ -24124,6 +24124,54 @@
         "upgrade": "未確認",
         "buildExcluded": false
       }
+    },
+    {
+      "id": "sofmap-415572314",
+      "name": "SAPPHIRE PULSE Radeon RX 5600 XT 6GB",
+      "cat": 2,
+      "store": "ソフマップ AKIBA パソコン・デジタル館（通販）",
+      "price": 12980,
+      "ship": 550,
+      "travel": 0,
+      "state": "中古 Aランク（美品）",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "通販の初期不良対応：到着後1か月、購入時にソフマップ会員なら3か月（店舗規定）",
+      "damage": "",
+      "memo": "税込12,980円＋送料550円＝13,530円（ポイント差引前）。付属品表記はクイックスタートガイド。店舗併売・店舗から出荷との表示を確認。注文時在庫・個体の負荷テスト内容は未確認。商品番号415572314、JAN 2133080062694。",
+      "need": "ケースの空きとPCIe補助電源8ピンを確認",
+      "support": "PCIe x16、補助電源8ピン×1、ケース内254×135×46.5mm（2.3スロット）を確認。メーカー推奨電源500W。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-15",
+          "price": 12980
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "GPU",
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "RX 5600 XT / 6GB GDDR6 / PCIe 4.0 x16 / 8ピン×1 / 254×135×46.5mm / 2.3スロット",
+      "stockStatus": "在庫要確認",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "support": "PCIe x16、補助電源8ピン×1、ケース内254×135×46.5mm（2.3スロット）を確認。メーカー推奨電源500W。",
+        "upgrade": "対象外",
+        "buildExcluded": false
+      },
+      "url": "https://www.sofmap.com/product_detail.aspx?sku=415572314",
+      "checkedAt": "2026-12-15",
+      "source": "sofmap",
+      "listingId": "415572314",
+      "listingStatus": "掲載中"
     }
   ]
 }
