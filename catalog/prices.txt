@@ -1,4 +1,4 @@
-PartsBase 514件（円） 同期 2026-12-12T14:07:44+00:00
+PartsBase 515件（円） 同期 2026-12-15T08:54:51+00:00
 MSI MAG A650BNL · 650W Bronze｜5910｜ドスパラ通販
 Palit GeForce GTX 1050 Ti StormX 4GB（末尾7755）｜5500｜ハードオフ 吉川店
 GeForce GTX 1060 6GB｜7700｜ハードオフ 葛飾水元店
@@ -513,3 +513,4 @@ Seagate HDD 500GB｜1100｜ハードオフ 葛飾水元店
 東芝 MK6475GSX · HDD 640GB｜1650｜ハードオフ 葛飾水元店
 WD Blue WD10EZEX · HDD 1TB｜1650｜ハードオフ 葛飾水元店
 WD Green WD30EZRX · HDD 3TB｜5500｜ハードオフ 葛飾水元店
+SAPPHIRE PULSE Radeon RX 5600 XT 6GB｜12980｜ソフマップ AKIBA パソコン・デジタル館（通販）
