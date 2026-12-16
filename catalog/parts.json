@@ -1,5 +1,5 @@
 {
-  "count": 520,
+  "count": 521,
   "currency": "JPY",
   "parts": [
     {
@@ -24220,6 +24220,55 @@
       "checkedAt": "2026-12-16",
       "source": "dospara",
       "listingId": "IC693689",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "dospara-IC514294",
+      "name": "MONTECH XR (W-DP) White · 白ガラスATXケース",
+      "cat": 6,
+      "store": "ドスパラ通販",
+      "price": 6980,
+      "ship": 0,
+      "travel": 0,
+      "state": "新品",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "1年（国内正規保証の規定に準ずる）",
+      "damage": "新品。店の注意書きではガラス側板の上部固定部品が破損しやすく、交換部品同梱。",
+      "memo": "税込6,980円・送料無料・購入ボタンを商品ページで確認。白いガラスケースの予算優先候補。中古KING 45 PRO White（送料込8,180円）より1,200円安い別機種。",
+      "need": "設置寸法と電源配線スペースを確認。前面USB-Cを使う場合はマザーボード側の対応ヘッダーを確認。",
+      "support": "ATX／MicroATX／Mini-ITX、GPU長420mmまで、CPUクーラー高175mmまで、ATX電源。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "price": 6980
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "ケース",
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "白ガラス / ATX・mATX・Mini-ITX / 幅230×奥行450×高455mm / GPU420mm・クーラー175mmまで / 120mm ARGBファン3基",
+      "stockStatus": "販売中",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "ATX／MicroATX／Mini-ITX、GPU長420mmまで、CPUクーラー高175mmまで、ATX電源。",
+        "upgrade": "対象外",
+        "buildExcluded": false
+      },
+      "url": "https://www.dospara.co.jp/SBR1959/IC514294.html",
+      "checkedAt": "2026-12-16",
+      "source": "dospara",
+      "listingId": "IC514294",
       "listingStatus": "販売中"
     }
   ]
