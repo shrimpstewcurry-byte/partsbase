@@ -1,5 +1,5 @@
 {
-  "count": 519,
+  "count": 520,
   "currency": "JPY",
   "parts": [
     {
@@ -24172,6 +24172,55 @@
       "source": "sofmap",
       "listingId": "415572314",
       "listingStatus": "掲載中"
+    },
+    {
+      "id": "dospara-IC693689",
+      "name": "MONTECH KING 45 PRO White · 白ガラスATXケース",
+      "cat": 6,
+      "store": "ドスパラなんば店（通販）",
+      "price": 5980,
+      "ship": 2200,
+      "travel": 0,
+      "state": "中古 Bランク（良品）",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "中古保証3か月（商品ページ表記）",
+      "damage": "ファンブレードに使用感あり（店の記載）",
+      "memo": "税込5,980円＋本州の中古ケース送料2,200円＝8,180円。同店新品は送料込み10,480円。商品ページで在庫1・購入ボタン・5日以内出荷・付属品完品を確認。店舗併売。個別のファン動作確認結果は記載なし。商品管理番号3280024540／商品コード425454。",
+      "need": "ケース設置スペース、電源の奥行きと配線スペースを確認",
+      "support": "ATX／Micro-ATX／Mini-ITX、GPU長435mmまで、CPUクーラー高187mmまで、ATX電源奥行180mmまで（メーカー公称）。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-16",
+          "price": 5980
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "ケース",
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "白・パノラマガラス / ATX・mATX・Mini-ITX / 450×245×462mm / GPU435mm・クーラー187mm・ATX電源180mmまで / 標準120mm ARGBファン4基",
+      "stockStatus": "販売中",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "ATX／Micro-ATX／Mini-ITX、GPU長435mmまで、CPUクーラー高187mmまで、ATX電源奥行180mmまで（メーカー公称）。",
+        "upgrade": "対象外",
+        "buildExcluded": false
+      },
+      "url": "https://www.dospara.co.jp/SBR1523/IC693689.html",
+      "checkedAt": "2026-12-16",
+      "source": "dospara",
+      "listingId": "IC693689",
+      "listingStatus": "販売中"
     }
   ]
 }
