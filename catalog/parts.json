@@ -9442,13 +9442,13 @@
       "upgrade": "未確認",
       "warranty": "10日以内返金",
       "damage": "メモリ・HDD・SSD・OSなし。",
-      "memo": "店頭写真 IMG_1978。型番7KL63AA#ABJ。2020年。750W電源。電源ケーブルはケース内に付属。 商品番号2011460000108756。",
+      "memo": "店頭写真 IMG_1978。型番7KL63AA#ABJ。2020年。750W電源。電源ケーブルはケース内に付属。 商品番号2011460000108756。 2026-12-17 店頭で見当たらず、売り切れ扱い。実搭載GPUは未確認。",
       "need": "メモリ・ストレージ・OS",
       "support": "",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -9460,19 +9460,21 @@
       "photo": 1978,
       "socket": "LGA1151 第8・9世代",
       "memory": "未確認",
-      "revision": 1,
+      "revision": 2,
       "category": "中古完成品",
       "specs": "HP OMEN Obelisk · Core i7-9700K / RTX 2070 SUPER / LGA1151 第8・9世代 / 未確認 / 店頭写真 IMG_1978。型番7KL63AA#ABJ。2020年。750W電源。電源ケーブルはケース内に付属。 商品番号2011460000108756。",
-      "stockStatus": "店頭在庫未確認",
+      "stockStatus": "売り切れ",
       "compatibility": {
         "socket": "LGA1151 第8・9世代",
         "memory": "未確認",
         "bios": "未確認",
         "support": "",
         "upgrade": "未確認",
-        "buildExcluded": false
+        "buildExcluded": true
       },
-      "wishlist": true
+      "wishlist": false,
+      "listingStatus": "売り切れ",
+      "checkedAt": "2026-12-17"
     },
     {
       "id": "find-hanada-20261201-2011460000109010",
