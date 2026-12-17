@@ -1,4 +1,4 @@
-PartsBase 553件（円） 同期 2026-12-17T04:49:49+00:00
+PartsBase 552件（円） 同期 2026-12-17T07:32:26+00:00
 MSI MAG A650BNL · 650W Bronze｜5910｜ドスパラ通販
 MONTECH XR (W-DP) White · 白ガラスATXケース｜6980｜ドスパラ通販
 MONTECH KING 45 PRO White · 白ガラスATXケース｜5980｜ドスパラなんば店（通販）
@@ -66,7 +66,6 @@ ASUS PRIME H370-A｜3300｜ハードオフ 越谷花田店
 ASUS H370-A ＋ Core i7-8700K｜16500｜店舗未確認
 ASUS PRIME H510M-A｜5500｜ハードオフ 葛飾水元店
 ASUS H97-PRO｜1100｜ハードオフ（支店未確認）
-HP OMEN Obelisk · Core i7-9700K / RTX 2070 SUPER｜44000｜ハードオフ 越谷花田店
 GALLERIA RT5 · Ryzen 5 2600 / RTX 2060｜55000｜ハードオフ 越谷花田店
 HP M01-F0107JP · Ryzen 3 3200G / Vega 8｜27500｜ハードオフ 越谷花田店
 ADATA AD4S2666W4G19-BSSF DDR4-2666 SO-DIMM 4GB×2｜4400｜ハードオフ 越谷花田店
