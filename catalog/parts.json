@@ -1,5 +1,5 @@
 {
-  "count": 557,
+  "count": 558,
   "currency": "JPY",
   "parts": [
     {
@@ -25970,6 +25970,55 @@
       },
       "unknownPrice": false,
       "checkedAt": "2026-12-17"
+    },
+    {
+      "id": "dospara-IC629214",
+      "name": "MSI MAG FORGE M120R AIRFLOW · 黒メッシュ MicroATXケース",
+      "cat": 6,
+      "store": "ドスパラ通販",
+      "price": 3980,
+      "ship": 0,
+      "travel": 0,
+      "state": "新品",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "1年（国内正規保証）",
+      "damage": "",
+      "memo": "税込3,980円・送料無料・24時間以内に出荷・カート表示を商品ページで確認。前面メッシュ、ARGBファン前3基＋後1基。秋葉原本店の在庫はサイト上で要問い合わせ。",
+      "need": "GPUの実寸と電源ケーブルの取り回しを確認。ATXマザーボードには非対応。",
+      "support": "MicroATX／Mini-ITXのみ（ATXマザーボード不可）。GPU長300mm、CPUクーラー高160mm、ATX電源奥行き180mm（HDDトレイを外せば最大300mm）。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-18",
+          "price": 3980
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "ケース",
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "MicroATX／Mini-ITX・前面メッシュ・120mm ARGB 4基・GPU最大300mm・CPUクーラー最大160mm・幅200×奥行388×高423mm",
+      "stockStatus": "販売中",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "MicroATX／Mini-ITXのみ（ATXマザーボード不可）。GPU長300mm、CPUクーラー高160mm、ATX電源奥行き180mm（HDDトレイを外せば最大300mm）。",
+        "upgrade": "対象外",
+        "buildExcluded": false
+      },
+      "url": "https://www.dospara.co.jp/SBR448/IC629214.html",
+      "checkedAt": "2026-12-18",
+      "source": "dospara",
+      "listingId": "IC629214",
+      "listingStatus": "販売中"
     }
   ]
 }
