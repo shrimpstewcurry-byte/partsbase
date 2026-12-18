@@ -1,5 +1,5 @@
 {
-  "count": 559,
+  "count": 560,
   "currency": "JPY",
   "parts": [
     {
@@ -26067,6 +26067,54 @@
       "listingId": "6818777",
       "listingStatus": "販売中",
       "shippingNote": "別途・金額未確認"
+    },
+    {
+      "id": "mercari-m89539083723",
+      "name": "Transcend SSD220Q 500GB（TS500GSSD220Q）",
+      "cat": 4,
+      "store": "メルカリ",
+      "price": 6480,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古・前回起動時に正常（出品者申告）",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "記載なし",
+      "damage": "出品者記載：使用に伴う傷や汚れあり",
+      "memo": "メルカリ公式アプリで販売中・送料込み。出品者は前回起動時に正常と記載。SMART健康度・使用時間・総書込量、SSD単体の検査内容は未記載。",
+      "need": "SATAデータ・電源ケーブル、到着後の健康状態を確認。",
+      "support": "2.5インチ SATA 6Gb/s。SATAデータ・電源ケーブルが必要。M.2 NVMeではない。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-18",
+          "price": 6480
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "SSD／HDD",
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "500GB / 2.5インチ / SATA III 6Gb/s",
+      "stockStatus": "販売中（12/18 22:30 JST確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "2.5インチ SATA 6Gb/s。SATAデータ・電源ケーブルが必要。M.2 NVMeではない。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m89539083723",
+      "checkedAt": "2026-12-18",
+      "source": "mercari",
+      "listingId": "m89539083723",
+      "listingStatus": "販売中"
     }
   ]
 }
