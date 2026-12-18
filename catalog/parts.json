@@ -1,5 +1,5 @@
 {
-  "count": 561,
+  "count": 562,
   "currency": "JPY",
   "parts": [
     {
@@ -26162,6 +26162,53 @@
       "checkedAt": "2026-12-18",
       "source": "mercari",
       "listingId": "m77951612295",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-m32574037839",
+      "name": "ASUS PRIME B450M-GAMING/BR",
+      "cat": 1,
+      "store": "メルカリ",
+      "price": 6300,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古・5600X動作（出品者申告）",
+      "own": "未確保",
+      "bios": "Ryzen 5000対応更新済みとの記載、版数未確認",
+      "upgrade": "X3Dは要BIOS版数確認",
+      "warranty": "記載なし",
+      "damage": "使用感・小キズあり（出品説明）",
+      "memo": "メルカリ公式アプリで販売中・送料込み。海外向け/BRモデル。I/Oパネル・SATAケーブル1本・M.2固定ネジ付き。",
+      "need": "X3Dで使う場合は現BIOS版数を確認",
+      "support": "5600Xで取り外し直前まで動作（出品者申告）。ASUSの対応表では5700X3DはBIOS 3802以降、5800X3Dは3211以降。本個体のBIOS番号は未記載。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-18",
+          "price": 6300
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "マザーボード",
+      "socket": "AM4",
+      "memory": "DDR4",
+      "specs": "B450 / AM4 / MicroATX / DDR4",
+      "stockStatus": "販売中（12/18 23:30 JST確認）",
+      "compatibility": {
+        "socket": "AM4",
+        "memory": "DDR4",
+        "support": "5600Xで取り外し直前まで動作（出品者申告）。ASUSの対応表では5700X3DはBIOS 3802以降、5800X3Dは3211以降。本個体のBIOS番号は未記載。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m32574037839",
+      "checkedAt": "2026-12-18",
+      "source": "mercari",
+      "listingId": "m32574037839",
       "listingStatus": "販売中"
     }
   ]
