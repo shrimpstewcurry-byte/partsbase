@@ -1,5 +1,5 @@
 {
-  "count": 563,
+  "count": 564,
   "currency": "JPY",
   "parts": [
     {
@@ -26257,6 +26257,55 @@
       "checkedAt": "2026-12-19",
       "source": "mercari",
       "listingId": "m26663841527",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-m78868351765",
+      "name": "Fractal Design Define S Black · 静音ATXケース",
+      "cat": 6,
+      "store": "メルカリ（個人出品）",
+      "price": 3999,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古（使用傷・汚れあり）",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "保証の記載なし",
+      "damage": "前面に線傷あり（出品者記載）。前面オーディオ端子は動作未確認。",
+      "memo": "送料込み3,999円。公式メルカリ連携で購入可能・出品者送料負担を確認。出品者記載ではケースファン3基（前2・後1）付き、PCパーツ・電源は付属しない。ファン動作とネジ類の完品は未確認。クリアランスは国内代理店仕様（https://www.ask-corp.jp/products/fractal-design/middle-pccase/define-s.html）。",
+      "need": "ケースの設置スペースとネジ・ブラケットの有無、ファン・前面端子の動作を確認。",
+      "support": "ATX／MicroATX／Mini-ITX、GPU長425mmまで（前面ファン搭載時、ラジエーターなし）、CPUクーラー高180mmまで。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 3999
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "ケース",
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "黒・吸音材付きATXミドルタワー / ATX・MicroATX・Mini-ITX / GPU最大425mm・クーラー最大180mm / ファン3基（出品者記載）",
+      "stockStatus": "販売中",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "ATX／MicroATX／Mini-ITX、GPU長425mmまで（前面ファン搭載時、ラジエーターなし）、CPUクーラー高180mmまで。",
+        "upgrade": "対象外",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m78868351765",
+      "checkedAt": "2026-12-19",
+      "source": "mercari",
+      "listingId": "m78868351765",
       "listingStatus": "販売中"
     }
   ]
