@@ -1,4 +1,4 @@
-PartsBase 553件（円） 同期 2026-12-17T23:51:03+00:00
+PartsBase 554件（円） 同期 2026-12-18T08:50:48+00:00
 MSI MAG A650BNL · 650W Bronze｜5910｜ドスパラ通販
 MONTECH XR (W-DP) White · 白ガラスATXケース｜6980｜ドスパラ通販
 MSI MAG FORGE M120R AIRFLOW · 黒メッシュ MicroATXケース｜3980｜ドスパラ通販
@@ -515,6 +515,7 @@ Seagate HDD 500GB｜1100｜ハードオフ 葛飾水元店
 東芝 MK6475GSX · HDD 640GB｜1650｜ハードオフ 葛飾水元店
 WD Blue WD10EZEX · HDD 1TB｜1650｜ハードオフ 葛飾水元店
 WD Green WD30EZRX · HDD 3TB｜5500｜ハードオフ 葛飾水元店
+ASUS Dual GeForce RTX 3060 Ti 8GB GDDR6X｜38500｜ハードオフ千葉浜野店（オフモール）
 SAPPHIRE PULSE Radeon RX 5600 XT 6GB｜12980｜ソフマップ AKIBA パソコン・デジタル館（通販）
 TEAM TED48GM2133C15BK DDR4-2133 8GB｜4400｜ハードオフ 草加店
 Keychron M6-A3 マウス｜4400｜ハードオフ 草加店
