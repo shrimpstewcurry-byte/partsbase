@@ -1,5 +1,5 @@
 {
-  "count": 562,
+  "count": 563,
   "currency": "JPY",
   "parts": [
     {
@@ -26209,6 +26209,54 @@
       "checkedAt": "2026-12-18",
       "source": "mercari",
       "listingId": "m32574037839",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-m26663841527",
+      "name": "SanDisk Ultra 3D 500GB (SDSSDH3-500G)",
+      "cat": 4,
+      "store": "メルカリ",
+      "price": 6980,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古・動作良好、使用363時間（出品者記載）",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "記載なし",
+      "damage": "",
+      "memo": "メルカリ公式アプリで販売中、送料込み。出品者によると使用363時間、動作良好、NTFSで初期化済み。SMART健康率・総書込量は本文では未確認。",
+      "need": "到着後にSMART健康率・総書込量を確認。",
+      "support": "2.5インチ SATA。SATAデータ・電源ケーブルが必要。M.2非対応。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 6980
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "SSD／HDD",
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "500GB / 2.5インチ / SATA / SDSSDH3-500G",
+      "stockStatus": "販売中（12/19 00:30 JST確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "2.5インチ SATA。SATAデータ・電源ケーブルが必要。M.2非対応。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m26663841527",
+      "checkedAt": "2026-12-19",
+      "source": "mercari",
+      "listingId": "m26663841527",
       "listingStatus": "販売中"
     }
   ]
