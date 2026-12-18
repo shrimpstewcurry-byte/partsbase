@@ -1,4 +1,4 @@
-PartsBase 558件（円） 同期 2026-12-18T15:22:00+00:00
+PartsBase 559件（円） 同期 2026-12-18T20:22:42+00:00
 MSI MAG A650BNL · 650W Bronze｜5910｜ドスパラ通販
 MONTECH XR (W-DP) White · 白ガラスATXケース｜6980｜ドスパラ通販
 MSI MAG FORGE M120R AIRFLOW · 黒メッシュ MicroATXケース｜3980｜ドスパラ通販
@@ -451,6 +451,7 @@ Seasonic FOCUS 650W Gold ＋ G-GEAR PCケース（セット）｜3000｜ジモ�
 SanDisk Ultra 3D 500GB (SDSSDH3-500G)｜6980｜メルカリ
 ASUS PRIME B450M-GAMING/BR｜6300｜メルカリ
 Lexar NS100 512GB 2.5インチ SATA SSD｜6500｜メルカリ
+Fractal Design Define S Black · 静音ATXケース｜3999｜メルカリ（個人出品）
 Transcend SSD220Q 500GB（TS500GSSD220Q）｜6480｜メルカリ
 Seasonic SSR-550FM 550W Gold｜6600｜ハードオフ 葛飾水元店
 ドスパラセレクト 850W-GOLD-ATX31-BK｜9900｜ハードオフ 葛飾水元店
