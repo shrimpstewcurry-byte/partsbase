@@ -1,5 +1,5 @@
 {
-  "count": 573,
+  "count": 574,
   "currency": "JPY",
   "parts": [
     {
@@ -26743,6 +26743,54 @@
       "checkedAt": "2026-12-19",
       "source": "mercari",
       "listingId": "m28479020941",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-m43261928565",
+      "name": "TOSHIBA / KIOXIA XG6 512GB NVMe SSD",
+      "cat": 4,
+      "store": "メルカリ",
+      "price": 7880,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古。出品者は正常動作品と記載。SMARTの具体値は未確認。",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "記載なし",
+      "damage": "",
+      "memo": "メルカリ公式連携で販売中、送料込み。出品説明では正常動作品で、状態写真あり。健康度、使用時間、総書込量の具体値は未確認。KIOXIA公式仕様で型番とM.2 2280 NVMeを照合。",
+      "need": "購入前に診断写真で健康度、使用時間、書込量を確認。手持ち機のM.2空きと固定ネジを確認。",
+      "support": "M.2 2280 NVMe、PCIe Gen3 x4。NVMe対応のM.2スロットと固定ネジが必要。SATA専用M.2には非対応。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 7880
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "SSD／HDD",
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "512GB / M.2 2280 NVMe / PCIe Gen3 x4 / KXG60ZNV512G",
+      "stockStatus": "販売中（12/19 17:00 JST枠確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "M.2 2280 NVMe、PCIe Gen3 x4。NVMe対応のM.2スロットと固定ネジが必要。SATA専用M.2には非対応。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m43261928565",
+      "checkedAt": "2026-12-19",
+      "source": "mercari",
+      "listingId": "m43261928565",
       "listingStatus": "販売中"
     }
   ]
