@@ -1,5 +1,5 @@
 {
-  "count": 590,
+  "count": 591,
   "currency": "JPY",
   "parts": [
     {
@@ -27489,7 +27489,7 @@
       "travel": 0,
       "own": "未確保",
       "damage": "中古、写真参照",
-      "memo": "12/20 01:00 JST枠、メルカリ公式連携で送料込み6,490円・販売中。別出品。12/20 00:00 JST枠、メルカリ公式連携で販売中・送料込。出品者は動作確認済みと記載。個体BIOS・I/Oパネル・M.2ネジ・保証は未確認。",
+      "memo": "12/20 01:30 JST枠、送料込み6,200円。起動確認済みと出品者記載。BIOS・付属品・保証は未確認。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
@@ -27503,11 +27503,15 @@
         {
           "date": "2026-12-20",
           "price": 6490
+        },
+        {
+          "date": "2026-12-20",
+          "price": 6200
         }
       ],
       "demo": false,
-      "revision": 1,
-      "stockStatus": "販売中（12/20 01:00 JST枠確認）",
+      "revision": 2,
+      "stockStatus": "販売中（12/20 01:30 JST枠確認）",
       "compatibility": {
         "socket": "AM4",
         "memory": "DDR4",
@@ -27523,7 +27527,7 @@
       "name": "ASUS PRIME B550M-K（動作確認済み）",
       "cat": 1,
       "category": "マザーボード",
-      "price": 6490,
+      "price": 6200,
       "state": "中古、動作確認済みと出品者記載",
       "socket": "AM4",
       "memory": "DDR4",
@@ -27580,6 +27584,54 @@
         "buildExcluded": true
       },
       "checkedAt": "2026-12-20",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "yahoo-flea-z748226742",
+      "name": "Intel SSDPEKKF512G8 512GB M.2 NVMe",
+      "cat": 4,
+      "category": "SSD／HDD",
+      "store": "Yahoo!フリマ",
+      "price": 8300,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古・CrystalDiskInfo 正常96%（出品者記載）。データ消去済み。",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "明記なし。相性・購入者都合の返品は不可（出品者記載）。",
+      "damage": "やや傷・汚れあり（出品欄）",
+      "memo": "12/20 01:30 JST枠、出品ページで購入手続き表示・送料込み8,300円。旧上限ではクーポン次第だった品が現行の8,500円未満に該当。クーポン適用可否は未確認。使用時間・総書き込み量・エラー数未確認。",
+      "need": "購入前または受取評価前に健康度、使用時間、総書き込み量、データエラー数を確認。",
+      "support": "M.2 2280 M-key / PCIe NVMe。M.2 SATA専用スロットでは使用不可。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-20",
+          "price": 8300
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "SSDPEKKF512G8 / 512GB / M.2 2280 NVMe",
+      "stockStatus": "販売中（12/20 01:30 JST枠確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "M.2 2280 M-key / PCIe NVMe。M.2 SATA専用スロットでは使用不可。",
+        "buildExcluded": false
+      },
+      "url": "https://paypayfleamarket.yahoo.co.jp/item/z748226742",
+      "checkedAt": "2026-12-20",
+      "source": "yahoo-flea",
+      "listingId": "z748226742",
       "listingStatus": "販売中"
     }
   ]
