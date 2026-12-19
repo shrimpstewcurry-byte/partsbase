@@ -1,5 +1,5 @@
 {
-  "count": 574,
+  "count": 576,
   "currency": "JPY",
   "parts": [
     {
@@ -26791,6 +26791,102 @@
       "checkedAt": "2026-12-19",
       "source": "mercari",
       "listingId": "m43261928565",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-m29725352438",
+      "name": "GALLERIA XA7C-R36T · i7-12700 / RTX 3060 Ti",
+      "cat": 8,
+      "category": "中古完成品",
+      "store": "メルカリ（個人出品）",
+      "price": 86700,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古・初期化後のWindows初期設定画面まで確認（出品者記載）",
+      "own": "未確保",
+      "bios": "未確認",
+      "upgrade": "換装時は適合確認",
+      "warranty": "記載なし。",
+      "damage": "外装の状態は出品写真参照。",
+      "memo": "出品者は初期化後にWindows初期設定画面まで確認。電源ケーブルと本体保護袋付き。ゲーム負荷テスト、電源の型番・容量、SSDのSMARTは未確認。",
+      "need": "購入前に電源の型番、GPU負荷テストと保証の有無を確認。",
+      "support": "完成品GALLERIA。部品換装時は現物の電源・寸法を確認。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 86700
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "socket": "LGA1700（第12世代）",
+      "memory": "DDR4-3200 16GB",
+      "specs": "Core i7-12700 / RTX 3060 Ti 8GB / DDR4-3200 16GB / WD Blue SN570 NVMe 1TB / Windows 11 Home",
+      "stockStatus": "販売中（12/19 17:30 JST枠確認）",
+      "compatibility": {
+        "socket": "LGA1700（第12世代）",
+        "memory": "DDR4-3200 16GB",
+        "bios": "未確認",
+        "support": "完成品GALLERIA。部品換装時は現物の電源・寸法を確認。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m29725352438",
+      "checkedAt": "2026-12-19",
+      "source": "mercari",
+      "listingId": "m29725352438",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-m46567935358",
+      "name": "ASUS B150M-A + Core i3-6100T（i7-7700起動確認）",
+      "cat": 9,
+      "category": "CPU＋マザーボードセット",
+      "store": "メルカリ（個人出品）",
+      "price": 4480,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古・i7-7700で動作確認済み（出品者記載）",
+      "own": "未確保",
+      "bios": "出品者はi7-7700で動作確認。BIOS版は未確認。",
+      "upgrade": "換装時は適合確認",
+      "warranty": "記載なし。",
+      "damage": "記載なし。",
+      "memo": "i3-6100T動作品、I/Oパネル、ソケット保護カバー付き。i7-7700はテスト用で付属しない。",
+      "need": "起動以外のポート等のテスト範囲を確認。必要ならCPUクーラー等を確保。",
+      "support": "i7-7700・i3-6100Tの検証用。AM4非対応。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 4480
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "socket": "LGA1151（第6・7世代向け）",
+      "memory": "DDR4（付属なし）",
+      "specs": "ASUS B150M-A / MicroATX / Core i3-6100T / I/Oパネル付き",
+      "stockStatus": "販売中（12/19 17:30 JST枠確認）",
+      "compatibility": {
+        "socket": "LGA1151（第6・7世代向け）",
+        "memory": "DDR4（付属なし）",
+        "bios": "出品者はi7-7700で動作確認。BIOS版は未確認。",
+        "support": "i7-7700・i3-6100Tの検証用。AM4非対応。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m46567935358",
+      "checkedAt": "2026-12-19",
+      "source": "mercari",
+      "listingId": "m46567935358",
       "listingStatus": "販売中"
     }
   ]
