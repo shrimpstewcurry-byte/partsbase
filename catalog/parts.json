@@ -27570,7 +27570,7 @@
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -27583,7 +27583,7 @@
       "socket": "ノート用SO-DIMM",
       "memory": "DDR4-2666 8GB×2",
       "specs": "MTA8ATF1G64HZ-2G6D1 / DDR4-2666 8GB×2 / 16GB",
-      "stockStatus": "販売中（12/20 01:00 JST枠確認）",
+      "stockStatus": "販売終了（12/20 06:00 JST枠、メルカリ公式連携で確認）",
       "compatibility": {
         "socket": "ノート用SO-DIMM",
         "memory": "DDR4-2666 8GB×2",
@@ -27592,7 +27592,7 @@
         "buildExcluded": true
       },
       "checkedAt": "2026-12-20",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "yahoo-flea-z748226742",
