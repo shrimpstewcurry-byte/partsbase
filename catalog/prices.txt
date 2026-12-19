@@ -1,4 +1,4 @@
-PartsBase 577件（円） 同期 2026-12-19T14:22:10+00:00
+PartsBase 576件（円） 同期 2026-12-19T14:50:58+00:00
 ASRock B550M Phantom Gaming 4｜7980｜ドスパラ通販
 MSI MAG A650BNL · 650W Bronze｜5910｜ドスパラ通販
 MONTECH XR (W-DP) White · 白ガラスATXケース｜6980｜ドスパラ通販
@@ -451,7 +451,6 @@ Diginnos · Core i5-6500 / GTX 750 Ti｜10000｜ジモティー 越谷市大道
 Seasonic FOCUS 650W Gold ＋ G-GEAR PCケース（セット）｜3000｜ジモティー 松戸市金ケ作
 iiyama MicroATXケース（DVD-RW付き・型番不明）｜1900｜メルカリ（個人出品）
 Alienware Aurora R9 · i7-9700 / RTX 2060 SUPER｜68700｜メルカリ（個人出品）
-ASUS PRIME B550M-K（動作確認済み）｜6390｜メルカリ（個人出品）
 ASUS PRIME B450M-GAMING/BR｜6300｜メルカリ
 ASUS PRIME B550M-A WIFI II（未開封）｜9980｜メルカリ（個人出品）
 AMD Ryzen 5 5600X（CPU単品）｜16000｜メルカリ（個人出品）
@@ -459,11 +458,11 @@ TOSHIBA / KIOXIA XG6 512GB NVMe SSD｜7880｜メルカリ
 ASUS B150M-A + Core i3-6100T（i7-7700起動確認）｜4480｜メルカリ（個人出品）
 LEVEL∞ · i7-9700 / RTX 2070 SUPER / 32GB｜64444｜メルカリ（個人出品）
 Silicon Power Ace A55 512GB｜6900｜メルカリ
+ASUS PRIME B550M-K（動作確認済み）｜6890｜メルカリ（個人出品）
 HP OMEN Obelisk 875 · i7-9700 / RTX 2060｜59800｜メルカリ（個人出品）
 Fractal Design Define S Black · 静音ATXケース｜3999｜メルカリ（個人出品）
 Hanye Q55 512GB (Q55-512GSY04)｜6800｜メルカリ
 AMD Ryzen 5 5600X（CPU-Z確認・単品）｜15400｜メルカリ（個人出品）
-InWin 303 Black（IW-CF06B）｜4500｜メルカリ
 Transcend SSD220Q 500GB（TS500GSSD220Q）｜6480｜メルカリ
 Goldkey DDR4-3200 SO-DIMM 16GB（8GB×2）｜9000｜メルカリ
 Crucial MX500 500GB SATA SSD｜6800｜メルカリ
