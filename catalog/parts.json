@@ -1,5 +1,5 @@
 {
-  "count": 579,
+  "count": 580,
   "currency": "JPY",
   "parts": [
     {
@@ -27031,6 +27031,55 @@
       "checkedAt": "2026-12-19",
       "source": "mercari",
       "listingId": "m46696879023",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-m83501457819",
+      "name": "InWin 303 Black（IW-CF06B）",
+      "cat": 6,
+      "store": "メルカリ",
+      "price": 4500,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古・2か月前まで使用（出品者記載）。ファン4基付き。",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "現状渡し・返品不可と出品者記載。",
+      "damage": "スレ・傷・ホコリ残り。ガラス割れ・欠けなしと出品者記載。",
+      "memo": "ファン4基、ネジ類・GPUホルダー、取説あり。一部純正付属品欠品。前面端子とファン個別のテストは未確認。公式仕様で寸法確認。",
+      "need": "前面I/O、付属ファン、必要なネジとスペーサーを確認。",
+      "support": "ATX／Micro-ATX／Mini-ITX。公式上限GPU長350mm・高さ164mm、CPUクーラー高160mm、ATX電源200mm。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 4500
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "ケース",
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "ATX / mATX / Mini-ITX / GPU長350mm / クーラー高160mm / 中古ファン4基付き / 本体約10.88kg",
+      "stockStatus": "販売中（12/19 19:30 JST枠確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "ATX／Micro-ATX／Mini-ITX。公式上限GPU長350mm・高さ164mm、CPUクーラー高160mm、ATX電源200mm。",
+        "upgrade": "対象外",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m83501457819",
+      "checkedAt": "2026-12-19",
+      "source": "mercari",
+      "listingId": "m83501457819",
       "listingStatus": "販売中"
     }
   ]
