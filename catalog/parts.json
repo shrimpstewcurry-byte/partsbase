@@ -27489,7 +27489,7 @@
       "travel": 0,
       "own": "未確保",
       "damage": "中古、写真参照",
-      "memo": "12/20 01:30 JST枠、送料込み6,200円。起動確認済みと出品者記載。BIOS・付属品・保証は未確認。",
+      "memo": "12/20 02:00 JST枠、メルカリ公式連携で販売中、送料込み5,980円。動作確認済みと出品者記載。BIOS・I/Oパネル・M.2ネジ・保証不明。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
@@ -27507,11 +27507,15 @@
         {
           "date": "2026-12-20",
           "price": 6200
+        },
+        {
+          "date": "2026-12-20",
+          "price": 5980
         }
       ],
       "demo": false,
-      "revision": 2,
-      "stockStatus": "販売中（12/20 01:30 JST枠確認）",
+      "revision": 3,
+      "stockStatus": "販売中（12/20 02:00 JST枠確認）",
       "compatibility": {
         "socket": "AM4",
         "memory": "DDR4",
@@ -27527,7 +27531,7 @@
       "name": "ASUS PRIME B550M-K（動作確認済み）",
       "cat": 1,
       "category": "マザーボード",
-      "price": 6200,
+      "price": 5980,
       "state": "中古、動作確認済みと出品者記載",
       "socket": "AM4",
       "memory": "DDR4",
