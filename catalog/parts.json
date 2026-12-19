@@ -1,5 +1,5 @@
 {
-  "count": 589,
+  "count": 590,
   "currency": "JPY",
   "parts": [
     {
@@ -26376,7 +26376,7 @@
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -26385,24 +26385,24 @@
         }
       ],
       "demo": false,
-      "revision": 0,
+      "revision": 1,
       "category": "SSD／HDD",
       "socket": "対象外",
       "memory": "対象外",
       "specs": "512GB / 2.5インチ（7mm） / SATA III",
-      "stockStatus": "販売中（12/19 10:30 JST確認）",
+      "stockStatus": "販売終了（12/20 01:00 JST枠、メルカリ公式連携で販売対象外）",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
         "bios": "対象外",
         "support": "2.5インチ SATA。SATAデータ・電源ケーブルが必要。M.2非対応。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m49190078145",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "source": "mercari",
       "listingId": "m49190078145",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "yahoo-fleamarket-z749862522",
@@ -26522,7 +26522,7 @@
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -26531,23 +26531,23 @@
         }
       ],
       "demo": false,
-      "revision": 0,
+      "revision": 1,
       "socket": "AM4",
       "memory": "DDR4",
       "specs": "Ryzen 7 5700X / AM4 / 8コア16スレッド / 65W / バルク",
-      "stockStatus": "販売中（12/19 14:00 JST確認）",
+      "stockStatus": "販売終了（12/20 01:00 JST枠、メルカリ公式連携で販売対象外）",
       "compatibility": {
         "socket": "AM4",
         "memory": "DDR4",
         "bios": "対応BIOS要確認",
         "support": "AM4、DDR4世代、対応BIOS要確認。内蔵GPUなし。クーラーは別途用意。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m91337987019",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "source": "mercari",
       "listingId": "m91337987019",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "mercari-m79520779297",
@@ -26651,7 +26651,7 @@
       "cat": 8,
       "category": "中古完成品",
       "store": "メルカリ（個人出品）",
-      "price": 55800,
+      "price": 50000,
       "ship": 0,
       "travel": 0,
       "state": "中古・動作確認済み（出品者記載）",
@@ -26660,7 +26660,7 @@
       "upgrade": "換装時は適合確認",
       "warranty": "出品者は購入後の返品・キャンセル不可と記載。メーカー保証未確認。",
       "damage": "側面ガラスにシール跡、前面・側面に貼付ステッカー。",
-      "memo": "12/20 00:30 JST枠、公式メルカリで販売中・送料込み。前回59,800円から55,800円。出品者は動作確認済み、初期化状態、Apex・VALORANT利用歴あり、電源500Wと記載。電源コード付き。SSD/HDDの健康度と電源型番・負荷テスト不明。",
+      "memo": "12/20 01:00 JST枠、メルカリ公式連携で送料込み50,000円・販売中。12/20 00:30 JST枠、公式メルカリで販売中・送料込み。前回59,800円から55,800円。出品者は動作確認済み、初期化状態、Apex・VALORANT利用歴あり、電源500Wと記載。電源コード付き。SSD/HDDの健康度と電源型番・負荷テスト不明。",
       "need": "購入前にSSD・HDDのSMARTと電源型番を確認。",
       "support": "HP OMEN Obelisk 875-0xxx。換装前に実機の電源型番・規格・寸法を確認。",
       "perf": "未判定",
@@ -26680,14 +26680,18 @@
         {
           "date": "2026-12-20",
           "price": 55800
+        },
+        {
+          "date": "2026-12-20",
+          "price": 50000
         }
       ],
       "demo": false,
-      "revision": 1,
+      "revision": 2,
       "socket": "LGA1151（第9世代）",
       "memory": "DDR4 16GB（8GB×2）",
       "specs": "Core i7-9700 / RTX 2060 6GB / DDR4 16GB（8GB×2） / SSD 500GB + HDD 2TB / 500W / Windows 11 Pro（出品者記載）",
-      "stockStatus": "販売中（12/20 00:30 JST枠確認）",
+      "stockStatus": "販売中（12/20 01:00 JST枠確認）",
       "compatibility": {
         "socket": "LGA1151（第9世代）",
         "memory": "DDR4 16GB（8GB×2）",
@@ -26995,7 +26999,7 @@
       "cat": 8,
       "category": "中古完成品",
       "store": "メルカリ（個人出品）",
-      "price": 64444,
+      "price": 75000,
       "ship": 0,
       "travel": 0,
       "state": "中古。Windows起動と構成・ストレージを確認（出品者記載）。",
@@ -27004,7 +27008,7 @@
       "upgrade": "換装時は適合確認",
       "warranty": "記載なし。",
       "damage": "状態欄はやや傷や汚れあり。",
-      "memo": "メルカリ公式連携で販売中・送料込み。出品者によればWindows 11 Pro起動、ゲーム使用実績あり。12/19の掲載値はNVMe健康96%・6,408時間、HDD正常・12,138時間。初期化予定。電源型番、GPU負荷テスト結果、OS認証、保証は未確認。付属品なし。",
+      "memo": "12/20 01:00 JST枠、メルカリ公式連携で送料込み75,000円・販売中。メルカリ公式連携で販売中・送料込み。出品者によればWindows 11 Pro起動、ゲーム使用実績あり。12/19の掲載値はNVMe健康96%・6,408時間、HDD正常・12,138時間。初期化予定。電源型番、GPU負荷テスト結果、OS認証、保証は未確認。付属品なし。",
       "need": "電源コードを用意。電源型番とWindows認証、初期不良対応を確認。",
       "support": "完成品LEVEL∞。電源型番・容量とケース内の寸法は換装前に確認。電源コードを含め付属品なし。",
       "perf": "未判定",
@@ -27016,14 +27020,18 @@
         {
           "date": "2026-12-19",
           "price": 64444
+        },
+        {
+          "date": "2026-12-20",
+          "price": 75000
         }
       ],
       "demo": false,
-      "revision": 0,
+      "revision": 1,
       "socket": "LGA1151（第9世代）",
       "memory": "DDR4 32GB（16GB×2）",
       "specs": "Core i7-9700 / RTX 2070 SUPER 8GB / DDR4 32GB / FIKWOT FX991 NVMe 500GB + 東芝HDD 2TB / Blu-ray / Windows 11 Pro（出品者記載）",
-      "stockStatus": "販売中（12/19 19:00 JST枠確認）",
+      "stockStatus": "販売中（12/20 01:00 JST枠確認）",
       "compatibility": {
         "socket": "LGA1151（第9世代）",
         "memory": "DDR4 32GB",
@@ -27032,7 +27040,7 @@
         "buildExcluded": false
       },
       "url": "https://jp.mercari.com/item/m46696879023",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "source": "mercari",
       "listingId": "m46696879023",
       "listingStatus": "販売中"
@@ -27481,7 +27489,7 @@
       "travel": 0,
       "own": "未確保",
       "damage": "中古、写真参照",
-      "memo": "別出品。12/20 00:00 JST枠、メルカリ公式連携で販売中・送料込。出品者は動作確認済みと記載。個体BIOS・I/Oパネル・M.2ネジ・保証は未確認。",
+      "memo": "12/20 01:00 JST枠、メルカリ公式連携で送料込み6,490円・販売中。別出品。12/20 00:00 JST枠、メルカリ公式連携で販売中・送料込。出品者は動作確認済みと記載。個体BIOS・I/Oパネル・M.2ネジ・保証は未確認。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
@@ -27491,11 +27499,15 @@
         {
           "date": "2026-12-20",
           "price": 6890
+        },
+        {
+          "date": "2026-12-20",
+          "price": 6490
         }
       ],
       "demo": false,
-      "revision": 0,
-      "stockStatus": "販売中（12/20 00:00 JST枠確認）",
+      "revision": 1,
+      "stockStatus": "販売中（12/20 01:00 JST枠確認）",
       "compatibility": {
         "socket": "AM4",
         "memory": "DDR4",
@@ -27511,7 +27523,7 @@
       "name": "ASUS PRIME B550M-K（動作確認済み）",
       "cat": 1,
       "category": "マザーボード",
-      "price": 6890,
+      "price": 6490,
       "state": "中古、動作確認済みと出品者記載",
       "socket": "AM4",
       "memory": "DDR4",
@@ -27521,6 +27533,54 @@
       "support": "ASUS公式：5600XはBIOS 1202以降、5700X3Dは3402以降。",
       "need": "BIOSバージョン、I/Oパネル・M.2ネジ、初期不良対応を要確認。",
       "specs": "ASUS PRIME B550M-K / MicroATX / B550 / AM4"
+    },
+    {
+      "id": "mercari-m60565014117",
+      "listingId": "m60565014117",
+      "source": "mercari",
+      "url": "https://jp.mercari.com/item/m60565014117",
+      "name": "Micron DDR4-2666 SO-DIMM 8GB×2（MTA8ATF1G64HZ-2G6D1）",
+      "cat": 3,
+      "category": "メモリ",
+      "store": "メルカリ（個人出品）",
+      "price": 7000,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古。16GB×2へ換装する前の動作確認済み（出品者記載）",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "ノートPC用",
+      "warranty": "記載なし",
+      "damage": "中古、掲載写真参照",
+      "memo": "12/20 01:00 JST枠、メルカリ公式連携で送料込み・販売中。出品者による動作確認あり。DDR4-3200や2933より低速だが、同じ2666の既報候補より1,000円安い。",
+      "need": "受取評価前に両方の認識・合計16GB・メモリ診断を確認。",
+      "support": "DDR4 SO-DIMM 260ピン。デスクトップ用DIMMには非対応。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-20",
+          "price": 7000
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "socket": "ノート用SO-DIMM",
+      "memory": "DDR4-2666 8GB×2",
+      "specs": "MTA8ATF1G64HZ-2G6D1 / DDR4-2666 8GB×2 / 16GB",
+      "stockStatus": "販売中（12/20 01:00 JST枠確認）",
+      "compatibility": {
+        "socket": "ノート用SO-DIMM",
+        "memory": "DDR4-2666 8GB×2",
+        "bios": "対象外",
+        "support": "DDR4 SO-DIMM 260ピン。デスクトップ用DIMMには非対応。",
+        "buildExcluded": true
+      },
+      "checkedAt": "2026-12-20",
+      "listingStatus": "販売中"
     }
   ]
 }
