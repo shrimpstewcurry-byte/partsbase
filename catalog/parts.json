@@ -27102,7 +27102,7 @@
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -27111,24 +27111,24 @@
         }
       ],
       "demo": false,
-      "revision": 0,
+      "revision": 1,
       "category": "SSD／HDD",
       "socket": "対象外",
       "memory": "対象外",
       "specs": "TS500GMTE110Q / M.2 2280 NVMe / PCIe Gen3×4 / 500GB / QLC",
-      "stockStatus": "販売中（12/19 19:23 JST確認）",
+      "stockStatus": "販売終了（12/19 21:00 JST枠、メルカリ公式アプリ）",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
         "bios": "対象外",
         "support": "M.2 2280 NVMe、PCIe Gen3×4、QLC。NVMe対応M.2スロットと固定ネジが必要。SATA専用M.2には非対応。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m83714869830",
       "checkedAt": "2026-12-19",
       "source": "mercari",
       "listingId": "m83714869830",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "mercari-m35633366381",
