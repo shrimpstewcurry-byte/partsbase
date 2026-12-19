@@ -1,5 +1,5 @@
 {
-  "count": 588,
+  "count": 589,
   "currency": "JPY",
   "parts": [
     {
@@ -27053,7 +27053,7 @@
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -27062,25 +27062,25 @@
         }
       ],
       "demo": false,
-      "revision": 0,
+      "revision": 1,
       "category": "ケース",
       "socket": "対象外",
       "memory": "対象外",
       "specs": "ATX / mATX / Mini-ITX / GPU長350mm / クーラー高160mm / 中古ファン4基付き / 本体約10.88kg",
-      "stockStatus": "販売中（12/19 19:30 JST枠確認）",
+      "stockStatus": "販売終了（12/20 00:00 JST枠、メルカリ公式アプリ）",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
         "bios": "対象外",
         "support": "ATX／Micro-ATX／Mini-ITX。公式上限GPU長350mm・高さ164mm、CPUクーラー高160mm、ATX電源200mm。",
         "upgrade": "対象外",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m83501457819",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "source": "mercari",
       "listingId": "m83501457819",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "mercari-m83714869830",
@@ -27381,33 +27381,37 @@
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
           "date": "2026-12-19",
           "price": 6390
+        },
+        {
+          "date": "2026-12-20",
+          "price": 6800
         }
       ],
       "demo": false,
-      "revision": 0,
-      "stockStatus": "販売中（12/19 23:30 JST枠確認）",
+      "revision": 1,
+      "stockStatus": "販売終了（12/20 00:00 JST枠、メルカリ公式アプリ）",
       "compatibility": {
         "socket": "AM4",
         "memory": "DDR4",
         "bios": "個体の版数不明",
         "support": "ASUS公式：5600XはBIOS 1202以降、5700X3Dは3402以降。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m29630671580",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "source": "mercari",
-      "listingStatus": "販売中",
+      "listingStatus": "売り切れ",
       "listingId": "m29630671580",
       "name": "ASUS PRIME B550M-K（動作確認済み）",
       "cat": 1,
       "category": "マザーボード",
-      "price": 6390,
+      "price": 6800,
       "state": "中古、動作確認済みと出品者記載",
       "socket": "AM4",
       "memory": "DDR4",
@@ -27465,6 +27469,54 @@
       "support": "DDR4 SO-DIMM 260ピン・1.2V。デスクトップ用DIMMには非対応。",
       "need": "受取評価前に計16GBの認識と動作を確認。",
       "specs": "CT2K8G4SFS8266 / DDR4-2666 SO-DIMM / 8GB×2"
+    },
+    {
+      "id": "mercari-m61870837745",
+      "store": "メルカリ（個人出品）",
+      "ship": 0,
+      "travel": 0,
+      "own": "未確保",
+      "damage": "中古、写真参照",
+      "memo": "別出品。12/20 00:00 JST枠、メルカリ公式連携で販売中・送料込。出品者は動作確認済みと記載。個体BIOS・I/Oパネル・M.2ネジ・保証は未確認。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-20",
+          "price": 6890
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "stockStatus": "販売中（12/20 00:00 JST枠確認）",
+      "compatibility": {
+        "socket": "AM4",
+        "memory": "DDR4",
+        "bios": "個体の版数不明",
+        "support": "ASUS公式：5600XはBIOS 1202以降、5700X3Dは3402以降。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m61870837745",
+      "checkedAt": "2026-12-20",
+      "source": "mercari",
+      "listingStatus": "販売中",
+      "listingId": "m61870837745",
+      "name": "ASUS PRIME B550M-K（動作確認済み）",
+      "cat": 1,
+      "category": "マザーボード",
+      "price": 6890,
+      "state": "中古、動作確認済みと出品者記載",
+      "socket": "AM4",
+      "memory": "DDR4",
+      "bios": "個体の版数不明",
+      "upgrade": "CPUごとの対応BIOS確認",
+      "warranty": "記載なし",
+      "support": "ASUS公式：5600XはBIOS 1202以降、5700X3Dは3402以降。",
+      "need": "BIOSバージョン、I/Oパネル・M.2ネジ、初期不良対応を要確認。",
+      "specs": "ASUS PRIME B550M-K / MicroATX / B550 / AM4"
     }
   ]
 }
