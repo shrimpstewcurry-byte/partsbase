@@ -1,5 +1,5 @@
 {
-  "count": 582,
+  "count": 583,
   "currency": "JPY",
   "parts": [
     {
@@ -27176,6 +27176,54 @@
       "checkedAt": "2026-12-19",
       "source": "mercari",
       "listingId": "m35633366381",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-m33708280776",
+      "name": "ASUS PRIME B550M-A WIFI II（未開封）",
+      "cat": 1,
+      "category": "マザーボード",
+      "store": "メルカリ（個人出品）",
+      "price": 9980,
+      "ship": 0,
+      "travel": 0,
+      "state": "新品未開封（出品者記載）",
+      "own": "未確保",
+      "bios": "版数不明",
+      "upgrade": "X3D用は要BIOS確認",
+      "warranty": "購入証明・メーカー保証が使えるか未確認",
+      "damage": "未開封のため未確認",
+      "memo": "12/19 20:30 JST枠、公式アプリで販売中・送料込み。出品者は正規代理店購入と記載。BIOS版数、購入証明、保証未確認。",
+      "need": "購入証明と保証条件を確認。5700X3D搭載前にBIOS確認。",
+      "support": "AM4 / microATX / DDR4。ASUS公式CPU表で5700X3DはBIOS 2803以降。現品のBIOS版数は不明。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 9980
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "socket": "AM4",
+      "memory": "DDR4",
+      "specs": "B550 / AM4 / microATX / DDR4×4 / Wi-Fi 6",
+      "stockStatus": "販売中（12/19 20:30 JST枠確認）",
+      "compatibility": {
+        "socket": "AM4",
+        "memory": "DDR4",
+        "bios": "版数不明",
+        "support": "AM4 / microATX / DDR4。ASUS公式CPU表で5700X3DはBIOS 2803以降。現品のBIOS版数は不明。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m33708280776",
+      "checkedAt": "2026-12-19",
+      "source": "mercari",
+      "listingId": "m33708280776",
       "listingStatus": "販売中"
     }
   ]
