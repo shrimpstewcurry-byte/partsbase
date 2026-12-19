@@ -1,4 +1,4 @@
-PartsBase 573件（円） 同期 2026-12-19T20:50:44+00:00
+PartsBase 574件（円） 同期 2026-12-19T23:22:01+00:00
 ASRock B550M Phantom Gaming 4｜7980｜ドスパラ通販
 MSI MAG A650BNL · 650W Bronze｜5910｜ドスパラ通販
 MONTECH XR (W-DP) White · 白ガラスATXケース｜6980｜ドスパラ通販
@@ -457,6 +457,7 @@ AMD Ryzen 5 5600X（CPU単品）｜16000｜メルカリ（個人出品）
 TOSHIBA / KIOXIA XG6 512GB NVMe SSD｜7880｜メルカリ
 ASUS B150M-A + Core i3-6100T（i7-7700起動確認）｜4480｜メルカリ（個人出品）
 LEVEL∞ · i7-9700 / RTX 2070 SUPER / 32GB｜75000｜メルカリ（個人出品）
+ASUS PRIME B550M-A（BIOS 3636）｜5800｜メルカリ（個人出品）
 Fractal Design Define S Black · 静音ATXケース｜3999｜メルカリ（個人出品）
 Hanye Q55 512GB (Q55-512GSY04)｜6800｜メルカリ
 AMD Ryzen 5 5600X（CPU-Z確認・単品）｜15400｜メルカリ（個人出品）
