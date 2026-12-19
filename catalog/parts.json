@@ -1,5 +1,5 @@
 {
-  "count": 569,
+  "count": 570,
   "currency": "JPY",
   "parts": [
     {
@@ -26547,6 +26547,54 @@
       "checkedAt": "2026-12-19",
       "source": "mercari",
       "listingId": "m91337987019",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-m79520779297",
+      "name": "Hanye Q55 512GB (Q55-512GSY04)",
+      "cat": 4,
+      "store": "メルカリ",
+      "price": 6800,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古・起動確認のみ（出品者記載）",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "出品者は発送後の返金・キャンセル不可と記載。メーカー保証未確認。",
+      "damage": "",
+      "memo": "12/19 15:00 JSTに公式メルカリ連携で販売中、送料込み。出品者は出品前の起動確認を記載。SMART健康度・使用時間・総書込量、個別の読み書きテストは未確認。本体のみ。",
+      "need": "購入前にSMART健康度・使用時間・総書込量を確認。",
+      "support": "2.5インチ SATA。SATAデータ・電源ケーブルが必要。M.2非対応。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 6800
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "SSD／HDD",
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "512GB / 2.5インチ（7mm） / SATA III / Q55-512GSY04",
+      "stockStatus": "販売中（12/19 15:00 JST確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "2.5インチ SATA。SATAデータ・電源ケーブルが必要。M.2非対応。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m79520779297",
+      "checkedAt": "2026-12-19",
+      "source": "mercari",
+      "listingId": "m79520779297",
       "listingStatus": "販売中"
     }
   ]
