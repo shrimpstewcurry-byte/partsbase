@@ -1,5 +1,5 @@
 {
-  "count": 565,
+  "count": 566,
   "currency": "JPY",
   "parts": [
     {
@@ -26354,6 +26354,54 @@
       "checkedAt": "2026-12-19",
       "source": "dospara",
       "listingId": "IC469040",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-m49190078145",
+      "name": "Silicon Power Ace A55 512GB",
+      "cat": 4,
+      "store": "メルカリ",
+      "price": 6900,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古・Windows 11で動作確認、ディスク状態「正常」（出品者記載）",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "記載なし",
+      "damage": "",
+      "memo": "12/19 10:30 JST メルカリ公式連携で販売中、送料込み。出品者はWindows 11で動作確認済み、ディスク状態「正常」と記載し、5枚目の画像を案内。健康度％・使用時間・総書込量の数値は未確認。",
+      "need": "購入前に掲載画像5枚目でSMARTの健康度・使用時間・総書込量を確認。",
+      "support": "2.5インチ SATA。SATAデータ・電源ケーブルが必要。M.2非対応。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 6900
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "SSD／HDD",
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "512GB / 2.5インチ（7mm） / SATA III",
+      "stockStatus": "販売中（12/19 10:30 JST確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "2.5インチ SATA。SATAデータ・電源ケーブルが必要。M.2非対応。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m49190078145",
+      "checkedAt": "2026-12-19",
+      "source": "mercari",
+      "listingId": "m49190078145",
       "listingStatus": "販売中"
     }
   ]
