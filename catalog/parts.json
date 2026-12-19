@@ -1,5 +1,5 @@
 {
-  "count": 572,
+  "count": 573,
   "currency": "JPY",
   "parts": [
     {
@@ -26695,6 +26695,54 @@
       "checkedAt": "2026-12-19",
       "source": "mercari",
       "listingId": "m68620251904",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-m28479020941",
+      "name": "SUNEAST 512GB SATA SSD（診断表示：SEBICS25SA512G）",
+      "cat": 4,
+      "store": "メルカリ",
+      "price": 6000,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古・初期化済み。掲載SMART画像は正常99%、使用4,271時間、ホスト書込4,928GB。",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "記載なし",
+      "damage": "",
+      "memo": "メルカリ公式連携で販売中、送料込み。掲載画像のCrystalDiskInfo表示：正常99%、使用4,271時間、ホスト総書込4,928GB、投入622回。AA 不良ブロック欄の現在値100、リード・CRCエラー欄の生値0。診断画面の表示で、独立の読み書きテストは未確認。",
+      "need": "到着後にCrystalDiskInfoで数値を照合し、読み書きと認識を確認。",
+      "support": "2.5インチ SATA。SATAデータ・電源ケーブルが必要。M.2非対応。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 6000
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "SSD／HDD",
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "512GB / 2.5インチ SATA / 診断表示 SEBICS25SA512G",
+      "stockStatus": "販売中（12/19 16:24 JST確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "2.5インチ SATA。SATAデータ・電源ケーブルが必要。M.2非対応。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m28479020941",
+      "checkedAt": "2026-12-19",
+      "source": "mercari",
+      "listingId": "m28479020941",
       "listingStatus": "販売中"
     }
   ]
