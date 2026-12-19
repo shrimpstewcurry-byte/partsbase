@@ -27493,7 +27493,7 @@
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -27518,19 +27518,19 @@
         }
       ],
       "demo": false,
-      "revision": 4,
-      "stockStatus": "販売中（12/20 02:30 JST枠確認）",
+      "revision": 5,
+      "stockStatus": "販売終了（12/20 03:00 JST枠、メルカリ公式連携で販売対象外）",
       "compatibility": {
         "socket": "AM4",
         "memory": "DDR4",
         "bios": "個体の版数不明",
         "support": "ASUS公式：5600XはBIOS 1202以降、5700X3Dは3402以降。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m61870837745",
       "checkedAt": "2026-12-20",
       "source": "mercari",
-      "listingStatus": "販売中",
+      "listingStatus": "売り切れ",
       "listingId": "m61870837745",
       "name": "ASUS PRIME B550M-K（動作確認済み）",
       "cat": 1,
