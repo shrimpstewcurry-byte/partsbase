@@ -26666,7 +26666,7 @@
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -26687,23 +26687,23 @@
         }
       ],
       "demo": false,
-      "revision": 2,
+      "revision": 3,
       "socket": "LGA1151（第9世代）",
       "memory": "DDR4 16GB（8GB×2）",
       "specs": "Core i7-9700 / RTX 2060 6GB / DDR4 16GB（8GB×2） / SSD 500GB + HDD 2TB / 500W / Windows 11 Pro（出品者記載）",
-      "stockStatus": "販売中（12/20 01:00 JST枠確認）",
+      "stockStatus": "販売終了（12/20 03:30 JST枠、メルカリ公式連携で販売対象外）",
       "compatibility": {
         "socket": "LGA1151（第9世代）",
         "memory": "DDR4 16GB（8GB×2）",
         "bios": "未確認",
         "support": "HP OMEN Obelisk 875-0xxx。換装前に実機の電源型番・規格・寸法を確認。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m68620251904",
       "checkedAt": "2026-12-20",
       "source": "mercari",
       "listingId": "m68620251904",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "mercari-m28479020941",
