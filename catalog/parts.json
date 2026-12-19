@@ -26136,7 +26136,7 @@
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -26145,24 +26145,24 @@
         }
       ],
       "demo": false,
-      "revision": 0,
+      "revision": 1,
       "category": "SSD／HDD",
       "socket": "対象外",
       "memory": "対象外",
       "specs": "512GB / 2.5インチ / SATA",
-      "stockStatus": "販売中（12/18 23:00 JST確認）",
+      "stockStatus": "売り切れ",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
         "bios": "対象外",
         "support": "2.5インチ SATA。SATAデータ・電源ケーブルが必要。M.2非対応。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m77951612295",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-19",
       "source": "mercari",
       "listingId": "m77951612295",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "mercari-m32574037839",
@@ -26231,7 +26231,7 @@
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -26240,24 +26240,24 @@
         }
       ],
       "demo": false,
-      "revision": 0,
+      "revision": 1,
       "category": "SSD／HDD",
       "socket": "対象外",
       "memory": "対象外",
       "specs": "500GB / 2.5インチ / SATA / SDSSDH3-500G",
-      "stockStatus": "販売中（12/19 00:30 JST確認）",
+      "stockStatus": "売り切れ",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
         "bios": "対象外",
         "support": "2.5インチ SATA。SATAデータ・電源ケーブルが必要。M.2非対応。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m26663841527",
       "checkedAt": "2026-12-19",
       "source": "mercari",
       "listingId": "m26663841527",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "mercari-m78868351765",
@@ -26717,7 +26717,7 @@
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -26726,24 +26726,24 @@
         }
       ],
       "demo": false,
-      "revision": 0,
+      "revision": 1,
       "category": "SSD／HDD",
       "socket": "対象外",
       "memory": "対象外",
       "specs": "512GB / 2.5インチ SATA / 診断表示 SEBICS25SA512G",
-      "stockStatus": "販売中（12/19 16:24 JST確認）",
+      "stockStatus": "売り切れ",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
         "bios": "対象外",
         "support": "2.5インチ SATA。SATAデータ・電源ケーブルが必要。M.2非対応。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m28479020941",
       "checkedAt": "2026-12-19",
       "source": "mercari",
       "listingId": "m28479020941",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "mercari-m43261928565",
@@ -26814,7 +26814,7 @@
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -26823,23 +26823,23 @@
         }
       ],
       "demo": false,
-      "revision": 0,
+      "revision": 1,
       "socket": "LGA1700（第12世代）",
       "memory": "DDR4-3200 16GB",
       "specs": "Core i7-12700 / RTX 3060 Ti 8GB / DDR4-3200 16GB / WD Blue SN570 NVMe 1TB / Windows 11 Home",
-      "stockStatus": "販売中（12/19 17:30 JST枠確認）",
+      "stockStatus": "売り切れ",
       "compatibility": {
         "socket": "LGA1700（第12世代）",
         "memory": "DDR4-3200 16GB",
         "bios": "未確認",
         "support": "完成品GALLERIA。部品換装時は現物の電源・寸法を確認。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m29725352438",
       "checkedAt": "2026-12-19",
       "source": "mercari",
       "listingId": "m29725352438",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "mercari-m46567935358",
