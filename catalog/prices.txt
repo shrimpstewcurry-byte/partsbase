@@ -1,4 +1,4 @@
-PartsBase 575件（円） 同期 2026-12-19T15:51:14+00:00
+PartsBase 576件（円） 同期 2026-12-19T16:22:23+00:00
 ASRock B550M Phantom Gaming 4｜7980｜ドスパラ通販
 MSI MAG A650BNL · 650W Bronze｜5910｜ドスパラ通販
 MONTECH XR (W-DP) White · 白ガラスATXケース｜6980｜ドスパラ通販
@@ -458,7 +458,7 @@ TOSHIBA / KIOXIA XG6 512GB NVMe SSD｜7880｜メルカリ
 ASUS B150M-A + Core i3-6100T（i7-7700起動確認）｜4480｜メルカリ（個人出品）
 LEVEL∞ · i7-9700 / RTX 2070 SUPER / 32GB｜75000｜メルカリ（個人出品）
 Micron DDR4-2666 SO-DIMM 8GB×2（MTA8ATF1G64HZ-2G6D1）｜7000｜メルカリ（個人出品）
-ASUS PRIME B550M-K（動作確認済み）｜6490｜メルカリ（個人出品）
+ASUS PRIME B550M-K（動作確認済み）｜6200｜メルカリ（個人出品）
 HP OMEN Obelisk 875 · i7-9700 / RTX 2060｜50000｜メルカリ（個人出品）
 Fractal Design Define S Black · 静音ATXケース｜3999｜メルカリ（個人出品）
 Hanye Q55 512GB (Q55-512GSY04)｜6800｜メルカリ
@@ -573,4 +573,5 @@ ELECOM M-MT1DRSKB トラックボール｜5500｜ハードオフ 草加店
 Logitec ポータブルDVDドライブ｜3300｜ハードオフ 草加店
 外付けポータブルBDドライブ｜4400｜ハードオフ 草加店
 AVerMedia GC550 PLUS LGX2｜4400｜ハードオフ 草加店
+Intel SSDPEKKF512G8 512GB M.2 NVMe｜8300｜Yahoo!フリマ
 CUSU C300 512GB｜6899｜Yahoo!フリマ
