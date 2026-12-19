@@ -1,5 +1,5 @@
 {
-  "count": 583,
+  "count": 585,
   "currency": "JPY",
   "parts": [
     {
@@ -27225,6 +27225,102 @@
       "source": "mercari",
       "listingId": "m33708280776",
       "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-m58336692061",
+      "store": "メルカリ（個人出品）",
+      "ship": 0,
+      "travel": 0,
+      "own": "未確保",
+      "damage": "中古、写真参照",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 47000
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "stockStatus": "販売中（12/19 21:30 JST枠確認）",
+      "compatibility": {
+        "socket": "AM4",
+        "memory": "DDR4 16GB（枚数・速度未確認）",
+        "bios": "未確認",
+        "support": "AM4の完成品。CPU換装はマザーボード型番、BIOS、冷却の確認が必要。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m58336692061",
+      "checkedAt": "2026-12-19",
+      "source": "mercari",
+      "listingStatus": "販売中",
+      "listingId": "m58336692061",
+      "name": "ASUS ROG Strix ゲーミングPC · Ryzen 7 3700X / RTX 2070",
+      "cat": 8,
+      "category": "中古完成品",
+      "price": 47000,
+      "state": "中古、出品者は動作確認済みと記載",
+      "bios": "未確認",
+      "upgrade": "電源と筐体の適合を要確認",
+      "warranty": "記載なし",
+      "memo": "21:30 JST枠、公式アプリで販売中・送料込み。出品者はWindows 11デジタル認証あり・動作確認済みと記載。電源・マザーボード型番、SSD健康度、負荷テスト不明。電源コード付き。",
+      "need": "電源の型番・容量、SSDのSMART、負荷テスト、初期不良時の扱いを確認。",
+      "support": "AM4の完成品。CPU換装はマザーボード型番、BIOS、冷却の確認が必要。",
+      "socket": "AM4",
+      "memory": "DDR4 16GB（枚数・速度未確認）",
+      "specs": "Ryzen 7 3700X / RTX 2070 8GB / 16GB / M.2 500GB + SSD 240GB + HDD 1TB / Windows 11（出品者記載）"
+    },
+    {
+      "id": "mercari-m97430403870",
+      "store": "メルカリ（個人出品）",
+      "ship": 0,
+      "travel": 0,
+      "own": "未確保",
+      "damage": "中古、写真参照",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 8299
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "stockStatus": "販売中（12/19 21:30 JST枠確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "M.2 2280 NVMe、PCIe Gen3×4。SATA専用M.2には非対応。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m97430403870",
+      "checkedAt": "2026-12-19",
+      "source": "mercari",
+      "listingStatus": "販売中",
+      "listingId": "m97430403870",
+      "name": "WD Blue SN550 500GB NVMe（WDS500G2B0C）",
+      "cat": 4,
+      "category": "SSD／HDD",
+      "price": 8299,
+      "state": "中古・出品者によると取り外し直前まで正常動作",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "出品者は返品不可と記載。メーカー保証未確認",
+      "memo": "21:30 JST枠、公式アプリで販売中・送料込み。出品者記載型番WDS500G2B0C-00PXH0。出品者は取り外し直前まで動作と記載、SMART値なし。",
+      "need": "購入前に健康度・使用時間・書込量・エラー数を確認推奨。",
+      "support": "M.2 2280 NVMe、PCIe Gen3×4。SATA専用M.2には非対応。",
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "WD Blue SN550 / 500GB / M.2 2280 NVMe PCIe Gen3×4"
     }
   ]
 }
