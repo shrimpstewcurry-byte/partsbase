@@ -1,5 +1,5 @@
 {
-  "count": 568,
+  "count": 569,
   "currency": "JPY",
   "parts": [
     {
@@ -26499,6 +26499,54 @@
       "checkedAt": "2026-12-19",
       "source": "mercari",
       "listingId": "m10655840714",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-m91337987019",
+      "name": "AMD Ryzen 7 5700X（バルク）",
+      "cat": 0,
+      "category": "CPU",
+      "store": "メルカリ（個人出品）",
+      "price": 21200,
+      "ship": 0,
+      "travel": 0,
+      "state": "新品未使用バルク（出品者記載）",
+      "own": "未確保",
+      "bios": "対応BIOS要確認",
+      "upgrade": "AM4",
+      "warranty": "出品者による初期不良返品（受取評価前のみ）。メーカー保証未確認。",
+      "damage": "",
+      "memo": "12/19 14:00 JST、メルカリ公式連携で購入可能、送料込み。メーカー保証未確認。出品者が初期不良の返品可と記載、受取評価前に連絡が必要。",
+      "need": "到着後、受取評価前に手持ちのAM4マザーで動作を確認。",
+      "support": "AM4、DDR4世代、対応BIOS要確認。内蔵GPUなし。クーラーは別途用意。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 21200
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "socket": "AM4",
+      "memory": "DDR4",
+      "specs": "Ryzen 7 5700X / AM4 / 8コア16スレッド / 65W / バルク",
+      "stockStatus": "販売中（12/19 14:00 JST確認）",
+      "compatibility": {
+        "socket": "AM4",
+        "memory": "DDR4",
+        "bios": "対応BIOS要確認",
+        "support": "AM4、DDR4世代、対応BIOS要確認。内蔵GPUなし。クーラーは別途用意。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m91337987019",
+      "checkedAt": "2026-12-19",
+      "source": "mercari",
+      "listingId": "m91337987019",
       "listingStatus": "販売中"
     }
   ]
