@@ -1,5 +1,5 @@
 {
-  "count": 576,
+  "count": 577,
   "currency": "JPY",
   "parts": [
     {
@@ -26887,6 +26887,54 @@
       "checkedAt": "2026-12-19",
       "source": "mercari",
       "listingId": "m46567935358",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-m89745289643",
+      "name": "Goldkey DDR4-3200 SO-DIMM 16GB（8GB×2）",
+      "cat": 3,
+      "store": "メルカリ",
+      "price": 9000,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古。CPU-Zで正常認識・動作を確認済み（出品者記載）。",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "起動不良などは受取評価前の連絡で配送補償または返品対応と出品者記載。",
+      "damage": "目立つ傷や汚れなし（出品者記載）。",
+      "memo": "メルカリ公式連携で販売中・送料込み。出品者はCPU-Zで正常認識・動作を確認。長時間のメモリテスト結果とモジュール型番は未確認。管理番号 M-2938。",
+      "need": "装着後に16GB認識と動作を受取評価前に確認。",
+      "support": "DDR4 SO-DIMM 260ピン・1.2V、ノートPC用。UDIMMやDDR5とは非互換。3200 MT/sはモジュール定格で、実速度は機器の上限まで。IdeaPad Gaming 3 15IMH05のi7-10750H構成はLenovo仕様でDDR4-2933。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 9000
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "メモリ",
+      "socket": "対象外",
+      "memory": "DDR4-3200 SO-DIMM 8GB×2",
+      "specs": "DDR4-3200 / SO-DIMM / 8GB×2（計16GB） / 1.2V",
+      "stockStatus": "販売中（12/19 18:00 JST枠確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "DDR4-3200 SO-DIMM",
+        "bios": "対象外",
+        "support": "DDR4 SO-DIMM 260ピン・1.2V、ノートPC用。UDIMMやDDR5とは非互換。3200 MT/sはモジュール定格で、実速度は機器の上限まで。IdeaPad Gaming 3 15IMH05のi7-10750H構成はLenovo仕様でDDR4-2933。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m89745289643",
+      "checkedAt": "2026-12-19",
+      "source": "mercari",
+      "listingId": "m89745289643",
       "listingStatus": "販売中"
     }
   ]
