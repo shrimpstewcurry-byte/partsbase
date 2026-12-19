@@ -27236,7 +27236,7 @@
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -27245,19 +27245,19 @@
         }
       ],
       "demo": false,
-      "revision": 0,
-      "stockStatus": "販売中（12/19 21:30 JST枠確認）",
+      "revision": 1,
+      "stockStatus": "販売終了（12/19 22:30 JST枠、メルカリ公式アプリ）",
       "compatibility": {
         "socket": "AM4",
         "memory": "DDR4 16GB（枚数・速度未確認）",
         "bios": "未確認",
         "support": "AM4の完成品。CPU換装はマザーボード型番、BIOS、冷却の確認が必要。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m58336692061",
       "checkedAt": "2026-12-19",
       "source": "mercari",
-      "listingStatus": "販売中",
+      "listingStatus": "売り切れ",
       "listingId": "m58336692061",
       "name": "ASUS ROG Strix ゲーミングPC · Ryzen 7 3700X / RTX 2070",
       "cat": 8,
