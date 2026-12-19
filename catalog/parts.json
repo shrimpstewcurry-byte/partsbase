@@ -1,5 +1,5 @@
 {
-  "count": 581,
+  "count": 582,
   "currency": "JPY",
   "parts": [
     {
@@ -27128,6 +27128,54 @@
       "checkedAt": "2026-12-19",
       "source": "mercari",
       "listingId": "m83714869830",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-m35633366381",
+      "name": "AMD Ryzen 5 5600X（CPU単品）",
+      "cat": 0,
+      "category": "CPU",
+      "store": "メルカリ（個人出品）",
+      "price": 16000,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古（出品者に使用実績あり）",
+      "own": "未確保",
+      "bios": "対応BIOS要確認",
+      "upgrade": "AM4",
+      "warranty": "記載なし",
+      "damage": "状態欄は目立った傷や汚れなし",
+      "memo": "12/19 20:00 JST枠。公式アプリで販売中・送料込み。出品者は中古購入後に使用と記載。直近の負荷テスト・保証なし。CPUのみ。",
+      "need": "到着後、受取評価前に動作を確認。",
+      "support": "AM4・DDR4。対応BIOSが必要。内蔵GPUなし、クーラー別途。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 16000
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "socket": "AM4",
+      "memory": "DDR4",
+      "specs": "Ryzen 5 5600X / AM4 / 6コア12スレッド / CPUのみ",
+      "stockStatus": "販売中（12/19 20:00 JST枠確認）",
+      "compatibility": {
+        "socket": "AM4",
+        "memory": "DDR4",
+        "bios": "対応BIOS要確認",
+        "support": "AM4・DDR4。対応BIOSが必要。内蔵GPUなし、クーラー別途。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m35633366381",
+      "checkedAt": "2026-12-19",
+      "source": "mercari",
+      "listingId": "m35633366381",
       "listingStatus": "販売中"
     }
   ]
