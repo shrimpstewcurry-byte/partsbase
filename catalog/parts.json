@@ -1,5 +1,5 @@
 {
-  "count": 580,
+  "count": 581,
   "currency": "JPY",
   "parts": [
     {
@@ -27080,6 +27080,54 @@
       "checkedAt": "2026-12-19",
       "source": "mercari",
       "listingId": "m83501457819",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-m83714869830",
+      "name": "Transcend PCIe SSD 110Q 500GB NVMe（TS500GMTE110Q）",
+      "cat": 4,
+      "store": "メルカリ",
+      "price": 8000,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古・掲載のCrystalDiskInfo画像で正常100％、使用651時間。",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "記載なし",
+      "damage": "",
+      "memo": "ユーザー提供の出品画像で型番一致。正常100%、651時間、電源投入459回、ホスト書込4,115GB、ホスト読込3,590GB、クリティカルワーニング0、データエラー0、エラーログ0。出品者は消去済みと記載。公式仕様でM.2 2280と照合。",
+      "need": "到着後に受取評価前に認識と読み書き、診断値を確認。",
+      "support": "M.2 2280 NVMe、PCIe Gen3×4、QLC。NVMe対応M.2スロットと固定ネジが必要。SATA専用M.2には非対応。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 8000
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "SSD／HDD",
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "TS500GMTE110Q / M.2 2280 NVMe / PCIe Gen3×4 / 500GB / QLC",
+      "stockStatus": "販売中（12/19 19:23 JST確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "M.2 2280 NVMe、PCIe Gen3×4、QLC。NVMe対応M.2スロットと固定ネジが必要。SATA専用M.2には非対応。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m83714869830",
+      "checkedAt": "2026-12-19",
+      "source": "mercari",
+      "listingId": "m83714869830",
       "listingStatus": "販売中"
     }
   ]
