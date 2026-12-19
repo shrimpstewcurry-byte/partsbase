@@ -1,5 +1,5 @@
 {
-  "count": 567,
+  "count": 568,
   "currency": "JPY",
   "parts": [
     {
@@ -26450,6 +26450,55 @@
       "checkedAt": "2026-12-19",
       "source": "yahoo-fleamarket",
       "listingId": "z749862522",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-m10655840714",
+      "name": "iiyama MicroATXケース（DVD-RW付き・型番不明）",
+      "cat": 6,
+      "store": "メルカリ（個人出品）",
+      "price": 1900,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古、フロント端子・電源スイッチ動作確認済み（出品者記載）",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "保証の記載なし",
+      "damage": "傷、へこみ、さび、剥がれ、汚れあり（出品者記載）。",
+      "memo": "送料込み1,900円、公式メルカリ連携で販売中。出品者によると前面USB・音声・電源ボタン確認済み、DVD-RWはDVD読み込みのみ確認。ファン異音なし、使用されていたネジ付き。電源やその他パーツの付属は未確認。",
+      "need": "購入前にGPU長・クーラー高・電源の規格・必要なブラケットを確認。",
+      "support": "MicroATX。GPU長・CPUクーラー高・搭載可能な電源の規格、型番は未確認。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 1900
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "ケース",
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "MicroATX / 外寸 幅19×奥42×高35.5cm（出品者実測） / DVD-RW付き",
+      "stockStatus": "販売中（12/19 13:00 JST確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "MicroATX。GPU長・CPUクーラー高・搭載可能な電源の規格、型番は未確認。",
+        "upgrade": "対象外",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m10655840714",
+      "checkedAt": "2026-12-19",
+      "source": "mercari",
+      "listingId": "m10655840714",
       "listingStatus": "販売中"
     }
   ]
