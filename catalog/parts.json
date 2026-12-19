@@ -1,5 +1,5 @@
 {
-  "count": 577,
+  "count": 578,
   "currency": "JPY",
   "parts": [
     {
@@ -26935,6 +26935,54 @@
       "checkedAt": "2026-12-19",
       "source": "mercari",
       "listingId": "m89745289643",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-m89774590719",
+      "name": "Crucial MX500 500GB SATA SSD",
+      "cat": 4,
+      "store": "メルカリ",
+      "price": 6800,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古・取り外しまで使用可能（出品者記載）",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "記載なし",
+      "damage": "",
+      "memo": "出品者によれば使用4,391時間、ホスト書込21,825GB、電源投入827回。取り外し直前まで使用。SMART健康度およびエラー欄の数値は未確認。クリックポスト予定。",
+      "need": "購入前にSMARTの健康度・エラー欄を確認。甥用なら手持ちの動作するSATA SSDを流用できるか先に確認。",
+      "support": "2.5インチ SATA。SATAデータ・電源ケーブルが必要。M.2非対応。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 6800
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "SSD／HDD",
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "CT500MX500SSD1 / 500GB / 2.5インチ SATA 6Gb/s",
+      "stockStatus": "販売中（12/19 18:30 JST枠確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "2.5インチ SATA。SATAデータ・電源ケーブルが必要。M.2非対応。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m89774590719",
+      "checkedAt": "2026-12-19",
+      "source": "mercari",
+      "listingId": "m89774590719",
       "listingStatus": "販売中"
     }
   ]
