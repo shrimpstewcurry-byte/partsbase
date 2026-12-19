@@ -1,4 +1,4 @@
-PartsBase 569件（円） 同期 2026-12-19T07:50:54+00:00
+PartsBase 571件（円） 同期 2026-12-19T08:22:03+00:00
 ASRock B550M Phantom Gaming 4｜7980｜ドスパラ通販
 MSI MAG A650BNL · 650W Bronze｜5910｜ドスパラ通販
 MONTECH XR (W-DP) White · 白ガラスATXケース｜6980｜ドスパラ通販
@@ -453,8 +453,10 @@ iiyama MicroATXケース（DVD-RW付き・型番不明）｜1900｜メルカリ�
 Alienware Aurora R9 · i7-9700 / RTX 2060 SUPER｜68700｜メルカリ（個人出品）
 SanDisk Ultra 3D 500GB (SDSSDH3-500G)｜6980｜メルカリ
 SUNEAST 512GB SATA SSD（診断表示：SEBICS25SA512G）｜6000｜メルカリ
+GALLERIA XA7C-R36T · i7-12700 / RTX 3060 Ti｜86700｜メルカリ（個人出品）
 ASUS PRIME B450M-GAMING/BR｜6300｜メルカリ
 TOSHIBA / KIOXIA XG6 512GB NVMe SSD｜7880｜メルカリ
+ASUS B150M-A + Core i3-6100T（i7-7700起動確認）｜4480｜メルカリ（個人出品）
 Silicon Power Ace A55 512GB｜6900｜メルカリ
 HP OMEN Obelisk 875 · i7-9700 / RTX 2060｜59800｜メルカリ（個人出品）
 Lexar NS100 512GB 2.5インチ SATA SSD｜6500｜メルカリ
