@@ -26651,7 +26651,7 @@
       "cat": 8,
       "category": "中古完成品",
       "store": "メルカリ（個人出品）",
-      "price": 59800,
+      "price": 55800,
       "ship": 0,
       "travel": 0,
       "state": "中古・動作確認済み（出品者記載）",
@@ -26660,8 +26660,8 @@
       "upgrade": "換装時は適合確認",
       "warranty": "出品者は購入後の返品・キャンセル不可と記載。メーカー保証未確認。",
       "damage": "側面ガラスにシール跡、前面・側面に貼付ステッカー。",
-      "memo": "12/19 16:30 JST、公式メルカリ連携で販売中、送料込み。69,800円から59,800円に値下げ。出品者は動作確認済み、初期化予定と記載。負荷テスト詳細、ストレージの健康度、電源型番は未確認。",
-      "need": "SSD・HDDのSMARTと電源型番を確認。",
+      "memo": "12/20 00:30 JST枠、公式メルカリで販売中・送料込み。前回59,800円から55,800円。出品者は動作確認済み、初期化状態、Apex・VALORANT利用歴あり、電源500Wと記載。電源コード付き。SSD/HDDの健康度と電源型番・負荷テスト不明。",
+      "need": "購入前にSSD・HDDのSMARTと電源型番を確認。",
       "support": "HP OMEN Obelisk 875-0xxx。換装前に実機の電源型番・規格・寸法を確認。",
       "perf": "未判定",
       "fps": "",
@@ -26676,14 +26676,18 @@
         {
           "date": "2026-12-19",
           "price": 59800
+        },
+        {
+          "date": "2026-12-20",
+          "price": 55800
         }
       ],
       "demo": false,
-      "revision": 0,
+      "revision": 1,
       "socket": "LGA1151（第9世代）",
       "memory": "DDR4 16GB（8GB×2）",
-      "specs": "Core i7-9700 / RTX 2060 6GB / 16GB / SSD 500GB + HDD 2TB / Windows 11 Pro（出品者記載）",
-      "stockStatus": "販売中（12/19 16:30 JST確認）",
+      "specs": "Core i7-9700 / RTX 2060 6GB / DDR4 16GB（8GB×2） / SSD 500GB + HDD 2TB / 500W / Windows 11 Pro（出品者記載）",
+      "stockStatus": "販売中（12/20 00:30 JST枠確認）",
       "compatibility": {
         "socket": "LGA1151（第9世代）",
         "memory": "DDR4 16GB（8GB×2）",
@@ -26692,7 +26696,7 @@
         "buildExcluded": false
       },
       "url": "https://jp.mercari.com/item/m68620251904",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "source": "mercari",
       "listingId": "m68620251904",
       "listingStatus": "販売中"
