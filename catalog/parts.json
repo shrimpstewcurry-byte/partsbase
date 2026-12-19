@@ -1,5 +1,5 @@
 {
-  "count": 566,
+  "count": 567,
   "currency": "JPY",
   "parts": [
     {
@@ -26402,6 +26402,54 @@
       "checkedAt": "2026-12-19",
       "source": "mercari",
       "listingId": "m49190078145",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "yahoo-fleamarket-z749862522",
+      "name": "CUSU C300 512GB",
+      "cat": 4,
+      "store": "Yahoo!フリマ",
+      "price": 6899,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古・SMART正常100%、使用2時間、電源投入8回（出品者記載）",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "記載なし",
+      "damage": "",
+      "memo": "12/19 11:00 JSTに購入手続き表示あり。6,899円送料込み。出品者記載のSMART健康度100%、使用2時間、電源投入8回。総書込量、保証は未確認。Yahoo!フリマのクーポンは適用可否未確認。",
+      "need": "到着後にSMARTと動作を確認。クーポンを使う場合は購入画面で条件を確認。",
+      "support": "2.5インチ SATA。SATAデータ・電源ケーブルが必要。M.2非対応。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-19",
+          "price": 6899
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "SSD／HDD",
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "512GB / 2.5インチ / SATA",
+      "stockStatus": "販売中（12/19 11:00 JST確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "2.5インチ SATA。SATAデータ・電源ケーブルが必要。M.2非対応。",
+        "buildExcluded": false
+      },
+      "url": "https://paypayfleamarket.yahoo.co.jp/item/z749862522",
+      "checkedAt": "2026-12-19",
+      "source": "yahoo-fleamarket",
+      "listingId": "z749862522",
       "listingStatus": "販売中"
     }
   ]
