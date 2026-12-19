@@ -1,4 +1,4 @@
-PartsBase 560件（円） 同期 2026-12-18T20:51:08+00:00
+PartsBase 561件（円） 同期 2026-12-19T01:21:42+00:00
 ASRock B550M Phantom Gaming 4｜7980｜ドスパラ通販
 MSI MAG A650BNL · 650W Bronze｜5910｜ドスパラ通販
 MONTECH XR (W-DP) White · 白ガラスATXケース｜6980｜ドスパラ通販
@@ -451,6 +451,7 @@ Diginnos · Core i5-6500 / GTX 750 Ti｜10000｜ジモティー 越谷市大道
 Seasonic FOCUS 650W Gold ＋ G-GEAR PCケース（セット）｜3000｜ジモティー 松戸市金ケ作
 SanDisk Ultra 3D 500GB (SDSSDH3-500G)｜6980｜メルカリ
 ASUS PRIME B450M-GAMING/BR｜6300｜メルカリ
+Silicon Power Ace A55 512GB｜6900｜メルカリ
 Lexar NS100 512GB 2.5インチ SATA SSD｜6500｜メルカリ
 Fractal Design Define S Black · 静音ATXケース｜3999｜メルカリ（個人出品）
 Transcend SSD220Q 500GB（TS500GSSD220Q）｜6480｜メルカリ
