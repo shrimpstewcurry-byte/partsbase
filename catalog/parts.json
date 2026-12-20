@@ -27615,7 +27615,7 @@
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -27628,19 +27628,19 @@
       "socket": "対象外",
       "memory": "対象外",
       "specs": "SSDPEKKF512G8 / 512GB / M.2 2280 NVMe",
-      "stockStatus": "販売中（12/20 01:30 JST枠確認）",
+      "stockStatus": "売り切れ（12/20 10:00 JST枠、Yahoo!フリマ商品ページで確認）",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
         "bios": "対象外",
         "support": "M.2 2280 M-key / PCIe NVMe。M.2 SATA専用スロットでは使用不可。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://paypayfleamarket.yahoo.co.jp/item/z748226742",
       "checkedAt": "2026-12-20",
       "source": "yahoo-flea",
       "listingId": "z748226742",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "mercari-m64488404691",
