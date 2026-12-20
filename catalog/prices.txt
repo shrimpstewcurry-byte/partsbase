@@ -1,4 +1,4 @@
-PartsBase 570件（円） 同期 2026-12-20T10:09:26+00:00
+PartsBase 569件（円） 同期 2026-12-20T11:22:13+00:00
 ASRock B550M Phantom Gaming 4｜7980｜ドスパラ通販
 MONTECH XR (W-DP) White · 白ガラスATXケース｜6980｜ドスパラ通販
 MSI MAG FORGE M120R AIRFLOW · 黒メッシュ MicroATXケース｜3980｜ドスパラ通販
@@ -453,7 +453,6 @@ Alienware Aurora R9 · i7-9700 / RTX 2060 SUPER｜68700｜メルカリ（個人�
 ASUS PRIME B450M-GAMING/BR｜6300｜メルカリ
 ASUS PRIME B550M-A WIFI II（未開封）｜9980｜メルカリ（個人出品）
 Lexar NS100 512GB SATA SSD（動作確認済み）｜5980｜メルカリ
-TOSHIBA / KIOXIA XG6 512GB NVMe SSD｜7880｜メルカリ
 LEVEL∞ · i7-9700 / RTX 2070 SUPER / 32GB｜75000｜メルカリ（個人出品）
 ASUS PRIME B550M-A（BIOS 3636）｜6200｜メルカリ（個人出品）
 Fractal Design Define S Black · 静音ATXケース｜3999｜メルカリ（個人出品）
