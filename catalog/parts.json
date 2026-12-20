@@ -28371,13 +28371,13 @@
       "upgrade": "AM4",
       "warranty": "記載なし",
       "damage": "出品者記載：ピン曲がり・すっぽん歴なし。",
-      "memo": "12/21 05:00 JST枠。メルカリ公式で販売中、送料込み。5800X3Dに交換したため出品。出品者や〜、評価良37悪0。直近成約15,000〜16,000円、他の販売中16,500円以上。負荷テスト・保証なし。",
-      "need": "到着後、受取評価前に動作を確認。",
+      "memo": "12/21 05:00 JST枠。メルカリ公式で販売中、送料込み。5800X3Dに交換したため出品。出品者や〜、評価良37悪0。直近成約15,000〜16,000円、他の販売中16,500円以上。負荷テスト・保証なし。 12/21 06:30 JST枠は販売中、07:00 JST枠に公式商品詳細で販売終了。出品から約2時間で終了（成約時刻・事実は未確定）。",
+      "need": "販売終了。",
       "support": "AM4・DDR4。対応BIOSが必要。内蔵GPUなし、クーラー別途。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -28386,23 +28386,23 @@
         }
       ],
       "demo": false,
-      "revision": 0,
+      "revision": 1,
       "socket": "AM4",
       "memory": "DDR4",
       "specs": "Ryzen 5 5600X / AM4 / 6コア12スレッド / CPUのみ",
-      "stockStatus": "販売中（12/21 05:00 JST枠確認）",
+      "stockStatus": "販売終了（12/21 07:00 JST枠確認）",
       "compatibility": {
         "socket": "AM4",
         "memory": "DDR4",
         "bios": "対応BIOS要確認",
         "support": "AM4・DDR4。対応BIOSが必要。内蔵GPUなし、クーラー別途。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m28915216753",
       "checkedAt": "2026-12-21",
       "source": "mercari",
       "listingId": "m28915216753",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "yahoo-z737441916",
