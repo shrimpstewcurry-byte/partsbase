@@ -26567,13 +26567,13 @@
       "upgrade": "対象外",
       "warranty": "出品者は発送後の返金・キャンセル不可と記載。メーカー保証未確認。",
       "damage": "",
-      "memo": "12/19 15:00 JSTに公式メルカリ連携で販売中、送料込み。出品者は出品前の起動確認を記載。SMART健康度・使用時間・総書込量、個別の読み書きテストは未確認。本体のみ。",
-      "need": "購入前にSMART健康度・使用時間・総書込量を確認。",
+      "memo": "12/19 15:00 JSTに公式メルカリ連携で販売中、送料込み。出品者は出品前の起動確認を記載。SMART健康度・使用時間・総書込量、個別の読み書きテストは未確認。本体のみ。 12/21 08:00 JST枠は販売中、08:30 JST枠に公式商品詳細で販売終了を確認（成約有無不明）。",
+      "need": "販売終了。",
       "support": "2.5インチ SATA。SATAデータ・電源ケーブルが必要。M.2非対応。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -26586,24 +26586,24 @@
         }
       ],
       "demo": false,
-      "revision": 0,
+      "revision": 1,
       "category": "SSD／HDD",
       "socket": "対象外",
       "memory": "対象外",
       "specs": "512GB / 2.5インチ（7mm） / SATA III / Q55-512GSY04",
-      "stockStatus": "販売中（12/20 17:30 JST枠確認）",
+      "stockStatus": "販売終了（12/21 08:30 JST枠確認）",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
         "bios": "対象外",
         "support": "2.5インチ SATA。SATAデータ・電源ケーブルが必要。M.2非対応。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m79520779297",
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-12-21",
       "source": "mercari",
       "listingId": "m79520779297",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "mercari-m18860394205",
