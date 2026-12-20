@@ -1,5 +1,5 @@
 {
-  "count": 599,
+  "count": 600,
   "currency": "JPY",
   "parts": [
     {
@@ -28015,8 +28015,8 @@
       "ship": 0,
       "travel": 0,
       "checkedAt": "2026-12-20",
-      "listingStatus": "販売中",
-      "stockStatus": "販売中（12/20 16:00 JST枠確認）",
+      "listingStatus": "売り切れ",
+      "stockStatus": "販売終了（12/20 18:00 JST枠、メルカリ公式連携で確認）",
       "state": "中古、BTO機から外したもの。問題なく使えると出品者記載。箱なし。",
       "own": "未確保",
       "damage": "出品写真参照",
@@ -28030,7 +28030,7 @@
         "memory": "8GB",
         "bios": "対象外",
         "support": "PCIe x16形状のGPUスロット、PCIe 8ピン×1。Palit公称カード電力115W。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "socket": "PCIe",
       "memory": "8GB",
@@ -28039,7 +28039,7 @@
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -28053,6 +28053,54 @@
       ],
       "demo": false,
       "revision": 0
+    },
+    {
+      "id": "mercari-m60930453210",
+      "store": "メルカリ（個人出品）",
+      "ship": 0,
+      "travel": 0,
+      "own": "未確保",
+      "damage": "出品写真参照。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-20",
+          "price": 7000
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "stockStatus": "販売中（12/20 18:00 JST枠確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "2.5インチSATA。SATAデータと電源の接続が必要。M.2ではない。2台セット（512GB×2）。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m60930453210",
+      "checkedAt": "2026-12-20",
+      "source": "mercari",
+      "listingStatus": "販売中",
+      "listingId": "m60930453210",
+      "name": "Apacer AS350X 512GB SATA ×2台セット",
+      "cat": 4,
+      "category": "SSD／HDD",
+      "price": 7000,
+      "state": "中古。出品タイトルでは数時間のみ使用。各個体のSMART数値・直近の動作確認・保証は未確認。",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "記載なし",
+      "memo": "12/20 18:00 JST枠、メルカリ公式連携で販売中・送料込み。2台合計7,000円（1台あたり3,500円相当、単品ではない）。",
+      "need": "2台それぞれのCrystalDiskInfo、読み書き、初期不良時の対応を確認。",
+      "support": "2.5インチSATA。SATAデータと電源の接続が必要。M.2ではない。2台セット（512GB×2）。",
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "Apacer AS350X / AP512GAS350XR-1 / 512GB×2 / 2.5インチ SATA III"
     }
   ]
 }
