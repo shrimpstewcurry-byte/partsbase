@@ -1,5 +1,5 @@
 {
-  "count": 595,
+  "count": 596,
   "currency": "JPY",
   "parts": [
     {
@@ -27774,7 +27774,7 @@
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -27787,7 +27787,7 @@
       "socket": "ノート用SO-DIMM",
       "memory": "DDR4-3200 8GB×2",
       "specs": "HMA81GS6DJR8N-XN / DDR4-3200 SO-DIMM / 8GB×2 / 1Rx8 / 1.2V",
-      "stockStatus": "販売中（12/20 12:30 JST枠確認）",
+      "stockStatus": "販売終了（12/20 13:30 JST枠、メルカリ公式連携で確認）",
       "compatibility": {
         "socket": "ノート用SO-DIMM",
         "memory": "DDR4-3200 8GB×2",
@@ -27796,7 +27796,7 @@
         "buildExcluded": true
       },
       "checkedAt": "2026-12-20",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "mercari-m40019570141",
@@ -27845,6 +27845,54 @@
       "source": "mercari",
       "listingId": "m40019570141",
       "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-m63082369110",
+      "store": "メルカリ（個人出品）",
+      "ship": 0,
+      "travel": 0,
+      "own": "未確保",
+      "damage": "出品者記載で本体に傷や擦れあり。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-20",
+          "price": 8000
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "stockStatus": "販売中（12/20 13:30 JST枠確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "M.2 2280 NVMe対応スロットが必要。M.2 SATA専用スロットには非対応。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m63082369110",
+      "checkedAt": "2026-12-20",
+      "source": "mercari",
+      "listingStatus": "販売中",
+      "listingId": "m63082369110",
+      "name": "WD Blue SN570 500GB NVMe（健康度100%と記載）",
+      "cat": 4,
+      "category": "SSD／HDD",
+      "price": 8000,
+      "state": "中古。出品者記載で健康状態正常100%。使用時間・総書込量は未確認。",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "記載なし",
+      "memo": "12/20 13:30 JST枠、メルカリ公式連携で送料込み・販売中。",
+      "need": "使用時間・総書き込み量・初期不良時の対応を確認。",
+      "support": "M.2 2280 NVMe対応スロットが必要。M.2 SATA専用スロットには非対応。",
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "WD Blue SN570 / 500GB / M.2 2280 NVMe"
     }
   ]
 }
