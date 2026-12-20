@@ -1,5 +1,5 @@
 {
-  "count": 594,
+  "count": 595,
   "currency": "JPY",
   "parts": [
     {
@@ -27796,6 +27796,54 @@
         "buildExcluded": true
       },
       "checkedAt": "2026-12-20",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-m40019570141",
+      "name": "Lexar NS100 512GB SATA SSD（動作確認済み）",
+      "cat": 4,
+      "store": "メルカリ",
+      "price": 5980,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古。動作確認済みと出品者記載。SMART画像・健康度・使用時間は未確認。",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "商品説明に反する故障は評価前の連絡で返品・返金対応と出品者記載。",
+      "damage": "掲載画像参照。",
+      "memo": "12/20 13:00 JST枠、メルカリ公式連携で送料込み・販売中。",
+      "need": "受取評価前にCrystalDiskInfoと読み書きを確認。",
+      "support": "2.5インチSATA。SATAデータケーブルとSATA電源が必要。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-20",
+          "price": 5980
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "SSD／HDD",
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "Lexar NS100 / 512GB / 2.5インチ SATA 6Gb/s",
+      "stockStatus": "販売中（12/20 13:00 JST枠確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "2.5インチSATA。SATAデータケーブルとSATA電源が必要。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m40019570141",
+      "checkedAt": "2026-12-20",
+      "source": "mercari",
+      "listingId": "m40019570141",
       "listingStatus": "販売中"
     }
   ]
