@@ -1,5 +1,5 @@
 {
-  "count": 600,
+  "count": 601,
   "currency": "JPY",
   "parts": [
     {
@@ -27318,11 +27318,15 @@
         {
           "date": "2026-12-20",
           "price": 8100
+        },
+        {
+          "date": "2026-12-20",
+          "price": 8000
         }
       ],
       "demo": false,
-      "revision": 1,
-      "stockStatus": "販売中（12/20 14:30 JST枠確認）",
+      "revision": 2,
+      "stockStatus": "販売中（12/20 21:00 JST枠確認）",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
@@ -27338,7 +27342,7 @@
       "name": "WD Blue SN550 500GB NVMe（WDS500G2B0C）",
       "cat": 4,
       "category": "SSD／HDD",
-      "price": 8100,
+      "price": 8000,
       "state": "中古・出品者によると取り外し直前まで正常動作",
       "bios": "対象外",
       "upgrade": "対象外",
@@ -28101,6 +28105,54 @@
       "socket": "対象外",
       "memory": "対象外",
       "specs": "Apacer AS350X / AP512GAS350XR-1 / 512GB×1 / 2.5インチ SATA III"
+    },
+    {
+      "id": "mercari-m90230228050",
+      "store": "メルカリ（個人出品）",
+      "name": "SK hynix ノート用 DDR4-2400 SO-DIMM 16GB（8GB×2）",
+      "cat": 3,
+      "category": "メモリ",
+      "price": 7500,
+      "ship": 0,
+      "travel": 0,
+      "own": "未確保",
+      "damage": "中古、詳細は出品写真参照。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-20",
+          "price": 7500
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "stockStatus": "販売中（12/20 21:00 JST枠確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "DDR4-2400 SO-DIMM",
+        "bios": "対象外",
+        "support": "DDR4 SO-DIMMスロット×2が必要。デスクトップ用DIMM・DDR5には非対応。Lenovo IdeaPad Gaming 3 15IMH05では最大DDR4-2933の仕様だが、本品はDDR4-2400で使用。",
+        "buildExcluded": true
+      },
+      "url": "https://jp.mercari.com/item/m90230228050",
+      "checkedAt": "2026-12-20",
+      "source": "mercari",
+      "listingStatus": "販売中",
+      "listingId": "m90230228050",
+      "state": "出品者記載：2枚、動作確認済み。テスト方法・結果の画像・保証は未確認。相性による返品は不可との記載。",
+      "bios": "対象外",
+      "upgrade": "ノートPC用16GB増設",
+      "warranty": "記載なし",
+      "memo": "12/20 21:00 JST枠に公式商品詳細で販売中・送料込みを確認。DDR4-3200の動作確認候補9,000円より1,500円安い。",
+      "need": "対象ノートの規格・空きスロットや既存メモリの有無を確認。評価前に16GB認識・メモリテスト。",
+      "support": "DDR4 SO-DIMMスロット×2が必要。デスクトップ用DIMM・DDR5には非対応。Lenovo IdeaPad Gaming 3 15IMH05では最大DDR4-2933の仕様だが、本品はDDR4-2400で使用。",
+      "socket": "対象外",
+      "memory": "DDR4-2400 SO-DIMM",
+      "specs": "HMA81GS6AFR8N-UH / 260ピン DDR4-2400T SO-DIMM / 8GB×2 / 1Rx8"
     }
   ]
 }
