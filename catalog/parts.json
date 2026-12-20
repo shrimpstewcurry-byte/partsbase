@@ -26554,7 +26554,7 @@
       "name": "Hanye Q55 512GB (Q55-512GSY04)",
       "cat": 4,
       "store": "メルカリ",
-      "price": 6800,
+      "price": 6600,
       "ship": 0,
       "travel": 0,
       "state": "中古・起動確認のみ（出品者記載）",
@@ -26575,6 +26575,10 @@
         {
           "date": "2026-12-19",
           "price": 6800
+        },
+        {
+          "date": "2026-12-20",
+          "price": 6600
         }
       ],
       "demo": false,
@@ -26583,7 +26587,7 @@
       "socket": "対象外",
       "memory": "対象外",
       "specs": "512GB / 2.5インチ（7mm） / SATA III / Q55-512GSY04",
-      "stockStatus": "販売中（12/19 15:00 JST確認）",
+      "stockStatus": "販売中（12/20 17:30 JST枠確認）",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
@@ -26592,7 +26596,7 @@
         "buildExcluded": false
       },
       "url": "https://jp.mercari.com/item/m79520779297",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "source": "mercari",
       "listingId": "m79520779297",
       "listingStatus": "販売中"
