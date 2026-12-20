@@ -27310,11 +27310,15 @@
         {
           "date": "2026-12-19",
           "price": 8299
+        },
+        {
+          "date": "2026-12-20",
+          "price": 8100
         }
       ],
       "demo": false,
-      "revision": 0,
-      "stockStatus": "販売中（12/19 21:30 JST枠確認）",
+      "revision": 1,
+      "stockStatus": "販売中（12/20 14:30 JST枠確認）",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
@@ -27323,14 +27327,14 @@
         "buildExcluded": false
       },
       "url": "https://jp.mercari.com/item/m97430403870",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "source": "mercari",
       "listingStatus": "販売中",
       "listingId": "m97430403870",
       "name": "WD Blue SN550 500GB NVMe（WDS500G2B0C）",
       "cat": 4,
       "category": "SSD／HDD",
-      "price": 8299,
+      "price": 8100,
       "state": "中古・出品者によると取り外し直前まで正常動作",
       "bios": "対象外",
       "upgrade": "対象外",
