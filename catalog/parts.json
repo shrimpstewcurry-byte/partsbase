@@ -26855,7 +26855,7 @@
       "cat": 9,
       "category": "CPU＋マザーボードセット",
       "store": "メルカリ（個人出品）",
-      "price": 4480,
+      "price": 4380,
       "ship": 0,
       "travel": 0,
       "state": "中古・i7-7700で動作確認済み（出品者記載）",
@@ -26876,14 +26876,18 @@
         {
           "date": "2026-12-19",
           "price": 4480
+        },
+        {
+          "date": "2026-12-20",
+          "price": 4380
         }
       ],
       "demo": false,
-      "revision": 0,
+      "revision": 1,
       "socket": "LGA1151（第6・7世代向け）",
       "memory": "DDR4（付属なし）",
       "specs": "ASUS B150M-A / MicroATX / Core i3-6100T / I/Oパネル付き",
-      "stockStatus": "販売中（12/19 17:30 JST枠確認）",
+      "stockStatus": "販売中（12/20 12:00 JST枠確認）",
       "compatibility": {
         "socket": "LGA1151（第6・7世代向け）",
         "memory": "DDR4（付属なし）",
@@ -26892,7 +26896,7 @@
         "buildExcluded": false
       },
       "url": "https://jp.mercari.com/item/m46567935358",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "source": "mercari",
       "listingId": "m46567935358",
       "listingStatus": "販売中"
@@ -27349,7 +27353,7 @@
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -27359,18 +27363,18 @@
       ],
       "demo": false,
       "revision": 0,
-      "stockStatus": "販売中（12/19 23:30 JST枠確認）",
+      "stockStatus": "販売終了（12/20 12:00 JST枠、メルカリ公式連携で確認）",
       "compatibility": {
         "socket": "AM4",
         "memory": "DDR4",
         "bios": "マザー側の対応BIOS要確認",
         "support": "AM4 / 6コア12スレッド / 内蔵GPUなし。クーラーなし。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m80512362709",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "source": "mercari",
-      "listingStatus": "販売中",
+      "listingStatus": "売り切れ",
       "listingId": "m80512362709",
       "name": "AMD Ryzen 5 5600X（CPU-Z確認・単品）",
       "cat": 0,
