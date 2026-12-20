@@ -1,4 +1,4 @@
-PartsBase 570件（円） 同期 2026-12-20T21:50:43+00:00
+PartsBase 568件（円） 同期 2026-12-20T22:21:57+00:00
 ASRock B550M Phantom Gaming 4｜7980｜ドスパラ通販
 MONTECH XR (W-DP) White · 白ガラスATXケース｜6980｜ドスパラ通販
 MSI MAG FORGE M120R AIRFLOW · 黒メッシュ MicroATXケース｜3980｜ドスパラ通販
@@ -454,12 +454,10 @@ Alienware Aurora R9 · i7-9700 / RTX 2060 SUPER｜68700｜メルカリ（個人�
 Goldkey DDR4-3200 SO-DIMM 16GB（8GB×2）｜8500｜メルカリ
 Lexar NS100 512GB SATA SSD（動作確認済み）｜5980｜メルカリ
 LEVEL∞ · i7-9700 / RTX 2070 SUPER / 32GB｜75000｜メルカリ（個人出品）
-ASUS PRIME B550M-A（BIOS 3636）｜6200｜メルカリ（個人出品）
 Fractal Design Define S Black · 静音ATXケース｜3999｜メルカリ（個人出品）
 Hanye Q55 512GB (Q55-512GSY04)｜6600｜メルカリ
 GREEN HOUSE GH-AMCA02 4軸モニターアーム｜2000｜メルカリ（個人出品）
 SK hynix ノート用 DDR4-2400 SO-DIMM 16GB（8GB×2）｜7500｜メルカリ（個人出品）
-Samsung PM981a 512GB M.2 NVMe（健康度99%・4,956時間）｜8398｜メルカリ（個人出品）
 GALLERIA · i7-8700K / RX 5700 XT / 16GB｜57000｜メルカリ（個人出品）
 WD Blue SN550 500GB NVMe（WDS500G2B0C）｜8000｜メルカリ（個人出品）
 Seasonic SSR-550FM 550W Gold｜6600｜ハードオフ 葛飾水元店
