@@ -26870,7 +26870,7 @@
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -26887,19 +26887,19 @@
       "socket": "LGA1151（第6・7世代向け）",
       "memory": "DDR4（付属なし）",
       "specs": "ASUS B150M-A / MicroATX / Core i3-6100T / I/Oパネル付き",
-      "stockStatus": "販売中（12/20 12:00 JST枠確認）",
+      "stockStatus": "販売終了（12/20 17:00 JST枠、メルカリ公式連携で確認）",
       "compatibility": {
         "socket": "LGA1151（第6・7世代向け）",
         "memory": "DDR4（付属なし）",
         "bios": "出品者はi7-7700で動作確認。BIOS版は未確認。",
         "support": "i7-7700・i3-6100Tの検証用。AM4非対応。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m46567935358",
       "checkedAt": "2026-12-20",
       "source": "mercari",
       "listingId": "m46567935358",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "mercari-m89745289643",
