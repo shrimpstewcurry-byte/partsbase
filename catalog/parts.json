@@ -27148,7 +27148,7 @@
       "cat": 0,
       "category": "CPU",
       "store": "メルカリ（個人出品）",
-      "price": 16000,
+      "price": 15000,
       "ship": 0,
       "travel": 0,
       "state": "中古（出品者に使用実績あり）",
@@ -27163,32 +27163,36 @@
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
           "date": "2026-12-19",
           "price": 16000
+        },
+        {
+          "date": "2026-12-20",
+          "price": 15000
         }
       ],
       "demo": false,
-      "revision": 0,
+      "revision": 1,
       "socket": "AM4",
       "memory": "DDR4",
       "specs": "Ryzen 5 5600X / AM4 / 6コア12スレッド / CPUのみ",
-      "stockStatus": "販売中（12/19 20:00 JST枠確認）",
+      "stockStatus": "販売終了（12/20 10:52 JST、メルカリ公式連携で確認）",
       "compatibility": {
         "socket": "AM4",
         "memory": "DDR4",
         "bios": "対応BIOS要確認",
         "support": "AM4・DDR4。対応BIOSが必要。内蔵GPUなし、クーラー別途。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m35633366381",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "source": "mercari",
       "listingId": "m35633366381",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "mercari-m33708280776",
