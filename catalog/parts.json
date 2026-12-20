@@ -26088,7 +26088,7 @@
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -26102,19 +26102,19 @@
       "socket": "対象外",
       "memory": "対象外",
       "specs": "500GB / 2.5インチ / SATA III 6Gb/s",
-      "stockStatus": "販売中（12/18 22:30 JST確認）",
+      "stockStatus": "販売終了（12/20 11:00 JST枠、メルカリ公式連携で確認）",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
         "bios": "対象外",
         "support": "2.5インチ SATA 6Gb/s。SATAデータ・電源ケーブルが必要。M.2 NVMeではない。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m89539083723",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-20",
       "source": "mercari",
       "listingId": "m89539083723",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "mercari-m77951612295",
