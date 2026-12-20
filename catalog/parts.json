@@ -1,5 +1,5 @@
 {
-  "count": 598,
+  "count": 599,
   "currency": "JPY",
   "parts": [
     {
@@ -27997,6 +27997,58 @@
       "socket": "対象外",
       "memory": "対象外",
       "specs": "Samsung PM981a / MZVLB512HBJQ-000H1 / 512GB / M.2 2280 NVMe / PCIe Gen3 x4"
+    },
+    {
+      "id": "mercari-m32707660028",
+      "listingId": "m32707660028",
+      "url": "https://jp.mercari.com/item/m32707660028",
+      "name": "Palit GeForce RTX 4060 Infinity 2 8GB",
+      "cat": 2,
+      "category": "グラボ",
+      "source": "mercari",
+      "store": "メルカリ（個人出品）",
+      "price": 45000,
+      "ship": 0,
+      "travel": 0,
+      "checkedAt": "2026-12-20",
+      "listingStatus": "販売中",
+      "stockStatus": "販売中（12/20 16:00 JST枠確認）",
+      "state": "中古、BTO機から外したもの。問題なく使えると出品者記載。箱なし。",
+      "own": "未確保",
+      "damage": "出品写真参照",
+      "warranty": "記載なし",
+      "memo": "12/20 16:00 JST枠、メルカリ公式連携で販売中・送料込み。直前の48,500円から45,000円。負荷テスト画像と保証は未確認。RTX 2080からの買い替えは省電力重視の場合。",
+      "need": "現物ラベルと負荷時の動作、初期不良対応を確認。",
+      "specs": "RTX 4060 / 8GB / Palit Infinity 2 / 2ファン / 115W / 補助電源8ピン×1",
+      "support": "PCIe x16形状のGPUスロット、PCIe 8ピン×1。Palit公称カード電力115W。",
+      "compatibility": {
+        "socket": "PCIe",
+        "memory": "8GB",
+        "bios": "対象外",
+        "support": "PCIe x16形状のGPUスロット、PCIe 8ピン×1。Palit公称カード電力115W。",
+        "buildExcluded": false
+      },
+      "socket": "PCIe",
+      "memory": "8GB",
+      "bios": "対象外",
+      "upgrade": "省電力候補",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-20",
+          "price": 48500
+        },
+        {
+          "date": "2026-12-20",
+          "price": 45000
+        }
+      ],
+      "demo": false,
+      "revision": 0
     }
   ]
 }
