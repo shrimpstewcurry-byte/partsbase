@@ -27688,13 +27688,13 @@
       "upgrade": "Ryzen 5000・X3D対応",
       "warranty": "記載なし",
       "damage": "目立つ不具合の記載なし。詳細は掲載写真参照。",
-      "memo": "12/20 09:30 JST枠、メルカリ公式連携で送料込み6,200円に変更を確認。ネジ、ケーブルは袋未開封と出品者記載。",
-      "need": "I/Oパネルの有無、保証、受取評価前の起動確認。",
+      "memo": "12/20 09:30 JST枠、メルカリ公式連携で送料込み6,200円に変更を確認。ネジ、ケーブルは袋未開封と出品者記載。 12/21 07:00 JST枠は販売中、07:30 JST枠に公式商品詳細で販売終了を確認（成約の有無不明）。",
+      "need": "販売終了。",
       "support": "ASUS公式：5600Xは1212、5700X3Dは2803、5800X3Dは2423以降に対応。出品者記載の3636ならいずれも対応。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -27707,20 +27707,20 @@
         }
       ],
       "demo": false,
-      "revision": 1,
+      "revision": 2,
       "socket": "AM4",
       "memory": "DDR4",
       "specs": "ASUS PRIME B550M-A / MicroATX / AMD B550 / AM4 / DDR4",
-      "stockStatus": "販売中（12/20 09:30 JST枠確認）",
+      "stockStatus": "販売終了（12/21 07:30 JST枠確認）",
       "compatibility": {
         "socket": "AM4",
         "memory": "DDR4",
         "bios": "3636（出品者記載）",
         "support": "ASUS公式：5600Xは1212、5700X3Dは2803、5800X3Dは2423以降に対応。出品者記載の3636ならいずれも対応。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
-      "checkedAt": "2026-12-20",
-      "listingStatus": "販売中"
+      "checkedAt": "2026-12-21",
+      "listingStatus": "売り切れ"
     },
     {
       "id": "mercari-m94178546405",
@@ -28318,7 +28318,7 @@
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -28327,19 +28327,19 @@
         }
       ],
       "demo": false,
-      "revision": 0,
-      "stockStatus": "販売中（12/21 04:00 JST枠確認）",
+      "revision": 1,
+      "stockStatus": "販売終了（12/21 07:30 JST枠確認）",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
         "bios": "対象外",
         "support": "M.2 2280 NVMe対応スロットが必要。M.2 SATA専用スロットには非対応。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m92817427032",
       "checkedAt": "2026-12-21",
       "source": "mercari",
-      "listingStatus": "販売中",
+      "listingStatus": "売り切れ",
       "listingId": "m92817427032",
       "name": "Samsung PM981a 512GB M.2 NVMe（健康度99%・4,956時間）",
       "cat": 4,
@@ -28349,8 +28349,8 @@
       "bios": "対象外",
       "upgrade": "対象外",
       "warranty": "記載なし",
-      "memo": "12/21 02:00 JST枠に通知済み。前の100%品と同じ出品者の別個体、ヒートシンク同梱。04:00枠販売中・送料込み再確認。",
-      "need": "受取評価前に現物のSMARTの警告・総書込量・読み書きと、ヒートシンクの干渉を確認。",
+      "memo": "12/21 02:00 JST枠に通知済み。前の100%品と同じ出品者の別個体、ヒートシンク同梱。04:00枠販売中・送料込み再確認。 12/21 07:00 JST枠は販売中、07:30 JST枠に公式商品詳細で販売終了を確認（成約の有無不明）。",
+      "need": "販売終了。",
       "support": "M.2 2280 NVMe対応スロットが必要。M.2 SATA専用スロットには非対応。",
       "socket": "対象外",
       "memory": "対象外",
