@@ -1,5 +1,5 @@
 {
-  "count": 593,
+  "count": 594,
   "currency": "JPY",
   "parts": [
     {
@@ -27745,6 +27745,54 @@
         "memory": "DDR4",
         "bios": "出品者の記載なし",
         "support": "完成品。Core i7-8700K / H370 / DDR4 / RX 5700 XT 8GB。",
+        "buildExcluded": true
+      },
+      "checkedAt": "2026-12-20",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-m57153008029",
+      "listingId": "m57153008029",
+      "source": "mercari",
+      "url": "https://jp.mercari.com/item/m57153008029",
+      "name": "SK hynix DDR4-3200 SO-DIMM 8GB×2（HMA81GS6DJR8N-XN）",
+      "cat": 3,
+      "category": "メモリ",
+      "store": "メルカリ（個人出品）",
+      "price": 7800,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古。ショップで増設交換する直前まで正常動作との出品者記載。",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "ノートPC用",
+      "warranty": "記載なし。相性・規格違いによる返品不可との記載。",
+      "damage": "中古、掲載写真参照",
+      "memo": "12/20 12:30 JST枠、メルカリ公式連携で送料込み・販売中。SK hynix同型番2枚、1Rx8。",
+      "need": "受取評価前に両方の認識・合計16GB・メモリ診断を確認。",
+      "support": "DDR4 SO-DIMM 260ピン。デスクトップ用DIMMには非対応。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-20",
+          "price": 7800
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "socket": "ノート用SO-DIMM",
+      "memory": "DDR4-3200 8GB×2",
+      "specs": "HMA81GS6DJR8N-XN / DDR4-3200 SO-DIMM / 8GB×2 / 1Rx8 / 1.2V",
+      "stockStatus": "販売中（12/20 12:30 JST枠確認）",
+      "compatibility": {
+        "socket": "ノート用SO-DIMM",
+        "memory": "DDR4-3200 8GB×2",
+        "bios": "対象外",
+        "support": "DDR4 SO-DIMM 260ピン。デスクトップ用DIMMには非対応。",
         "buildExcluded": true
       },
       "checkedAt": "2026-12-20",
