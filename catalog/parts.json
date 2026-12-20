@@ -1,5 +1,5 @@
 {
-  "count": 597,
+  "count": 598,
   "currency": "JPY",
   "parts": [
     {
@@ -27457,17 +27457,21 @@
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
           "date": "2026-12-19",
           "price": 8000
+        },
+        {
+          "date": "2026-12-20",
+          "price": 7600
         }
       ],
       "demo": false,
       "revision": 0,
-      "stockStatus": "販売中（12/19 23:30 JST枠確認）",
+      "stockStatus": "販売終了（12/20 15:30 JST枠、メルカリ公式連携で確認）",
       "compatibility": {
         "socket": "ノート用SO-DIMM",
         "memory": "DDR4-2666 8GB×2",
@@ -27476,14 +27480,14 @@
         "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m92673194156",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "source": "mercari",
-      "listingStatus": "販売中",
+      "listingStatus": "売り切れ",
       "listingId": "m92673194156",
       "name": "Crucial DDR4-2666 SO-DIMM 8GB×2（CT2K8G4SFS8266）",
       "cat": 3,
       "category": "メモリ",
-      "price": 8000,
+      "price": 7600,
       "state": "中古。Windowsメモリ診断で問題なしと出品者記載",
       "socket": "ノート用SO-DIMM",
       "memory": "DDR4-2666 8GB×2",
@@ -27860,7 +27864,7 @@
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -27870,18 +27874,18 @@
       ],
       "demo": false,
       "revision": 0,
-      "stockStatus": "販売中（12/20 13:30 JST枠確認）",
+      "stockStatus": "販売終了（12/20 15:30 JST枠、メルカリ公式連携で確認）",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
         "bios": "対象外",
         "support": "M.2 2280 NVMe対応スロットが必要。M.2 SATA専用スロットには非対応。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m63082369110",
       "checkedAt": "2026-12-20",
       "source": "mercari",
-      "listingStatus": "販売中",
+      "listingStatus": "売り切れ",
       "listingId": "m63082369110",
       "name": "WD Blue SN570 500GB NVMe（健康度100%と記載）",
       "cat": 4,
@@ -27945,6 +27949,54 @@
       "socket": "対象外",
       "memory": "対象外",
       "specs": "HighRel / 512GB / M.2 2280 NVMe / FW SN14665"
+    },
+    {
+      "id": "mercari-m91899363708",
+      "store": "メルカリ（個人出品）",
+      "ship": 0,
+      "travel": 0,
+      "own": "未確保",
+      "damage": "出品写真参照。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-20",
+          "price": 8388
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "stockStatus": "販売中（12/20 15:30 JST枠確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "M.2 2280 NVMe対応スロットが必要。M.2 SATA専用スロットには非対応。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m91899363708",
+      "checkedAt": "2026-12-20",
+      "source": "mercari",
+      "listingStatus": "販売中",
+      "listingId": "m91899363708",
+      "name": "Samsung PM981a 512GB M.2 NVMe（健康度100%と記載）",
+      "cat": 4,
+      "category": "SSD／HDD",
+      "price": 8388,
+      "state": "中古。出品者記載：健康度100%、使用2,092時間、出品直前に初期化・NTFSフォーマット。総書込量、データエラー数・保証は未確認。",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "記載なし",
+      "memo": "12/20 15:30 JST枠、メルカリ公式連携で販売中・送料込み。元PCのヒートシンクを同梱と出品者記載。",
+      "need": "受取評価前に現物のSMARTの警告・総書込量・読み書きと、ヒートシンクの干渉を確認。",
+      "support": "M.2 2280 NVMe対応スロットが必要。M.2 SATA専用スロットには非対応。",
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "Samsung PM981a / MZVLB512HBJQ-000H1 / 512GB / M.2 2280 NVMe / PCIe Gen3 x4"
     }
   ]
 }
