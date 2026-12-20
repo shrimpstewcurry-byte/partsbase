@@ -1,4 +1,4 @@
-PartsBase 571件（円） 同期 2026-12-20T20:50:39+00:00
+PartsBase 570件（円） 同期 2026-12-20T21:50:43+00:00
 ASRock B550M Phantom Gaming 4｜7980｜ドスパラ通販
 MONTECH XR (W-DP) White · 白ガラスATXケース｜6980｜ドスパラ通販
 MSI MAG FORGE M120R AIRFLOW · 黒メッシュ MicroATXケース｜3980｜ドスパラ通販
@@ -451,7 +451,6 @@ Seasonic FOCUS 650W Gold ＋ G-GEAR PCケース（セット）｜3000｜ジモ�
 折り畳み式卓上VESAモニタースタンド 10～27インチ｜1666｜メルカリShops（オーエープラザ）
 iiyama MicroATXケース（DVD-RW付き・型番不明）｜2500｜メルカリ（個人出品）
 Alienware Aurora R9 · i7-9700 / RTX 2060 SUPER｜68700｜メルカリ（個人出品）
-AMD Ryzen 5 5600X（CPU単品）｜15000｜メルカリ（個人出品）
 Goldkey DDR4-3200 SO-DIMM 16GB（8GB×2）｜8500｜メルカリ
 Lexar NS100 512GB SATA SSD（動作確認済み）｜5980｜メルカリ
 LEVEL∞ · i7-9700 / RTX 2070 SUPER / 32GB｜75000｜メルカリ（個人出品）
