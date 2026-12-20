@@ -26178,13 +26178,13 @@
       "upgrade": "X3Dは要BIOS版数確認",
       "warranty": "記載なし",
       "damage": "使用感・小キズあり（出品説明）",
-      "memo": "メルカリ公式アプリで販売中・送料込み。海外向け/BRモデル。I/Oパネル・SATAケーブル1本・M.2固定ネジ付き。",
-      "need": "X3Dで使う場合は現BIOS版数を確認",
+      "memo": "メルカリ公式アプリで販売中・送料込み。海外向け/BRモデル。I/Oパネル・SATAケーブル1本・M.2固定ネジ付き。 12/21 06:00 JST枠、メルカリ公式商品詳細で販売終了を確認（成約の有無不明）。",
+      "need": "販売終了。",
       "support": "5600Xで取り外し直前まで動作（出品者申告）。ASUSの対応表では5700X3DはBIOS 3802以降、5800X3Dは3211以降。本個体のBIOS番号は未記載。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -26193,23 +26193,23 @@
         }
       ],
       "demo": false,
-      "revision": 0,
+      "revision": 1,
       "category": "マザーボード",
       "socket": "AM4",
       "memory": "DDR4",
       "specs": "B450 / AM4 / MicroATX / DDR4",
-      "stockStatus": "販売中（12/18 23:30 JST確認）",
+      "stockStatus": "販売終了（12/21 06:00 JST枠確認）",
       "compatibility": {
         "socket": "AM4",
         "memory": "DDR4",
         "support": "5600Xで取り外し直前まで動作（出品者申告）。ASUSの対応表では5700X3DはBIOS 3802以降、5800X3Dは3211以降。本個体のBIOS番号は未記載。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m32574037839",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-21",
       "source": "mercari",
       "listingId": "m32574037839",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "mercari-m26663841527",
