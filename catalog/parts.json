@@ -1,5 +1,5 @@
 {
-  "count": 601,
+  "count": 603,
   "currency": "JPY",
   "parts": [
     {
@@ -28153,6 +28153,104 @@
       "socket": "対象外",
       "memory": "DDR4-2400 SO-DIMM",
       "specs": "HMA81GS6AFR8N-UH / 260ピン DDR4-2400T SO-DIMM / 8GB×2 / 1Rx8"
+    },
+    {
+      "cat": 10,
+      "category": "その他",
+      "ship": 0,
+      "travel": 0,
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "未確認",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "demo": false,
+      "socket": "対象外",
+      "memory": "対象外",
+      "revision": 0,
+      "unknownPrice": false,
+      "checkedAt": "2026-12-21",
+      "source": "mercari",
+      "listingStatus": "販売中",
+      "stockStatus": "販売中（12/21 03:25 JST確認）",
+      "id": "mercari-m83426509313",
+      "listingId": "m83426509313",
+      "url": "https://jp.mercari.com/item/m83426509313",
+      "store": "メルカリ（個人出品）",
+      "name": "GREEN HOUSE GH-AMCA02 4軸モニターアーム",
+      "price": 2000,
+      "state": "中古、出品者は使用に問題なし、ネジ等付属品完備と記載。",
+      "damage": "小さな傷ありとの記載。",
+      "memo": "甥っ子用モニター（XL2411P）のスタンド代替候補。公式仕様 https://www.green-house.co.jp/products/gh-amca02/ 。販売中・送料込確認。",
+      "need": "机の天板厚10～90mm・奥行110mm以上、取付部の干渉、M4ネジ長さ確認。",
+      "support": "VESA 75×75/100×100、最大27インチ・9kg。クランプ固定。",
+      "specs": "GH-AMCA02 / 4軸ガススプリング / VESA75・100 / 耐荷重9kg / 最大27型",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "price": 2000
+        }
+      ],
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "VESA 75×75/100×100、最大27インチ・9kg。クランプ固定。",
+        "buildExcluded": true
+      }
+    },
+    {
+      "cat": 10,
+      "category": "その他",
+      "ship": 0,
+      "travel": 0,
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "未確認",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "demo": false,
+      "socket": "対象外",
+      "memory": "対象外",
+      "revision": 0,
+      "unknownPrice": false,
+      "checkedAt": "2026-12-21",
+      "source": "mercari",
+      "listingStatus": "販売中",
+      "stockStatus": "販売中（12/21 03:25 JST確認）",
+      "id": "mercari-Td8nX4iHgTJxvddta9wzq8",
+      "listingId": "Td8nX4iHgTJxvddta9wzq8",
+      "url": "https://jp.mercari.com/shops/product/Td8nX4iHgTJxvddta9wzq8",
+      "store": "メルカリShops（オーエープラザ）",
+      "name": "折り畳み式卓上VESAモニタースタンド 10～27インチ",
+      "price": 1666,
+      "state": "新品未使用、ショップ記載。ネジの同梱・保証は未確認。",
+      "damage": "未使用との記載。",
+      "memo": "甥っ子用モニターのスタンド代替候補。販売中・送料込み確認。年末年始発送遅延の可能性あり。",
+      "need": "対応する取付ネジとモニター下端の机との干渉、到着日、安定性を確認。",
+      "support": "販売者仕様：VESA 75×75/100×100、最大27インチ・10kg。底面215×205mm。",
+      "specs": "10～27型 / VESA75・100 / 耐荷重10kg（出品者記載） / 卓上自立式",
+      "history": [
+        {
+          "date": "2026-12-21",
+          "price": 1666
+        }
+      ],
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "販売者仕様：VESA 75×75/100×100、最大27インチ・10kg。底面215×205mm。",
+        "buildExcluded": true
+      }
     }
   ]
 }
