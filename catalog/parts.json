@@ -27651,7 +27651,7 @@
       "cat": 1,
       "category": "マザーボード",
       "store": "メルカリ（個人出品）",
-      "price": 5800,
+      "price": 6200,
       "ship": 0,
       "travel": 0,
       "state": "中古。2026年10月に新品購入、ゲームで数回使用との出品者記載。",
@@ -27660,7 +27660,7 @@
       "upgrade": "Ryzen 5000・X3D対応",
       "warranty": "記載なし",
       "damage": "目立つ不具合の記載なし。詳細は掲載写真参照。",
-      "memo": "12/20 08:30 JST枠、公式連携で送料込み・販売中。ネジ、ケーブルは袋未開封と出品者記載。",
+      "memo": "12/20 09:30 JST枠、メルカリ公式連携で送料込み6,200円に変更を確認。ネジ、ケーブルは袋未開封と出品者記載。",
       "need": "I/Oパネルの有無、保証、受取評価前の起動確認。",
       "support": "ASUS公式：5600Xは1212、5700X3Dは2803、5800X3Dは2423以降に対応。出品者記載の3636ならいずれも対応。",
       "perf": "未判定",
@@ -27672,14 +27672,18 @@
         {
           "date": "2026-12-20",
           "price": 5800
+        },
+        {
+          "date": "2026-12-20",
+          "price": 6200
         }
       ],
       "demo": false,
-      "revision": 0,
+      "revision": 1,
       "socket": "AM4",
       "memory": "DDR4",
       "specs": "ASUS PRIME B550M-A / MicroATX / AMD B550 / AM4 / DDR4",
-      "stockStatus": "販売中（12/20 08:30 JST枠確認）",
+      "stockStatus": "販売中（12/20 09:30 JST枠確認）",
       "compatibility": {
         "socket": "AM4",
         "memory": "DDR4",
