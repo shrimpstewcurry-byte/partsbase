@@ -26777,7 +26777,7 @@
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -26786,24 +26786,24 @@
         }
       ],
       "demo": false,
-      "revision": 1,
+      "revision": 2,
       "category": "SSD／HDD",
       "socket": "対象外",
       "memory": "対象外",
       "specs": "512GB / M.2 2280 NVMe / PCIe Gen3 x4 / KXG60ZNV512G",
-      "stockStatus": "販売中（12/19 17:00 JST枠確認）",
+      "stockStatus": "販売終了（12/20 20:30 JST枠、メルカリ公式連携で確認）",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
         "bios": "対象外",
         "support": "M.2 2280 NVMe、PCIe Gen3 x4。NVMe対応のM.2スロットと固定ネジが必要。SATA専用M.2には非対応。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m43261928565",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-20",
       "source": "mercari",
       "listingId": "m43261928565",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "mercari-m29725352438",
