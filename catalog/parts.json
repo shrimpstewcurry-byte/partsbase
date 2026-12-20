@@ -1,5 +1,5 @@
 {
-  "count": 605,
+  "count": 607,
   "currency": "JPY",
   "parts": [
     {
@@ -28355,6 +28355,102 @@
       "socket": "対象外",
       "memory": "対象外",
       "specs": "Samsung PM981a / MZVLB512HBJQ-000H1 / 512GB / M.2 2280 NVMe / PCIe Gen3 x4"
+    },
+    {
+      "id": "mercari-m28915216753",
+      "name": "AMD Ryzen 5 5600X（CPU単品）",
+      "cat": 0,
+      "category": "CPU",
+      "store": "メルカリ（個人出品）",
+      "price": 15000,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古・取り外し直前まで正常（出品者記載）",
+      "own": "未確保",
+      "bios": "対応BIOS要確認",
+      "upgrade": "AM4",
+      "warranty": "記載なし",
+      "damage": "出品者記載：ピン曲がり・すっぽん歴なし。",
+      "memo": "12/21 05:00 JST枠。メルカリ公式で販売中、送料込み。5800X3Dに交換したため出品。出品者や〜、評価良37悪0。直近成約15,000〜16,000円、他の販売中16,500円以上。負荷テスト・保証なし。",
+      "need": "到着後、受取評価前に動作を確認。",
+      "support": "AM4・DDR4。対応BIOSが必要。内蔵GPUなし、クーラー別途。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-21",
+          "price": 15000
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "socket": "AM4",
+      "memory": "DDR4",
+      "specs": "Ryzen 5 5600X / AM4 / 6コア12スレッド / CPUのみ",
+      "stockStatus": "販売中（12/21 05:00 JST枠確認）",
+      "compatibility": {
+        "socket": "AM4",
+        "memory": "DDR4",
+        "bios": "対応BIOS要確認",
+        "support": "AM4・DDR4。対応BIOSが必要。内蔵GPUなし、クーラー別途。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m28915216753",
+      "checkedAt": "2026-12-21",
+      "source": "mercari",
+      "listingId": "m28915216753",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "yahoo-z737441916",
+      "store": "Yahoo!フリマ",
+      "ship": 0,
+      "travel": 0,
+      "own": "未確保",
+      "damage": "多少の使用感あり（出品者記載）",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-21",
+          "price": 8800
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "stockStatus": "販売中（12/21 05:00 JST枠、購入ボタン表示）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "M.2 2280 NVMe PCIe Gen3 x4対応スロットが必要。SATA専用は不可。",
+        "buildExcluded": false
+      },
+      "url": "https://paypayfleamarket.yahoo.co.jp/item/z737441916",
+      "checkedAt": "2026-12-21",
+      "source": "yahoo",
+      "listingStatus": "販売中",
+      "listingId": "z737441916",
+      "name": "Intel Pro 7600p 512GB M.2 NVMe（97%・680時間）",
+      "cat": 4,
+      "category": "SSD／HDD",
+      "price": 8800,
+      "state": "中古・出品者動作確認済、健康度97%、使用約680時間、電源投入3193回",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "到着後7日間の動作保証（出品者記載）",
+      "memo": "12/21 05:00 JST枠。購入手続きボタン表示、送料無料。通常価格8800円はSSD予算外。クーポン適用で300円超の値引きなら8500円未満（800円引きなら8000円）、本人のクーポン適用は未確認。書込量・エラー数未確認。Intel公式PCN117167-00で仕様確認。",
+      "need": "クーポン適用後総額8500円未満であること、SMART書込量・データエラーを要確認。",
+      "support": "M.2 2280 NVMe PCIe Gen3 x4対応スロットが必要。SATA専用は不可。",
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "SSDPEMKF512G8 / 512GB / M.2 2280 / NVMe PCIe Gen3 x4 / TLC"
     }
   ]
 }
