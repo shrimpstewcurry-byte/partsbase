@@ -1,4 +1,4 @@
-PartsBase 569件（円） 同期 2026-12-20T11:22:13+00:00
+PartsBase 570件（円） 同期 2026-12-20T11:50:45+00:00
 ASRock B550M Phantom Gaming 4｜7980｜ドスパラ通販
 MONTECH XR (W-DP) White · 白ガラスATXケース｜6980｜ドスパラ通販
 MSI MAG FORGE M120R AIRFLOW · 黒メッシュ MicroATXケース｜3980｜ドスパラ通販
@@ -459,9 +459,10 @@ Fractal Design Define S Black · 静音ATXケース｜3999｜メルカリ（個�
 Hanye Q55 512GB (Q55-512GSY04)｜6600｜メルカリ
 Goldkey DDR4-3200 SO-DIMM 16GB（8GB×2）｜9000｜メルカリ
 Crucial MX500 500GB SATA SSD｜6800｜メルカリ
+SK hynix ノート用 DDR4-2400 SO-DIMM 16GB（8GB×2）｜7500｜メルカリ（個人出品）
 GALLERIA · i7-8700K / RX 5700 XT / 16GB｜57000｜メルカリ（個人出品）
 HighRel 512GB NVMe M.2 2280（健康度100%・99時間）｜8000｜メルカリ（個人出品）
-WD Blue SN550 500GB NVMe（WDS500G2B0C）｜8100｜メルカリ（個人出品）
+WD Blue SN550 500GB NVMe（WDS500G2B0C）｜8000｜メルカリ（個人出品）
 Seasonic SSR-550FM 550W Gold｜6600｜ハードオフ 葛飾水元店
 ドスパラセレクト 850W-GOLD-ATX31-BK｜9900｜ハードオフ 葛飾水元店
 Elgato Stream Deck +｜24200｜ハードオフ 葛飾水元店
