@@ -26971,13 +26971,13 @@
       "upgrade": "対象外",
       "warranty": "記載なし",
       "damage": "",
-      "memo": "出品者によれば使用4,391時間、ホスト書込21,825GB、電源投入827回。取り外し直前まで使用。SMART健康度およびエラー欄の数値は未確認。クリックポスト予定。",
-      "need": "購入前にSMARTの健康度・エラー欄を確認。甥用なら手持ちの動作するSATA SSDを流用できるか先に確認。",
+      "memo": "出品者によれば使用4,391時間、ホスト書込21,825GB、電源投入827回。取り外し直前まで使用。SMART健康度およびエラー欄の数値は未確認。クリックポスト予定。 12/21 04:30 JST枠に公式商品詳細で販売終了を確認（成約の有無は未確定）。",
+      "need": "販売終了。",
       "support": "2.5インチ SATA。SATAデータ・電源ケーブルが必要。M.2非対応。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -26986,24 +26986,24 @@
         }
       ],
       "demo": false,
-      "revision": 0,
+      "revision": 1,
       "category": "SSD／HDD",
       "socket": "対象外",
       "memory": "対象外",
       "specs": "CT500MX500SSD1 / 500GB / 2.5インチ SATA 6Gb/s",
-      "stockStatus": "販売中（12/19 18:30 JST枠確認）",
+      "stockStatus": "販売終了（12/21 04:30 JST枠確認）",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
         "bios": "対象外",
         "support": "2.5インチ SATA。SATAデータ・電源ケーブルが必要。M.2非対応。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m89774590719",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-21",
       "source": "mercari",
       "listingId": "m89774590719",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "mercari-m46696879023",
