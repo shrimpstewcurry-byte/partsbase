@@ -28868,13 +28868,13 @@
       "upgrade": "対象外",
       "warranty": "返品・交換不可（出品者記載）。独自保証未確認。",
       "damage": "目立った傷や汚れなし（出品者記載）",
-      "memo": "12/21 22:30 JST枠：メルカリ公式詳細・商品写真、購入手続き有効。出品12分前、本人確認済み、評価316良/0悪。ラベルPC4-3200AA-SC0-13、1Rx16、個別部品番号は写真で隠れている。認識画面・テスト内容は未確認。既報AZW 8,899円より899円安い。",
-      "need": "受取評価前に16GB認識とメモリテスト。1Rx16は同容量1Rx8より一部用途で性能が劣る場合あり。",
+      "memo": "12/21 22:30 JST枠：メルカリ公式詳細・商品写真、購入手続き有効。出品12分前、本人確認済み、評価316良/0悪。ラベルPC4-3200AA-SC0-13、1Rx16、個別部品番号は写真で隠れている。認識画面・テスト内容は未確認。既報AZW 8,899円より899円安い。 12/21 23:00 JST枠：メルカリ公式詳細で8,000円販売終了。",
+      "need": "販売終了。",
       "support": "ノート向けDDR4 SO-DIMM 260ピン・1.2V。DDR5、デスクトップUDIMM非互換。Lenovo IdeaPad Gaming 3 15IMH05 i7-10750H機は最大2933MT/s、実速度は機器に依存。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -28883,11 +28883,11 @@
         }
       ],
       "demo": false,
-      "revision": 0,
+      "revision": 1,
       "socket": "対象外",
       "memory": "DDR4-3200 SO-DIMM 8GB×2",
       "specs": "SK hynix / PC4-3200AA-SC0-13 / 8GB 1Rx16 ×2 / SO-DIMM 260pin / 16GB",
-      "stockStatus": "販売中（12/21 22:30 JST枠確認）",
+      "stockStatus": "販売終了（12/21 23:00 JST枠）",
       "compatibility": {
         "socket": "対象外",
         "memory": "DDR4-3200 SO-DIMM",
@@ -28899,7 +28899,7 @@
       "checkedAt": "2026-12-21",
       "source": "mercari",
       "listingId": "m97658598162",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     }
   ]
 }
