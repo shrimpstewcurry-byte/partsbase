@@ -1,4 +1,4 @@
-PartsBase 565件（円） 同期 2026-12-21T07:23:20+00:00
+PartsBase 566件（円） 同期 2026-12-21T08:52:51+00:00
 ASRock B550M Phantom Gaming 4｜7980｜ドスパラ通販
 MONTECH XR (W-DP) White · 白ガラスATXケース｜6980｜ドスパラ通販
 MSI MAG FORGE M120R AIRFLOW · 黒メッシュ MicroATXケース｜3980｜ドスパラ通販
@@ -455,7 +455,7 @@ Goldkey DDR4-3200 SO-DIMM 16GB（8GB×2）｜8500｜メルカリ
 Lexar NS100 512GB SATA SSD（動作確認済み）｜5980｜メルカリ
 LEVEL∞ · i7-9700 / RTX 2070 SUPER / 32GB｜75000｜メルカリ（個人出品）
 Fractal Design Define S Black · 静音ATXケース｜3999｜メルカリ（個人出品）
-GALLERIA · i7-8700K / RX 5700 XT / 16GB｜57000｜メルカリ（個人出品）
+GALLERIA · i7-8700K / RX 5700 XT / 16GB｜56000｜メルカリ（個人出品）
 WD Blue SN550 500GB NVMe（WDS500G2B0C）｜8000｜メルカリ（個人出品）
 Seasonic SSR-550FM 550W Gold｜6600｜ハードオフ 葛飾水元店
 ドスパラセレクト 850W-GOLD-ATX31-BK｜9900｜ハードオフ 葛飾水元店
@@ -564,3 +564,4 @@ Logitec ポータブルDVDドライブ｜3300｜ハードオフ 草加店
 AVerMedia GC550 PLUS LGX2｜4400｜ハードオフ 草加店
 CUSU C300 512GB｜6899｜Yahoo!フリマ
 AMD Ryzen 7 5800X3D 10th Anniversary Edition（新品未開封・納品書あり）｜49000｜Yahoo!フリマ（個人出品）
+ASUS TURBO GeForce RTX 2080 SUPER 8GB EVO｜28500｜Yahoo!フリマ（個人出品）
