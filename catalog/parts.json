@@ -28467,13 +28467,13 @@
       "upgrade": "Ryzen 5000系対応は個別BIOS確認が必要。3500は内蔵GPUなし。",
       "warranty": "記載なし",
       "damage": "多少の使用感・汚れあり（出品者記載）",
-      "memo": "11:00枠12,800円→12:00枠9,800円（送料込み）。CPU、A520M TW、AMD純正クーラー、マウスコンピューターケースのセット。電源・GPU・メモリ・SSDなし。成約参考：3500単体5,000～5,800円、A520M TW単体3,700～5,000円。専用BIOSの互換性注意。公式マニュアル https://support.dospara.co.jp/faq/11139/A520M_TW.pdf",
-      "need": "DDR4メモリ、GPU、SSD、電源、OSを別途用意。ケースの前面配線、I/Oパネル、付属ネジ、電源規格とGPU寸法を確認。",
+      "memo": "11:00枠12,800円→12:00枠9,800円（送料込み）。CPU、A520M TW、AMD純正クーラー、マウスコンピューターケースのセット。電源・GPU・メモリ・SSDなし。成約参考：3500単体5,000～5,800円、A520M TW単体3,700～5,000円。専用BIOSの互換性注意。公式マニュアル https://support.dospara.co.jp/faq/11139/A520M_TW.pdf 12/21 12:30枠では販売中、13:00 JST枠に公式商品詳細で販売終了確認（成約の有無は未確定）。",
+      "need": "販売終了。",
       "support": "AM4/A520、DDR4 UDIMM、M.2 PCIe Gen3 x4。BTO向けA520M TWのため他CPUの対応BIOSは要確認。",
       "perf": "未判定",
       "fps": "",
       "cool": true,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -28486,24 +28486,24 @@
         }
       ],
       "demo": false,
-      "revision": 0,
+      "revision": 1,
       "socket": "AM4",
       "memory": "DDR4（付属なし）",
       "specs": "Ryzen 5 3500 6C/6T / ASRock A520M TW / AMD純正CPUクーラー / マウスコンピューターケース",
-      "stockStatus": "販売中（12/21 12:00 JST枠確認）",
+      "stockStatus": "販売終了（12/21 13:00 JST枠確認）",
       "compatibility": {
         "socket": "AM4",
         "memory": "DDR4（付属なし）",
         "bios": "現3500で取り外し前まで動作（出品者記載）。BIOSバージョン未確認。",
         "support": "AM4/A520、DDR4 UDIMM、M.2 PCIe Gen3 x4。BTO向けA520M TWのため他CPUの対応BIOSは要確認。",
         "upgrade": "Ryzen 5000系対応は個別BIOS確認が必要。3500は内蔵GPUなし。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m65565503377",
       "checkedAt": "2026-12-21",
       "source": "mercari",
       "listingId": "m65565503377",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     }
   ]
 }
