@@ -1,5 +1,5 @@
 {
-  "count": 613,
+  "count": 614,
   "currency": "JPY",
   "parts": [
     {
@@ -28278,13 +28278,13 @@
       "upgrade": "対象外",
       "warranty": "起動不良などは受取評価前の連絡で配送補償または返品対応と出品者記載。",
       "damage": "目立つ傷や汚れなし（出品者記載）。",
-      "memo": "同じ出品者・同じ管理番号 M-2938 の再出品と判断。CPU-Z認識・動作確認済み、評価前初期不良対応。旧出品9,000円は購入不可。新出品8,500円送料込み。",
-      "need": "装着後に16GB認識と動作を受取評価前に確認。",
+      "memo": "同じ出品者・同じ管理番号 M-2938 の再出品と判断。CPU-Z認識・動作確認済み、評価前初期不良対応。旧出品9,000円は購入不可。新出品8,500円送料込み。 12/21 21:00 JST枠：公式商品詳細で購入不可確認。",
+      "need": "販売終了。",
       "support": "DDR4 SO-DIMM 260ピン・1.2V、ノートPC用。UDIMMやDDR5とは非互換。3200 MT/sはモジュール定格で、実速度は機器の上限まで。IdeaPad Gaming 3 15IMH05のi7-10750H構成はLenovo仕様でDDR4-2933。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -28293,12 +28293,12 @@
         }
       ],
       "demo": false,
-      "revision": 0,
+      "revision": 1,
       "category": "メモリ",
       "socket": "対象外",
       "memory": "DDR4-3200 SO-DIMM 8GB×2",
       "specs": "DDR4-3200 / SO-DIMM / 8GB×2（計16GB） / 1.2V",
-      "stockStatus": "販売中（12/21 04:00 JST枠確認）",
+      "stockStatus": "販売終了（12/21 21:00 JST枠確認）",
       "compatibility": {
         "socket": "対象外",
         "memory": "DDR4-3200 SO-DIMM",
@@ -28310,7 +28310,7 @@
       "checkedAt": "2026-12-21",
       "source": "mercari",
       "listingId": "m31628548253",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "mercari-m92817427032",
@@ -28747,6 +28747,54 @@
       "checkedAt": "2026-12-21",
       "source": "yahoo",
       "listingId": "z752498286",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-m78072759276",
+      "name": "AZW DDR4-3200 SO-DIMM 16GB（8GB×2）",
+      "cat": 3,
+      "store": "メルカリ",
+      "price": 8999,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古。出品者記載の動作確認済み、同型ラベルの2枚写真確認。",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "返品・初期不良対応の個別記載なし。",
+      "damage": "目立った傷や汚れなし（出品者記載）。",
+      "memo": "12/21 21:00 JST枠：メルカリ公式詳細と販売ページで購入可、8,999円送料込。型番14.16.ZRW32080、AZW（Samsungチップと出品者記載）。2枚現物写真あり、動作確認方法・テスト画像なし。出品者本人確認済、良い401/悪い0。以前のGoldkey8,500円は販売終了。Samsung純正2400 7,900円も動作記載あり、ただし1,099円差で3200定格を優先。",
+      "need": "受取評価前に16GB認識・メモリテスト。実速度はLenovo機最大2933、SPD・保証未確認。",
+      "support": "DDR4 SO-DIMM 260ピン・1.2V、ノートPC用。UDIMMやDDR5とは非互換。3200 MT/sはモジュール定格で、実速度は機器の上限まで。IdeaPad Gaming 3 15IMH05のi7-10750H構成はLenovo仕様でDDR4-2933。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-21",
+          "price": 8999
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "メモリ",
+      "socket": "対象外",
+      "memory": "DDR4-3200 SO-DIMM 8GB×2",
+      "specs": "AZW 14.16.ZRW32080 / DDR4-3200 / SO-DIMM 260ピン / 8GB×2",
+      "stockStatus": "販売中（12/21 21:00 JST枠確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "DDR4-3200 SO-DIMM",
+        "bios": "対象外",
+        "support": "DDR4 SO-DIMM 260ピン・1.2V、ノートPC用。UDIMMやDDR5とは非互換。3200 MT/sはモジュール定格で、実速度は機器の上限まで。IdeaPad Gaming 3 15IMH05のi7-10750H構成はLenovo仕様でDDR4-2933。",
+        "buildExcluded": true
+      },
+      "url": "https://jp.mercari.com/item/m78072759276",
+      "checkedAt": "2026-12-21",
+      "source": "mercari",
+      "listingId": "m78072759276",
       "listingStatus": "販売中"
     }
   ]
