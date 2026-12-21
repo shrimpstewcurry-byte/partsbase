@@ -28911,39 +28911,43 @@
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
           "date": "2026-12-21",
           "price": 7899
+        },
+        {
+          "date": "2026-12-22",
+          "price": 7700
         }
       ],
       "demo": false,
-      "revision": 1,
-      "stockStatus": "販売中（12/21 23:30 JST枠確認）",
+      "revision": 2,
+      "stockStatus": "販売終了（12/22 00:00 JST枠、メルカリ公式詳細確認）",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
         "bios": "対象外",
         "support": "M.2 2280 NVMe、PCIe Gen3×4。SATA専用M.2には非対応。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m77167929257",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "source": "mercari",
-      "listingStatus": "販売中",
+      "listingStatus": "売り切れ",
       "listingId": "m77167929257",
       "name": "Samsung PM981a 512GB NVMe（健康度99%・2,255時間）",
       "cat": 4,
       "category": "SSD／HDD",
-      "price": 7899,
+      "price": 7700,
       "state": "中古・出品直前NTFS初期化済（出品者記載）。CrystalDiskInfo写真：健康度99%、2,255時間、総読込約4,754GB、総書込約15,466GB。クリティカル警告・データエラーの生値はゼロに見えるが、写真にモアレがあるため鮮明な再確認推奨。",
       "bios": "対象外",
       "upgrade": "対象外",
       "warranty": "独自保証・返品条件の記載なし。メーカー保証未確認。",
-      "memo": "12/21 23:30 JST枠、公式連携および実際の商品ページ・診断写真で販売中、送料込み7,899円を確認。本人確認済み、良648/悪1。元PC用ヒートシンク付属（出品者記載）。",
-      "need": "購入前に診断画像の詳細と初期不良対応確認推奨。",
+      "memo": "12/21 23:30 JST枠、公式連携および実際の商品ページ・診断写真で販売中、送料込み7,899円を確認。本人確認済み、良648/悪1。元PC用ヒートシンク付属（出品者記載）。 12/22 00:00 JST枠：7,700円に値下げ後、販売終了を公式詳細で確認。",
+      "need": "販売終了。",
       "support": "M.2 2280 NVMe、PCIe Gen3×4。SATA専用M.2には非対応。",
       "socket": "対象外",
       "memory": "対象外",
