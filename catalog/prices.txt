@@ -1,4 +1,4 @@
-PartsBase 567件（円） 同期 2026-12-21T14:23:43+00:00
+PartsBase 566件（円） 同期 2026-12-21T14:50:46+00:00
 ASRock B550M Phantom Gaming 4｜7980｜ドスパラ通販
 MONTECH XR (W-DP) White · 白ガラスATXケース｜6980｜ドスパラ通販
 MSI MAG FORGE M120R AIRFLOW · 黒メッシュ MicroATXケース｜3980｜ドスパラ通販
@@ -452,7 +452,6 @@ Seasonic FOCUS 650W Gold ＋ G-GEAR PCケース（セット）｜3000｜ジモ�
 iiyama MicroATXケース（DVD-RW付き・型番不明）｜2500｜メルカリ（個人出品）
 Alienware Aurora R9 · i7-9700 / RTX 2060 SUPER｜68700｜メルカリ（個人出品）
 LEVEL∞ · i7-9700 / RTX 2070 SUPER / 32GB｜75000｜メルカリ（個人出品）
-Samsung PM981a 512GB NVMe（健康度99%・2,255時間）｜7899｜メルカリ（個人出品）
 AZW DDR4-3200 SO-DIMM 16GB（8GB×2）｜8899｜メルカリ
 Fractal Design Define S Black · 静音ATXケース｜3999｜メルカリ（個人出品）
 GALLERIA · i7-8700K / RX 5700 XT / 16GB｜56000｜メルカリ（個人出品）
