@@ -1,5 +1,5 @@
 {
-  "count": 611,
+  "count": 612,
   "currency": "JPY",
   "parts": [
     {
@@ -28652,6 +28652,54 @@
       ],
       "demo": false,
       "revision": 0
+    },
+    {
+      "id": "mercari-m79497851299",
+      "store": "メルカリ（個人出品）",
+      "ship": 0,
+      "travel": 0,
+      "own": "未確保",
+      "damage": "目立った傷や汚れなし（出品者記載）",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-21",
+          "price": 8000
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "stockStatus": "販売中（12/21 18:30 JST枠）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "M.2 2280 NVMe対応スロットが必要。M.2 SATA専用スロットには非対応。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m79497851299",
+      "checkedAt": "2026-12-21",
+      "source": "mercari",
+      "listingStatus": "販売中",
+      "listingId": "m79497851299",
+      "name": "Samsung PM981a 512GB NVMe（健康度99%・2,081時間）",
+      "cat": 4,
+      "category": "SSD／HDD",
+      "price": 8000,
+      "state": "中古・動作確認/初期化済み（出品者記載）。CrystalDiskInfo写真：健康度99%、2,081時間、総読込15,067GB、総書込14,254GB、データエラー0、クリティカル警告0。",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "返品・交換不可（出品者記載）、独自保証なし",
+      "memo": "12/21 18:30 JST枠：メルカリ公式連携・商品写真で確認。送料込み8,000円。本人確認済み、評価313良/0悪。SMART画像はUSB接続経由、使用時間・書込量あり。",
+      "need": "受取評価前に現物のSMART・読み書き・認識を確認。",
+      "support": "M.2 2280 NVMe対応スロットが必要。M.2 SATA専用スロットには非対応。",
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "Samsung MZVLB512HBJQ-000L7 / PM981a系 / 512GB / M.2 2280 NVMe / PCIe Gen3 x4"
     }
   ]
 }
