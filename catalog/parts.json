@@ -1,5 +1,5 @@
 {
-  "count": 609,
+  "count": 610,
   "currency": "JPY",
   "parts": [
     {
@@ -28552,6 +28552,54 @@
       "source": "mercari",
       "listingId": "m38501660747",
       "listingStatus": "売り切れ"
+    },
+    {
+      "id": "yahoo-z725582528",
+      "name": "AMD Ryzen 7 5800X3D 10th Anniversary Edition（新品未開封・納品書あり）",
+      "cat": 0,
+      "category": "CPU",
+      "store": "Yahoo!フリマ（個人出品）",
+      "price": 49000,
+      "ship": 0,
+      "travel": 0,
+      "state": "新品未使用・未開封、国内正規品、2026年10月付納品書あり（出品者記載）",
+      "own": "未確保",
+      "bios": "ASUS PRIME B550M-A公式対応BIOS 2423以上、現用BIOS要確認",
+      "upgrade": "AM4",
+      "warranty": "納品書付属と記載。メーカー保証の譲渡適用・残期間は未確認。",
+      "damage": "未開封との記載。現品動作・封印状態は未検証。",
+      "memo": "12/21 16:30 JST枠。Yahoo!フリマ現行商品ページで購入手続き有効、49,000円送料無料、出品11/16、8時間前更新、出品者sgsk評価286・本人確認前。クーポン適用未確認（1,000〜2,000円引きなら47,000〜48,000円）。同型のJoshin新品55,980円と比較。公式AMD 10周年版：https://www.amd.com/ja/products/processors/desktops/ryzen/5000-series/amd-ryzen-7-5800x3d.html 。ASUS公式CPU対応：https://www.asus.com/jp/motherboards-components/motherboards/prime/prime-b550m-a/helpdesk_cpu?model2Name=PRIME-B550M-A 。",
+      "need": "納品書の保証適用可否、封印、現用BIOSを確認。クーラー別途。",
+      "support": "AM4、DDR4、8コア16スレッド、96MB L3、105W、内蔵GPUなし。現用PRIME B550M-AはBIOS 2423以降で5800X3D対応。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-21",
+          "price": 49000
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "socket": "AM4",
+      "memory": "DDR4",
+      "specs": "Ryzen 7 5800X3D / 10th Anniversary Edition / AM4 / 8C16T / 96MB L3 / 105W / CPU単品",
+      "stockStatus": "販売中（12/21 16:30 JST枠・現行商品ページ確認）",
+      "compatibility": {
+        "socket": "AM4",
+        "memory": "DDR4",
+        "bios": "ASUS PRIME B550M-A BIOS 2423以上",
+        "support": "AM4 / DDR4 / 8C16T / 105W / クーラー別途",
+        "buildExcluded": false
+      },
+      "url": "https://paypayfleamarket.yahoo.co.jp/item/z725582528",
+      "checkedAt": "2026-12-21",
+      "source": "yahoo",
+      "listingId": "z725582528",
+      "listingStatus": "販売中"
     }
   ]
 }
