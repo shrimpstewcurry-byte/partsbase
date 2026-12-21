@@ -1,5 +1,5 @@
 {
-  "count": 615,
+  "count": 616,
   "currency": "JPY",
   "parts": [
     {
@@ -27836,13 +27836,13 @@
       "upgrade": "対象外",
       "warranty": "商品説明に反する故障は評価前の連絡で返品・返金対応と出品者記載。",
       "damage": "掲載画像参照。",
-      "memo": "12/20 13:00 JST枠、メルカリ公式連携で送料込み・販売中。",
-      "need": "受取評価前にCrystalDiskInfoと読み書きを確認。",
+      "memo": "12/20 13:00 JST枠、メルカリ公式連携で送料込み・販売中。 12/21 22:30 JST枠、公式商品詳細で販売終了。",
+      "need": "販売終了。",
       "support": "2.5インチSATA。SATAデータケーブルとSATA電源が必要。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -27851,24 +27851,24 @@
         }
       ],
       "demo": false,
-      "revision": 0,
+      "revision": 1,
       "category": "SSD／HDD",
       "socket": "対象外",
       "memory": "対象外",
       "specs": "Lexar NS100 / 512GB / 2.5インチ SATA 6Gb/s",
-      "stockStatus": "販売中（12/20 13:00 JST枠確認）",
+      "stockStatus": "販売終了（12/21 22:30 JST枠、メルカリ公式詳細確認）",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
         "bios": "対象外",
         "support": "2.5インチSATA。SATAデータケーブルとSATA電源が必要。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m40019570141",
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-12-21",
       "source": "mercari",
       "listingId": "m40019570141",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "mercari-m63082369110",
@@ -28663,7 +28663,7 @@
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -28676,19 +28676,19 @@
         }
       ],
       "demo": false,
-      "revision": 1,
-      "stockStatus": "販売中（12/21 22:00 JST枠確認）",
+      "revision": 2,
+      "stockStatus": "販売終了（12/21 22:30 JST枠、メルカリ公式詳細確認）",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
         "bios": "対象外",
         "support": "M.2 2280 NVMe対応スロットが必要。M.2 SATA専用スロットには非対応。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m79497851299",
       "checkedAt": "2026-12-21",
       "source": "mercari",
-      "listingStatus": "販売中",
+      "listingStatus": "売り切れ",
       "listingId": "m79497851299",
       "name": "Samsung PM981a 512GB NVMe（健康度99%・2,081時間）",
       "cat": 4,
@@ -28698,8 +28698,8 @@
       "bios": "対象外",
       "upgrade": "対象外",
       "warranty": "返品・交換不可（出品者記載）、独自保証なし",
-      "memo": "12/21 18:30 JST枠：メルカリ公式連携・商品写真で確認。送料込み8,000円。本人確認済み、評価313良/0悪。SMART画像はUSB接続経由、使用時間・書込量あり。 22:00 JST枠：公式詳細で送料込7,800円へ値下げ確認。",
-      "need": "受取評価前に現物のSMART・読み書き・認識を確認。",
+      "memo": "12/21 18:30 JST枠：メルカリ公式連携・商品写真で確認。送料込み8,000円。本人確認済み、評価313良/0悪。SMART画像はUSB接続経由、使用時間・書込量あり。 22:00 JST枠：公式詳細で送料込7,800円へ値下げ確認。 12/21 22:30 JST枠、公式商品詳細で販売終了。",
+      "need": "販売終了。",
       "support": "M.2 2280 NVMe対応スロットが必要。M.2 SATA専用スロットには非対応。",
       "socket": "対象外",
       "memory": "対象外",
@@ -28851,6 +28851,54 @@
       "checkedAt": "2026-12-21",
       "source": "yahoo",
       "listingId": "z740680042",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-m97658598162",
+      "name": "SK hynix DDR4-3200 SO-DIMM 16GB（8GB×2、1Rx16）",
+      "cat": 3,
+      "category": "メモリ",
+      "store": "メルカリ",
+      "price": 8000,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古・動作確認済み（出品者記載）。写真にSK hynix 8GB 1Rx16 PC4-3200AA-SC0-13のラベルが一致する2枚。",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "返品・交換不可（出品者記載）。独自保証未確認。",
+      "damage": "目立った傷や汚れなし（出品者記載）",
+      "memo": "12/21 22:30 JST枠：メルカリ公式詳細・商品写真、購入手続き有効。出品12分前、本人確認済み、評価316良/0悪。ラベルPC4-3200AA-SC0-13、1Rx16、個別部品番号は写真で隠れている。認識画面・テスト内容は未確認。既報AZW 8,899円より899円安い。",
+      "need": "受取評価前に16GB認識とメモリテスト。1Rx16は同容量1Rx8より一部用途で性能が劣る場合あり。",
+      "support": "ノート向けDDR4 SO-DIMM 260ピン・1.2V。DDR5、デスクトップUDIMM非互換。Lenovo IdeaPad Gaming 3 15IMH05 i7-10750H機は最大2933MT/s、実速度は機器に依存。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-21",
+          "price": 8000
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "socket": "対象外",
+      "memory": "DDR4-3200 SO-DIMM 8GB×2",
+      "specs": "SK hynix / PC4-3200AA-SC0-13 / 8GB 1Rx16 ×2 / SO-DIMM 260pin / 16GB",
+      "stockStatus": "販売中（12/21 22:30 JST枠確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "DDR4-3200 SO-DIMM",
+        "bios": "対象外",
+        "support": "ノート向けDDR4 SO-DIMM 260ピン・1.2V。DDR5、デスクトップUDIMM非互換。Lenovo IdeaPad Gaming 3 15IMH05 i7-10750H機は最大2933MT/s、実速度は機器に依存。",
+        "buildExcluded": true
+      },
+      "url": "https://jp.mercari.com/item/m97658598162",
+      "checkedAt": "2026-12-21",
+      "source": "mercari",
+      "listingId": "m97658598162",
       "listingStatus": "販売中"
     }
   ]
