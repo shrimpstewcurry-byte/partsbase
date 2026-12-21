@@ -1,5 +1,5 @@
 {
-  "count": 607,
+  "count": 608,
   "currency": "JPY",
   "parts": [
     {
@@ -28174,17 +28174,17 @@
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "demo": false,
       "socket": "対象外",
       "memory": "対象外",
-      "revision": 0,
+      "revision": 1,
       "unknownPrice": false,
       "checkedAt": "2026-12-21",
       "source": "mercari",
-      "listingStatus": "販売中",
-      "stockStatus": "販売中（12/21 03:25 JST確認）",
+      "listingStatus": "売り切れ",
+      "stockStatus": "販売終了（12/21 12:00 JST枠確認）",
       "id": "mercari-m83426509313",
       "listingId": "m83426509313",
       "url": "https://jp.mercari.com/item/m83426509313",
@@ -28193,8 +28193,8 @@
       "price": 2000,
       "state": "中古、出品者は使用に問題なし、ネジ等付属品完備と記載。",
       "damage": "小さな傷ありとの記載。",
-      "memo": "甥っ子用モニター（XL2411P）のスタンド代替候補。公式仕様 https://www.green-house.co.jp/products/gh-amca02/ 。販売中・送料込確認。",
-      "need": "机の天板厚10～90mm・奥行110mm以上、取付部の干渉、M4ネジ長さ確認。",
+      "memo": "甥っ子用モニター（XL2411P）のスタンド代替候補。公式仕様 https://www.green-house.co.jp/products/gh-amca02/ 。販売中・送料込確認。 12/21 12:00 JST枠に公式商品詳細で販売終了確認（成約の有無は未確定）。",
+      "need": "販売終了。",
       "support": "VESA 75×75/100×100、最大27インチ・9kg。クランプ固定。",
       "specs": "GH-AMCA02 / 4軸ガススプリング / VESA75・100 / 耐荷重9kg / 最大27型",
       "history": [
@@ -28451,6 +28451,59 @@
       "socket": "対象外",
       "memory": "対象外",
       "specs": "SSDPEMKF512G8 / 512GB / M.2 2280 / NVMe PCIe Gen3 x4 / TLC"
+    },
+    {
+      "id": "mercari-m65565503377",
+      "name": "Ryzen 5 3500 + ASRock A520M TW + 純正クーラー + マウスPCケース",
+      "cat": 9,
+      "category": "CPU＋マザーボードセット",
+      "store": "メルカリ（個人出品）",
+      "price": 9800,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古・先週の取り外し前日まで正常稼働（出品者記載）",
+      "own": "未確保",
+      "bios": "現3500で取り外し前まで動作（出品者記載）。BIOSバージョン未確認。",
+      "upgrade": "Ryzen 5000系対応は個別BIOS確認が必要。3500は内蔵GPUなし。",
+      "warranty": "記載なし",
+      "damage": "多少の使用感・汚れあり（出品者記載）",
+      "memo": "11:00枠12,800円→12:00枠9,800円（送料込み）。CPU、A520M TW、AMD純正クーラー、マウスコンピューターケースのセット。電源・GPU・メモリ・SSDなし。成約参考：3500単体5,000～5,800円、A520M TW単体3,700～5,000円。専用BIOSの互換性注意。公式マニュアル https://support.dospara.co.jp/faq/11139/A520M_TW.pdf",
+      "need": "DDR4メモリ、GPU、SSD、電源、OSを別途用意。ケースの前面配線、I/Oパネル、付属ネジ、電源規格とGPU寸法を確認。",
+      "support": "AM4/A520、DDR4 UDIMM、M.2 PCIe Gen3 x4。BTO向けA520M TWのため他CPUの対応BIOSは要確認。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": true,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-21",
+          "price": 12800
+        },
+        {
+          "date": "2026-12-21",
+          "price": 9800
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "socket": "AM4",
+      "memory": "DDR4（付属なし）",
+      "specs": "Ryzen 5 3500 6C/6T / ASRock A520M TW / AMD純正CPUクーラー / マウスコンピューターケース",
+      "stockStatus": "販売中（12/21 12:00 JST枠確認）",
+      "compatibility": {
+        "socket": "AM4",
+        "memory": "DDR4（付属なし）",
+        "bios": "現3500で取り外し前まで動作（出品者記載）。BIOSバージョン未確認。",
+        "support": "AM4/A520、DDR4 UDIMM、M.2 PCIe Gen3 x4。BTO向けA520M TWのため他CPUの対応BIOSは要確認。",
+        "upgrade": "Ryzen 5000系対応は個別BIOS確認が必要。3500は内蔵GPUなし。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m65565503377",
+      "checkedAt": "2026-12-21",
+      "source": "mercari",
+      "listingId": "m65565503377",
+      "listingStatus": "販売中"
     }
   ]
 }
