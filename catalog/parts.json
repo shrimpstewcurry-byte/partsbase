@@ -28520,13 +28520,13 @@
       "upgrade": "i7-3770K検証用",
       "warranty": "記載なし",
       "damage": "目立った傷や汚れなし（出品者記載）",
-      "memo": "12/21 14:00 JST枠。公式商品詳細と商品ページで販売中、送料込み確認。出品者の評価0件・本人確認前。チップ構成・型番を写真で確認。ASUS公式資料では同じチップ採用の別モジュールに1.5V動作実績あり：https://dlcdnets.asus.com/pub/ASUS/mb/LGA1150/Z87-DELUXE/C7829_Z87-DELUXE.pdf#page=37 。現物のSPD・1.5V動作・非ECCの仕様書は未確認、1333での動作も想定。",
-      "need": "出品者に16GB認識・SPD・1.5Vを確認し、受取評価前にMemTestで確認。",
+      "memo": "12/21 14:00 JST枠。公式商品詳細と商品ページで販売中、送料込み確認。出品者の評価0件・本人確認前。チップ構成・型番を写真で確認。ASUS公式資料では同じチップ採用の別モジュールに1.5V動作実績あり：https://dlcdnets.asus.com/pub/ASUS/mb/LGA1150/Z87-DELUXE/C7829_Z87-DELUXE.pdf#page=37 。現物のSPD・1.5V動作・非ECCの仕様書は未確認、1333での動作も想定。 14:00 JST枠では販売中、14:30 JST枠で公式商品詳細に販売終了を確認（出品から約45分以内、成約の有無は未確定）。",
+      "need": "販売終了。",
       "support": "DDR3デスクトップUDIMM、8GB×2。写真の両面8チップずつの構成から非ECCと推定。ELPIDA J4208EASE-DJ-Fチップを搭載した別製品の1.5V動作はASUS公式メモリ表で確認。現品のSPD・電圧は未確認。i7-3770Kの公式対応DDR3-1333/1600、対応マザーボード・BIOSで確認。AM4のDDR4とは非互換。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -28535,11 +28535,11 @@
         }
       ],
       "demo": false,
-      "revision": 0,
+      "revision": 1,
       "socket": "LGA1155対応候補",
       "memory": "DDR3 UDIMM 8GB×2",
       "specs": "PVD30816C11P1 / ELPIDA J4208EASE-DJ-F / 8GB×2 / DDR3-1600（出品者記載）",
-      "stockStatus": "販売中（12/21 14:00 JST枠確認）",
+      "stockStatus": "販売終了（12/21 14:30 JST枠確認）",
       "compatibility": {
         "socket": "LGA1155対応候補",
         "memory": "DDR3 UDIMM",
@@ -28551,7 +28551,7 @@
       "checkedAt": "2026-12-21",
       "source": "mercari",
       "listingId": "m38501660747",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     }
   ]
 }
