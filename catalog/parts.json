@@ -1,5 +1,5 @@
 {
-  "count": 617,
+  "count": 618,
   "currency": "JPY",
   "parts": [
     {
@@ -28952,6 +28952,54 @@
       "socket": "対象外",
       "memory": "対象外",
       "specs": "Samsung MZVLB512HBJQ-000H1 / PM981a / 512GB / M.2 2280 NVMe / PCIe Gen3 x4"
+    },
+    {
+      "id": "yahoo-n1256998238",
+      "name": "SK hynix DDR4-3200 SO-DIMM 16GB（8GB×2）",
+      "cat": 3,
+      "store": "Yahoo!フリマ",
+      "price": 9000,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古。出品者はMemtest86+でエラーなしと記載。同型2枚の現物ラベル確認。",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "返品・初期不良対応の明示なし。",
+      "damage": "目立った傷や汚れなし（出品者記載）。",
+      "memo": "12/22 02:30 JST枠：販売ページで購入手続きボタン・送料込み9,000円を確認。写真からSK hynix、8GB 1Rx16 PC4-3200AA-SC0-13の同型2枚。商品ページのブランド分類SAMSUNGは現物ラベルと不一致。Memtest86+エラーなしは出品者記載、テスト画面・周回数なし。Yahoo!オークションからの出品で一部機能制限。本人確認済み評価36。クーポン適用可否・対象条件・期限未確認、1,000〜2,000円引き適用時のみ7,000〜8,000円。AZW 8,899円より101円高いがテスト方法が明確。",
+      "need": "受取評価前に16GB認識・メモリテスト。保証とYahooクーポン適用は未確認。Lenovo機実速度上限2933。",
+      "support": "DDR4 SO-DIMM 260ピン・1.2V、ノートPC用。UDIMMやDDR5とは非互換。3200 MT/sはモジュール定格で、実速度は機器の上限まで。IdeaPad Gaming 3 15IMH05のi7-10750H構成はLenovo仕様でDDR4-2933。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-22",
+          "price": 9000
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "メモリ",
+      "socket": "対象外",
+      "memory": "DDR4-3200 SO-DIMM 8GB×2 1Rx16",
+      "specs": "SK hynix / PC4-3200AA-SC0-13 / SO-DIMM 260ピン / 8GB 1Rx16 ×2",
+      "stockStatus": "販売中（12/22 02:30 JST枠確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "DDR4-3200 SO-DIMM",
+        "bios": "対象外",
+        "support": "DDR4 SO-DIMM 260ピン・1.2V、ノートPC用。UDIMMやDDR5とは非互換。3200 MT/sはモジュール定格で、実速度は機器の上限まで。IdeaPad Gaming 3 15IMH05のi7-10750H構成はLenovo仕様でDDR4-2933。",
+        "buildExcluded": true
+      },
+      "url": "https://paypayfleamarket.yahoo.co.jp/item/n1256998238",
+      "checkedAt": "2026-12-22",
+      "source": "yahoo",
+      "listingId": "n1256998238",
+      "listingStatus": "販売中"
     }
   ]
 }
