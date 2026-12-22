@@ -1,5 +1,5 @@
 {
-  "count": 626,
+  "count": 627,
   "currency": "JPY",
   "parts": [
     {
@@ -29397,6 +29397,54 @@
       "checkedAt": "2026-12-22",
       "source": "yahoo",
       "listingId": "z753362526",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "yahoo-z753084468",
+      "name": "Samsung DDR4-3200 SO-DIMM 16GB（8GB×2・1Rx8・MemTest86 3周PASS）",
+      "cat": 3,
+      "store": "Yahoo!フリマ",
+      "price": 9800,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古。現物ラベル8GB 1Rx8 PC4-3200AA-SA1-11 2枚。MemTest86結果写真12/18、36/36テストPASS（3周）、エラー0、約3時間4分。",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "購入者都合の返品不可。初期不良保証の明記なし。",
+      "damage": "やや傷や汚れあり（出品者記載）。",
+      "memo": "12/22 16:00 JST枠：商品ページで購入手続きボタン・送料込み9,800円確認。Samsung M471A1K43EB1-CWE / M471A1K43DB1-CWE、異なるリビジョンの2枚。ラベル写真で8GB 1Rx8 PC4-3200AA-SA1-11確認、テスト写真は16GB級・3周PASS、エラー0。本人確認済み評価247。1,000〜2,000円引きクーポン利用可能なら8,800〜7,800円（条件・期限・適用可否未確認）。通常価格は理想9,000円より高いが上限1万円未満。",
+      "need": "クーポン適用可否確認。受取後16GB認識とメモリテスト。保証未確認。",
+      "support": "DDR4 SO-DIMM 260ピン・1.2V。ノート用。IdeaPad Gaming 3 15IMH05（i7-10750H）はDDR4-2933上限なので3200定格品は通常2933まで。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-22",
+          "price": 9800
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "メモリ",
+      "socket": "対象外",
+      "memory": "DDR4-3200 SO-DIMM 8GB×2 1Rx8",
+      "specs": "Samsung / M471A1K43EB1-CWE + M471A1K43DB1-CWE / DDR4-3200 PC4-3200AA-SA1-11 / 260ピン SO-DIMM / 8GB×2 / 1Rx8",
+      "stockStatus": "販売中（12/22 16:00 JST枠確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "DDR4-3200 SO-DIMM",
+        "bios": "対象外",
+        "support": "DDR4 SO-DIMM 260ピン・1.2V。ノート用。IdeaPad Gaming 3 15IMH05（i7-10750H）はDDR4-2933上限なので3200定格品は通常2933まで。",
+        "buildExcluded": true
+      },
+      "url": "https://paypayfleamarket.yahoo.co.jp/item/z753084468",
+      "checkedAt": "2026-12-22",
+      "source": "yahoo",
+      "listingId": "z753084468",
       "listingStatus": "販売中"
     }
   ]
