@@ -29085,13 +29085,13 @@
       "upgrade": "AM4",
       "warranty": "メーカー保証・購入証明未確認。出品者は受取後返品不可と明記。",
       "damage": "裏面のピン状態は写真なし、未確認。",
-      "memo": "12/22 08:30 JST枠：購入手続き表示、18,550円送料無料、12/22 00:25出品、評価23・本人確認前。メルカリの同日新品バルク販売中20,900〜21,200円に対して安いが返品条件に差。クーポン1,000〜2,000円が適用できれば16,550〜17,550円（未確認・他特典との併用は未確認）。",
+      "memo": "12/22 08:30 JST枠：購入手続き表示、18,550円送料無料、12/22 00:25出品、評価23・本人確認前。メルカリの同日新品バルク販売中20,900〜21,200円に対して安いが返品条件に差。クーポン1,000〜2,000円が適用できれば16,550〜17,550円（未確認・他特典との併用は未確認）。 12/23 00:00 JST枠：Yahoo!フリマ販売ページで販売終了。12/22 22:32購入、出品12/22 00:25から約22時間7分、18,550円。",
       "need": "購入前に返品条件を許容できるか判断。受取評価前にピン・起動・認識・負荷を確認。",
       "support": "AM4 / DDR4 / 8C16T / 32MB L3 / 65W / 内蔵GPUなし・クーラー別途",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -29100,23 +29100,23 @@
         }
       ],
       "demo": false,
-      "revision": 0,
+      "revision": 1,
       "socket": "AM4",
       "memory": "DDR4",
       "specs": "Ryzen 7 5700X / 8C16T / 3.4〜4.6GHz / L3 32MB / 65W / AM4",
-      "stockStatus": "販売中（12/22 08:30 JST枠確認）",
+      "stockStatus": "売り切れ（12/23 00:00 JST枠確認、12/22 22:32 成約）",
       "compatibility": {
         "socket": "AM4",
         "memory": "DDR4",
         "bios": "ASUS PRIME B550M-A BIOS 2423以降",
         "support": "AM4 / DDR4 / 8C16T / 32MB L3 / 65W / 内蔵GPUなし・クーラー別途",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://paypayfleamarket.yahoo.co.jp/item/z753537508",
-      "checkedAt": "2026-12-22",
+      "checkedAt": "2026-12-23",
       "source": "yahoo",
       "listingId": "z753537508",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "mercari-2JbFpYneSBybimV7shL78p",
