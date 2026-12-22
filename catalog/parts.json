@@ -1,5 +1,5 @@
 {
-  "count": 638,
+  "count": 639,
   "currency": "JPY",
   "parts": [
     {
@@ -29987,6 +29987,54 @@
       "source": "mercari",
       "listingId": "m69100796774",
       "listingStatus": "販売中"
+    },
+    {
+      "id": "jimoty-1u23pe",
+      "name": "AMD Ryzen 7 9700X（大宮区引取・現役稼働申告）",
+      "cat": 0,
+      "category": "CPU",
+      "store": "ジモティー さいたま市大宮区",
+      "price": 26000,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古。出品者は現在使用中で問題なしと説明。テスト結果は未掲載。",
+      "own": "未確保",
+      "bios": "対象マザーボードのCPU対応表・BIOS確認",
+      "upgrade": "AM5",
+      "warranty": "ノークレームとの記載。保証・初期不良対応未確認。",
+      "damage": "程度良好（出品者申告）。接点写真未確認。",
+      "memo": "12/23 06:30 JST、12/22 07:48更新の公開ページで問い合わせ可能を確認。取引の成立・在庫は未確認。大宮区手渡し26,000円、交通費は受渡場所未確定のため別途（travel=0は未算入）。評価5.0（3件）、付属品はエンブレム以外ありとの申告。メルカリの同CPU動確品30,000円（12/17頃）、30,500円（12/9頃）、34,800円（12/21頃）成約と比較。7700 22,000円より4,000円上でZen5。移動費と動作証拠を確認後検討。",
+      "need": "具体的な受け渡し場所、接点・CPU識別・起動/負荷テスト、付属品・保証確認。",
+      "support": "AM5 / DDR5 / 8C16T / L3 32MB / 65W / PCIe 5.0 / 内蔵Radeon Graphicsあり",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-23",
+          "price": 26000
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "socket": "AM5",
+      "memory": "DDR5",
+      "specs": "Ryzen 7 9700X / Zen 5 / 3.8〜5.5GHz / L3 32MB / 65W",
+      "stockStatus": "問い合わせ可能（12/23 06:30 JST確認・取引可否未確認）",
+      "compatibility": {
+        "socket": "AM5",
+        "memory": "DDR5",
+        "bios": "対象マザーボードのCPU対応表・BIOS確認",
+        "support": "AM5 / DDR5 / 8C16T / L3 32MB / 65W / PCIe 5.0 / 内蔵Radeon Graphicsあり",
+        "buildExcluded": false
+      },
+      "url": "https://www.jmty.jp/saitama/sale-pcp/article-1u23pe",
+      "checkedAt": "2026-12-23",
+      "source": "jimoty",
+      "listingId": "1u23pe",
+      "listingStatus": "問い合わせ可能・取引可否未確認"
     }
   ]
 }
