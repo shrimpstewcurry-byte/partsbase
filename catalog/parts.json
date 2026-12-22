@@ -1,5 +1,5 @@
 {
-  "count": 630,
+  "count": 633,
   "currency": "JPY",
   "parts": [
     {
@@ -29594,6 +29594,150 @@
       "checkedAt": "2026-12-22",
       "source": "yahoo",
       "listingId": "z751753662",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "yahoo-z750862426",
+      "name": "AMD Ryzen 5 7500F（動作確認1回と表記・バルク）",
+      "cat": 0,
+      "category": "CPU",
+      "store": "Yahoo!フリマ（個人出品）",
+      "price": 15500,
+      "ship": 0,
+      "travel": 0,
+      "state": "未使用に近い。タイトルに動作確認1回、本文は新品未使用と記載。テスト方法・結果は未確認。",
+      "own": "未確保",
+      "bios": "対象マザーボードのCPU対応表・BIOS確認",
+      "upgrade": "AM5",
+      "warranty": "返品不可。メーカー保証・初期不良対応未確認。",
+      "damage": "個体の端子・外観の詳細は要確認。",
+      "memo": "12/22 20:32 JST、購入手続き表示、15,500円送料無料、12/18 23:26出品、本人確認済・評価198。別メルカリ中古17,000〜19,800円。クーポン対象なら13,500〜14,500円（未確認）。ゲーム用AM5の低価格候補。",
+      "need": "動作確認1回と未使用表記の差、実際の起動テスト・初期不良対応を確認。別途GPU必須。",
+      "support": "AM5 / DDR5 / 6C12T / L3 32MB / 65W / PCIe 5.0 / 内蔵GPUなし",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-22",
+          "price": 15500
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "socket": "AM5",
+      "memory": "DDR5",
+      "specs": "Ryzen 5 7500F / Zen 4 / 3.7〜5.0GHz / L3 32MB / 65W",
+      "stockStatus": "販売中（12/22 20:32 JST確認）",
+      "compatibility": {
+        "socket": "AM5",
+        "memory": "DDR5",
+        "bios": "対象マザーボードのCPU対応表・BIOS確認",
+        "support": "AM5 / DDR5 / 6C12T / L3 32MB / 65W / PCIe 5.0 / 内蔵GPUなし",
+        "buildExcluded": false
+      },
+      "url": "https://paypayfleamarket.yahoo.co.jp/item/z750862426",
+      "checkedAt": "2026-12-22",
+      "source": "yahoo",
+      "listingId": "z750862426",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-m75253053235",
+      "name": "AMD Ryzen 5 7600（負荷テスト記載・CPU単品）",
+      "cat": 0,
+      "category": "CPU",
+      "store": "メルカリ（個人出品）",
+      "price": 18000,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古PC取り外し品。出品前アイドル数時間、Cinebench、OCCT CPU完走との記載。",
+      "own": "未確保",
+      "bios": "対象マザーボードのCPU対応表・BIOS確認",
+      "upgrade": "AM5",
+      "warranty": "初期不良対応・保証未確認。",
+      "damage": "写真でIHS刻印とLGA接点確認、目視で大きな損傷は見えない。細かな傷・グリス残りの可能性。",
+      "memo": "12/22 20:32 JST、メルカリ公式で販売中・送料込、評価良480悪0。テストは出品者記載。7500Fより2,500円高いが、内蔵GPUで組立時切り分けが可能。クーラー・元箱なし。",
+      "need": "テスト結果詳細と保証確認。受取時に起動・認識・負荷確認。",
+      "support": "AM5 / DDR5 / 6C12T / L3 32MB / 65W / PCIe 5.0 / 内蔵Radeon Graphicsあり",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-22",
+          "price": 18000
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "socket": "AM5",
+      "memory": "DDR5",
+      "specs": "Ryzen 5 7600 / Zen 4 / 3.8〜5.1GHz / L3 32MB / 65W",
+      "stockStatus": "販売中（12/22 20:32 JST確認）",
+      "compatibility": {
+        "socket": "AM5",
+        "memory": "DDR5",
+        "bios": "対象マザーボードのCPU対応表・BIOS確認",
+        "support": "AM5 / DDR5 / 6C12T / L3 32MB / 65W / PCIe 5.0 / 内蔵Radeon Graphicsあり",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m75253053235",
+      "checkedAt": "2026-12-22",
+      "source": "mercari",
+      "listingId": "m75253053235",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-m38491457858",
+      "name": "ASRock B850M Steel Legend WiFi（白基板・銀ヒートシンク）",
+      "cat": 1,
+      "store": "メルカリ（個人出品）",
+      "price": 18000,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古。2025年7月購入、取り外しまで動作問題なしとの記載。写真で白基板・銀ヒートシンクとmATXモデル確認。",
+      "own": "未確保",
+      "bios": "現BIOS未確認／BIOS Flashback対応",
+      "upgrade": "AM5",
+      "warranty": "保証・初期不良対応未確認（中古）。",
+      "damage": "ソケット接点の全範囲詳細・付属品の完備・通電テスト未確認。",
+      "memo": "12/22 20:32 JST：公式メルカリ販売中、18,000円送料込、評価良82悪0。実物画像の基板は白、銀ヒートシンク。公式仕様 https://www.asrock.com/mb/AMD/B850M%20Steel%20Legend%20WiFi/ ：CPUによりPCIeレーン制限あり。新品ドスパラ表示35,280円（中古価格は大幅安）だが、新品B850M Pro RS WiFi White 18,980円送料無料もあり。保証優先なら新品Pro RS。",
+      "need": "ソケット曲がり確認、Wi-Fiアンテナ・M.2ネジ・BIOS版数・起動の確認。ケースmATX対応とAIO金具を確認。",
+      "support": "AM5 Ryzen 7000/8000/9000、DDR5 4スロット、EXPO/XMP、5V ARGB×3、4pin CPU×2/CHA×3、BIOS Flashback。AM5対応のAQUA ELITE 360は専用取付金具確認。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-22",
+          "price": 18000
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "マザーボード",
+      "socket": "AM5",
+      "memory": "DDR5",
+      "specs": "B850 / AM5 / MicroATX 244×244mm / DDR5×4 / 12+2+1 Dr.MOS / PCIe5.0 x16 / M.2×3 / Wi-Fi7 / 2.5GbE / USB-Cフロント",
+      "stockStatus": "販売中（12/22 20:32 JST確認）",
+      "compatibility": {
+        "socket": "AM5",
+        "memory": "DDR5",
+        "bios": "BIOS Flashback対応、現BIOS未確認",
+        "support": "Ryzen 7000/8000/9000・DDR5／microATX／5V ARGB・4pin FAN対応。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m38491457858",
+      "checkedAt": "2026-12-22",
+      "source": "mercari",
+      "listingId": "m38491457858",
       "listingStatus": "販売中"
     }
   ]
