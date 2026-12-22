@@ -1,5 +1,5 @@
 {
-  "count": 628,
+  "count": 629,
   "currency": "JPY",
   "parts": [
     {
@@ -29499,6 +29499,54 @@
         "support": "VESA75×75/100×100、2〜9kg、17〜32型。クランプ式。",
         "buildExcluded": true
       }
+    },
+    {
+      "id": "mercari-2JbGk74yeyK9znsjydApNx",
+      "name": "SK hynix PC711 512GB NVMe（健康度99%・7,490時間）",
+      "cat": 4,
+      "category": "SSD／HDD",
+      "store": "メルカリShops（レンタルPCネット）",
+      "price": 7980,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古。現物の型番・S/N一致のCrystalDiskInfo画像：健康度99%、7490時間、総書込17356GB、総読込21125GB、電源投入1010回、アンセーフシャットダウン104回、クリティカル警告・データエラー・エラーログ各0。",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "商品説明には個別保証・返品条件の明記なし。",
+      "damage": "中古の傷・汚れ可能性あり（出品者記載）。",
+      "memo": "12/22 19:00 JST枠、メルカリ公式で販売中・送料込み確認。売り切れたSSD000117とは別個体（管理番号SSD000107）。現物ラベルでPCIe Gen3×4、型番・S/N一致を確認。Blancco消去・12/22検品は店の記載。12/26～1/3発送・問い合わせ休止。500円差なら8,480円の100%・3777時間の個体を優先。",
+      "need": "保証・返品条件確認。受取後SMARTと読み書き確認。",
+      "support": "M.2 2280 NVMe対応スロットが必要。M.2 SATA専用は非対応。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-22",
+          "price": 7980
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "SK hynix PC711 / HFS512GDE9X081N / 512GB / M.2 2280 NVMe / PCIe Gen3×4",
+      "stockStatus": "販売中（12/22 19:00 JST枠確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "M.2 2280 NVMe対応スロットが必要。M.2 SATA専用は非対応。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/shops/product/2JbGk74yeyK9znsjydApNx",
+      "checkedAt": "2026-12-22",
+      "source": "mercari",
+      "listingId": "2JbGk74yeyK9znsjydApNx",
+      "listingStatus": "販売中"
     }
   ]
 }
