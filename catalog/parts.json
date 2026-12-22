@@ -29862,13 +29862,13 @@
       "upgrade": "LGA1151（第6世代）",
       "warranty": "保証・初期不良対応未確認。",
       "damage": "使用に伴う傷や汚れがある場合あり（出品者記載）。",
-      "memo": "12/23 00:30 JST枠：メルカリ公式連携で販売中、送料込み20,000円。i7-6700、GTX1060 6GB、16GB、SSD240GB、HDD2TB、Windows10、電源コード付。出品者評価良5悪0。比較：i7-6700K/GTX1060/16GB/HDD4TB 成約25,800円、同型G-GEAR i7-6700/GTX1060 6GB/16GB 成約29,900円。旧世代の低予算サブ機・部品取り向け。AM5用ではない。Win11公式非対応、Win10通常サポート終了・ESU未確認。現用5600X/2080より性能低い。",
+      "memo": "12/23 00:30 JST枠：メルカリ公式連携で販売中、送料込み20,000円。i7-6700、GTX1060 6GB、16GB、SSD240GB、HDD2TB、Windows10、電源コード付。出品者評価良5悪0。比較：i7-6700K/GTX1060/16GB/HDD4TB 成約25,800円、同型G-GEAR i7-6700/GTX1060 6GB/16GB 成約29,900円。旧世代の低予算サブ機・部品取り向け。AM5用ではない。Win11公式非対応、Win10通常サポート終了・ESU未確認。現用5600X/2080より性能低い。 12/23 01:00 JST枠、公式メルカリで販売終了。00:30枠では販売中、正確な購入時刻は不明。",
       "need": "起動と負荷時安定性、メモリ枚数、SSD/HDD健康度、電源型番・容量、OS認証、初期不良対応を確認。",
       "support": "G-GEAR完成品。LGA1151第6世代。正確なマザーボード・電源規格は未確認。Win11公式対応CPU一覧 https://learn.microsoft.com/en-us/windows-hardware/design/minimum/supported/windows-11-supported-intel-processors",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -29877,11 +29877,11 @@
         }
       ],
       "demo": false,
-      "revision": 0,
+      "revision": 1,
       "socket": "LGA1151（第6世代）",
       "memory": "16GB（規格・枚数未確認）",
       "specs": "Core i7-6700 / GTX1060 6GB / メモリ16GB / SSD240GB + HDD2TB / Windows10",
-      "stockStatus": "販売中（12/23 00:30 JST枠確認）",
+      "stockStatus": "売り切れ（12/23 01:00 JST枠、公式メルカリ確認）",
       "compatibility": {
         "socket": "LGA1151（第6世代）",
         "memory": "16GB（詳細未確認）",
@@ -29890,7 +29890,7 @@
         "buildExcluded": true
       },
       "checkedAt": "2026-12-23",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     }
   ]
 }
