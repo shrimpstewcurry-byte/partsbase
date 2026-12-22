@@ -29274,13 +29274,13 @@
       "upgrade": "対象外",
       "warranty": "商品説明には個別保証・返品条件の明記なし。",
       "damage": "中古の傷・汚れ可能性あり（出品者記載）。",
-      "memo": "12/22 11:30 JST枠、メルカリ公式で販売中・送料込み確認。写真で診断と本体ラベル照合。管理番号SSD000117。出品者によるとBlanccoでデータ消去、12/22検品。12/26～1/3発送・問い合わせ休止。",
-      "need": "保証・返品条件確認。受取後SMARTと読み書き確認。",
+      "memo": "12/22 11:30 JST枠、メルカリ公式で販売中・送料込み確認。写真で診断と本体ラベル照合。管理番号SSD000117。出品者によるとBlanccoでデータ消去、12/22検品。12/26～1/3発送・問い合わせ休止。 12/22 18:30 JST枠：メルカリShops公式商品詳細で在庫切れを確認。成約・取り下げの別と時刻は未確認。",
+      "need": "販売終了。",
       "support": "M.2 2280 NVMe対応スロットが必要。M.2 SATA専用は非対応。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -29289,23 +29289,23 @@
         }
       ],
       "demo": false,
-      "revision": 0,
+      "revision": 1,
       "socket": "対象外",
       "memory": "対象外",
       "specs": "SK hynix PC711 / HFS512GDE9X081N / 512GB / M.2 2280 NVMe / PCIe Gen3×4",
-      "stockStatus": "販売中（12/22 11:30 JST枠確認）",
+      "stockStatus": "販売終了（12/22 18:30 JST枠、公式商品詳細確認）",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
         "bios": "対象外",
         "support": "M.2 2280 NVMe対応スロットが必要。M.2 SATA専用は非対応。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/shops/product/2JbFxtwEc7u7bMst8CYwYC",
       "checkedAt": "2026-12-22",
       "source": "mercari",
       "listingId": "2JbFxtwEc7u7bMst8CYwYC",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "mercari-m92338879394",
