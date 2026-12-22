@@ -1,4 +1,4 @@
-PartsBase 576件（円） 同期 2026-12-22T11:23:01+00:00
+PartsBase 579件（円） 同期 2026-12-22T11:32:56+00:00
 ASRock B550M Phantom Gaming 4｜7980｜ドスパラ通販
 MONTECH XR (W-DP) White · 白ガラスATXケース｜6980｜ドスパラ通販
 MSI MAG FORGE M120R AIRFLOW · 黒メッシュ MicroATXケース｜3980｜ドスパラ通販
@@ -454,8 +454,10 @@ SK hynix PC711 512GB NVMe（健康度99%・7,490時間）｜7980｜メルカリS
 折り畳み式卓上VESAモニタースタンド 10～27インチ｜1666｜メルカリShops（オーエープラザ）
 iiyama MicroATXケース（DVD-RW付き・型番不明）｜2500｜メルカリ（個人出品）
 Alienware Aurora R9 · i7-9700 / RTX 2060 SUPER｜68700｜メルカリ（個人出品）
+ASRock B850M Steel Legend WiFi（白基板・銀ヒートシンク）｜18000｜メルカリ（個人出品）
 LEVEL∞ · i7-9700 / RTX 2070 SUPER / 32GB｜75000｜メルカリ（個人出品）
 NB ERGONOMIC A5 メカニカルスプリング式モニターアーム（シルバー）｜2300｜メルカリ（個人出品）
+AMD Ryzen 5 7600（負荷テスト記載・CPU単品）｜18000｜メルカリ（個人出品）
 AZW DDR4-3200 SO-DIMM 16GB（8GB×2）｜8799｜メルカリ
 Fractal Design Define S Black · 静音ATXケース｜3999｜メルカリ（個人出品）
 Crucial MX300 525GB SATA SSD（健康度100%・使用2時間）｜7500｜メルカリ（個人出品）
@@ -569,6 +571,7 @@ AVerMedia GC550 PLUS LGX2｜4400｜ハードオフ 草加店
 CUSU C300 512GB｜6899｜Yahoo!フリマ
 SK hynix DDR4-3200 SO-DIMM 16GB（8GB×2）｜9000｜Yahoo!フリマ
 AMD Ryzen 7 5700X3D（バルク・MemTest86+写真あり）｜44000｜Yahoo!フリマ（個人出品）
+AMD Ryzen 5 7500F（動作確認1回と表記・バルク）｜15500｜Yahoo!フリマ（個人出品）
 AMD Ryzen 5 5600X（未使用表記・バルク・グリス付き）｜15800｜Yahoo!フリマ（個人出品）
 AMD Ryzen 7 5800X3D 10th Anniversary Edition BOX（新品未開封・納品書コピー）｜49999｜Yahoo!フリマ（個人出品）
 Samsung DDR4-3200 SO-DIMM 16GB（8GB×2・1Rx8・MemTest86 3周PASS）｜9800｜Yahoo!フリマ
