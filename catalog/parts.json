@@ -1,5 +1,5 @@
 {
-  "count": 621,
+  "count": 622,
   "currency": "JPY",
   "parts": [
     {
@@ -29148,6 +29148,55 @@
       "checkedAt": "2026-12-22",
       "source": "mercari",
       "listingId": "2JbFpYneSBybimV7shL78p",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-m11429275251",
+      "name": "Thermaltake Divider 200 TG Snow · 白ガラスキューブケース",
+      "cat": 6,
+      "category": "ケース",
+      "store": "メルカリ（個人出品）",
+      "price": 4500,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古。目立つ傷は少ないと出品者記載。現物写真で前後のファン2基を確認。",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "記載なし",
+      "damage": "中古相応と出品者記載。ネジ・付属品の完品、ファンと前面端子の動作、ガラスの微細な状態は未確認。",
+      "memo": "12/22 11:00 JST枠に公式連携で送料込み4,500円・販売中を確認。白キューブ、現物に前後ファン2基。メーカー仕様 https://thermaltake.com/products/divider-200-tg-snow-micro-chassis 。別サイト併売の記載あり。八潮で確保済みの360mm水冷を流用する用途には不適。",
+      "need": "設置幅約333mmとネジ類、ファンと前面端子の動作を確認。360mm水冷は使えない。",
+      "support": "MicroATX／Mini-ITXのみ。GPU長340mm（ラジエーターなし）／310mm（27mm厚ラジエーターあり）、CPUクーラー高185mm、ATX電源奥行200mm（底面ファンなし）／180mm（あり）。ラジエーター最大280mm、360mm非対応。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-22",
+          "price": 4500
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "CA-1V1-00S6WN-00 / mATX・Mini-ITX / 白・強化ガラス3面 / 幅333.2×奥行425.7×高364.7mm / ファン2基",
+      "stockStatus": "販売中（12/22 11:00 JST枠確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "MicroATX／Mini-ITXのみ。GPU長340mm（ラジエーターなし）／310mm（27mm厚ラジエーターあり）、CPUクーラー高185mm、ATX電源奥行200mm（底面ファンなし）／180mm（あり）。ラジエーター最大280mm、360mm非対応。",
+        "upgrade": "対象外",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m11429275251",
+      "checkedAt": "2026-12-22",
+      "source": "mercari",
+      "listingId": "m11429275251",
       "listingStatus": "販売中"
     }
   ]
