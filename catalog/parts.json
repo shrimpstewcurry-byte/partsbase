@@ -1,5 +1,5 @@
 {
-  "count": 636,
+  "count": 637,
   "currency": "JPY",
   "parts": [
     {
@@ -29891,6 +29891,54 @@
       },
       "checkedAt": "2026-12-23",
       "listingStatus": "売り切れ"
+    },
+    {
+      "id": "yahoo-z750835500",
+      "listingId": "z750835500",
+      "source": "yahoo",
+      "url": "https://paypayfleamarket.yahoo.co.jp/item/z750835500",
+      "name": "AMD Ryzen 5 7600X（FF14/FF15ベンチ完走記載）",
+      "cat": 0,
+      "category": "CPU",
+      "store": "Yahoo!フリマ（個人出品）",
+      "price": 17800,
+      "ship": 0,
+      "travel": 0,
+      "state": "未使用に近い（出品者設定）。構成変更取り外し前正常動作、FF14/FF15完走と出品者記載。",
+      "own": "未確保",
+      "bios": "対象マザーボードのCPU対応表・BIOS確認",
+      "upgrade": "AM5",
+      "warranty": "相性／購入者環境での動作保証・返品不可。メーカー保証未確認。",
+      "damage": "清掃済み、グリス拭き残しの可能性。個体裏面の詳細未確認。",
+      "memo": "12/23 01:30 JST枠：購入手続き表示・送料込み17,800円に値下げ。12/18 22:57出品、評価88・本人確認済・埼玉発送。売主記載FF14黄金のレガシー最高品質24,254、FF15高品質18,280で完走。ベンチは構成全体の参考でCPU単体の性能・独立した検証を保証しない。元箱なし、別のRyzen 7箱で梱包。比較：Yahoo 7600X z751536502は17,500円で12/21成約、メルカリ7600（非X）18,000円。クーポン対象時15,800〜16,800円（適用未確認）。",
+      "need": "AM5金具、対応BIOS、内蔵GPU/起動・CPU負荷確認。保証条件、接点状態を確認。",
+      "support": "AM5 / DDR5 / Zen4 / 6C12T / L3 32MB / 105W / PCIe 5.0 / 内蔵GPUあり。公式仕様 https://www.amd.com/ja/products/processors/desktops/ryzen/7000-series/amd-ryzen-5-7600x.html",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-23",
+          "price": 17800
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "socket": "AM5",
+      "memory": "DDR5",
+      "specs": "Ryzen 5 7600X / Zen 4 / 4.7〜5.3GHz / 6C12T / L3 32MB / 105W / 内蔵GPU",
+      "stockStatus": "販売中（12/23 01:30 JST枠確認）",
+      "compatibility": {
+        "socket": "AM5",
+        "memory": "DDR5",
+        "bios": "対象マザーボードのCPU対応表・BIOS確認",
+        "support": "AM5 / DDR5 / 105W / PCIe 5.0 / 内蔵GPUあり",
+        "buildExcluded": false
+      },
+      "checkedAt": "2026-12-23",
+      "listingStatus": "販売中"
     }
   ]
 }
