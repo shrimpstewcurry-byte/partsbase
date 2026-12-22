@@ -1,5 +1,5 @@
 {
-  "count": 635,
+  "count": 636,
   "currency": "JPY",
   "parts": [
     {
@@ -29842,6 +29842,54 @@
       "checkedAt": "2026-12-22",
       "source": "mercari",
       "listingId": "m65821261525",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-m44808935708",
+      "listingId": "m44808935708",
+      "source": "mercari",
+      "url": "https://jp.mercari.com/item/m44808935708",
+      "name": "G-GEAR · i7-6700 / GTX 1060 6GB / 16GB",
+      "cat": 8,
+      "category": "中古完成品",
+      "store": "メルカリ（個人出品）",
+      "price": 20000,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古、目立った傷や汚れなし。出品者は安定動作とゲーム使用実績を記載。現時点の起動写真・負荷テスト未確認。",
+      "own": "未確保",
+      "bios": "未確認",
+      "upgrade": "LGA1151（第6世代）",
+      "warranty": "保証・初期不良対応未確認。",
+      "damage": "使用に伴う傷や汚れがある場合あり（出品者記載）。",
+      "memo": "12/23 00:30 JST枠：メルカリ公式連携で販売中、送料込み20,000円。i7-6700、GTX1060 6GB、16GB、SSD240GB、HDD2TB、Windows10、電源コード付。出品者評価良5悪0。比較：i7-6700K/GTX1060/16GB/HDD4TB 成約25,800円、同型G-GEAR i7-6700/GTX1060 6GB/16GB 成約29,900円。旧世代の低予算サブ機・部品取り向け。AM5用ではない。Win11公式非対応、Win10通常サポート終了・ESU未確認。現用5600X/2080より性能低い。",
+      "need": "起動と負荷時安定性、メモリ枚数、SSD/HDD健康度、電源型番・容量、OS認証、初期不良対応を確認。",
+      "support": "G-GEAR完成品。LGA1151第6世代。正確なマザーボード・電源規格は未確認。Win11公式対応CPU一覧 https://learn.microsoft.com/en-us/windows-hardware/design/minimum/supported/windows-11-supported-intel-processors",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-23",
+          "price": 20000
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "socket": "LGA1151（第6世代）",
+      "memory": "16GB（規格・枚数未確認）",
+      "specs": "Core i7-6700 / GTX1060 6GB / メモリ16GB / SSD240GB + HDD2TB / Windows10",
+      "stockStatus": "販売中（12/23 00:30 JST枠確認）",
+      "compatibility": {
+        "socket": "LGA1151（第6世代）",
+        "memory": "16GB（詳細未確認）",
+        "bios": "未確認",
+        "support": "旧世代完成品。AM4/AM5と互換なし。Win11公式非対応。",
+        "buildExcluded": true
+      },
+      "checkedAt": "2026-12-23",
       "listingStatus": "販売中"
     }
   ]
