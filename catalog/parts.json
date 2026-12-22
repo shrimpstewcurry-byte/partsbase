@@ -1,5 +1,5 @@
 {
-  "count": 620,
+  "count": 621,
   "currency": "JPY",
   "parts": [
     {
@@ -28758,7 +28758,7 @@
       "name": "AZW DDR4-3200 SO-DIMM 16GB（8GB×2）",
       "cat": 3,
       "store": "メルカリ",
-      "price": 8899,
+      "price": 8799,
       "ship": 0,
       "travel": 0,
       "state": "中古。出品者記載の動作確認済み、同型ラベルの2枚写真確認。",
@@ -28783,15 +28783,19 @@
         {
           "date": "2026-12-21",
           "price": 8899
+        },
+        {
+          "date": "2026-12-22",
+          "price": 8799
         }
       ],
       "demo": false,
-      "revision": 1,
+      "revision": 2,
       "category": "メモリ",
       "socket": "対象外",
       "memory": "DDR4-3200 SO-DIMM 8GB×2",
       "specs": "AZW 14.16.ZRW32080 / DDR4-3200 / SO-DIMM 260ピン / 8GB×2",
-      "stockStatus": "販売中（12/21 22:00 JST枠確認）",
+      "stockStatus": "販売中（12/22 10:30 JST枠、8,799円に値下げ）",
       "compatibility": {
         "socket": "対象外",
         "memory": "DDR4-3200 SO-DIMM",
@@ -28800,7 +28804,7 @@
         "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m78072759276",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "source": "mercari",
       "listingId": "m78072759276",
       "listingStatus": "販売中"
@@ -29096,6 +29100,54 @@
       "checkedAt": "2026-12-22",
       "source": "yahoo",
       "listingId": "z753537508",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-2JbFpYneSBybimV7shL78p",
+      "name": "SanDisk X400 512GB SATA SSD（健康度100%・書込45GB）",
+      "cat": 4,
+      "store": "メルカリShops（HIGAKIN）",
+      "price": 7000,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古、動作確認済み表記。現物ラベルと一致するCrystalDiskInfo画像で健康度100%、881時間、ホスト書込45GB。",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "個別の保証・返品条件は出品説明に記載なし。",
+      "damage": "現物表裏の掲載写真あり。",
+      "memo": "12/22 10:30 JST枠、メルカリ公式詳細で販売中・送料込み。SMART画像で読込170GB、電源投入924回、代替処理・訂正不能・CRC各0を確認。NVMeではない。",
+      "need": "2.5インチSATA接続。購入前に保証・返品条件を確認、受取後はSMART・読み書きを再確認。",
+      "support": "2.5インチSATA。SATAデータケーブルとSATA電源が必要。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-22",
+          "price": 7000
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "SSD／HDD",
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "SanDisk X400 / SD8SB8U-512G-1122 / 512GB / 2.5インチ SATA 6Gb/s",
+      "stockStatus": "販売中（12/22 10:30 JST枠、メルカリ公式詳細確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "2.5インチSATA。SATAデータケーブルとSATA電源が必要。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/shops/product/2JbFpYneSBybimV7shL78p",
+      "checkedAt": "2026-12-22",
+      "source": "mercari",
+      "listingId": "2JbFpYneSBybimV7shL78p",
       "listingStatus": "販売中"
     }
   ]
