@@ -1,5 +1,5 @@
 {
-  "count": 629,
+  "count": 630,
   "currency": "JPY",
   "parts": [
     {
@@ -29546,6 +29546,54 @@
       "checkedAt": "2026-12-22",
       "source": "mercari",
       "listingId": "2JbGk74yeyK9znsjydApNx",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "yahoo-z751753662",
+      "name": "AMD Ryzen 5 5600X（未使用表記・バルク・グリス付き）",
+      "cat": 0,
+      "category": "CPU",
+      "store": "Yahoo!フリマ（個人出品）",
+      "price": 15800,
+      "ship": 0,
+      "travel": 0,
+      "state": "未使用バルク（出品者記載）。透明トレイ入りCPUとグリス、クーラーなし。動作確認未記載。",
+      "own": "未確保",
+      "bios": "ASUS PRIME B550M-A 対応BIOS要確認（1212以降が保守的な目安）",
+      "upgrade": "AM4",
+      "warranty": "メーカー保証・購入証明・初期不良対応は未確認。自己都合返品不可。",
+      "damage": "正面写真は型番5600X確認、個体のロット番号とピン状態は購入前に確認が必要。",
+      "memo": "12/22 20:30 JST枠：Yahoo!フリマで購入手続き表示・15,800円送料無料、12/19 23:38出品、本人確認済・評価3453。出品者は正規認証店から仕入れたと記載、製品ロットは発送前通知。メルカリ直近中古成約15,000〜16,500円、未使用販売中17,699〜17,700円。クーポン1,000〜2,000円が適用できれば13,800〜14,800円（未確認）。既存5600X機の性能向上ではなく別AM4構成向け。",
+      "need": "初期不良対応と保証を確認。受取時に実物ピン・起動・CPU認識・負荷を確認。",
+      "support": "AM4 / DDR4 / 6C12T / 32MB L3 / 65W / 内蔵GPUなし・クーラー別途",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-22",
+          "price": 15800
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "socket": "AM4",
+      "memory": "DDR4",
+      "specs": "Ryzen 5 5600X / 6C12T / 3.7〜4.6GHz / L3 32MB / 65W / AM4",
+      "stockStatus": "販売中（12/22 20:30 JST枠確認）",
+      "compatibility": {
+        "socket": "AM4",
+        "memory": "DDR4",
+        "bios": "ASUS PRIME B550M-A 対応BIOS要確認（1212以降が保守的な目安）",
+        "support": "AM4 / DDR4 / 6C12T / 32MB L3 / 65W / 内蔵GPUなし・クーラー別途",
+        "buildExcluded": false
+      },
+      "url": "https://paypayfleamarket.yahoo.co.jp/item/z751753662",
+      "checkedAt": "2026-12-22",
+      "source": "yahoo",
+      "listingId": "z751753662",
       "listingStatus": "販売中"
     }
   ]
