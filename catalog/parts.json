@@ -1,5 +1,5 @@
 {
-  "count": 622,
+  "count": 624,
   "currency": "JPY",
   "parts": [
     {
@@ -29197,6 +29197,102 @@
       "checkedAt": "2026-12-22",
       "source": "mercari",
       "listingId": "m11429275251",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-2JbFxtwMG5zyQbhoJ3zysF",
+      "name": "SK hynix PC711 512GB NVMe（健康度100%・3,777時間）",
+      "cat": 4,
+      "category": "SSD／HDD",
+      "store": "メルカリShops（レンタルPCネット）",
+      "price": 8480,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古。現物の型番・S/Nと一致するCrystalDiskInfo画像：健康度100%、3777時間、総書込14414GB、総読込20573GB、電源投入645回、アンセーフシャットダウン66回、クリティカル警告・データエラー・エラーログ各0。",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "商品説明には個別保証・返品条件の明記なし。",
+      "damage": "中古の傷・汚れ可能性あり（出品者記載）。",
+      "memo": "12/22 11:30 JST枠、メルカリ公式で販売中・送料込み確認。写真で診断と本体ラベル照合。管理番号SSD000118。出品者によるとBlanccoでデータ消去、12/22検品。12/26～1/3発送・問い合わせ休止。",
+      "need": "保証・返品条件確認。受取後SMARTと読み書き確認。",
+      "support": "M.2 2280 NVMe対応スロットが必要。M.2 SATA専用は非対応。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-22",
+          "price": 8480
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "SK hynix PC711 / HFS512GDE9X081N / 512GB / M.2 2280 NVMe / PCIe Gen3×4",
+      "stockStatus": "販売中（12/22 11:30 JST枠確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "M.2 2280 NVMe対応スロットが必要。M.2 SATA専用は非対応。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/shops/product/2JbFxtwMG5zyQbhoJ3zysF",
+      "checkedAt": "2026-12-22",
+      "source": "mercari",
+      "listingId": "2JbFxtwMG5zyQbhoJ3zysF",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-2JbFxtwEc7u7bMst8CYwYC",
+      "name": "SK hynix PC711 512GB NVMe（健康度100%・6,931時間）",
+      "cat": 4,
+      "category": "SSD／HDD",
+      "store": "メルカリShops（レンタルPCネット）",
+      "price": 7980,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古。現物の型番・S/Nと一致するCrystalDiskInfo画像：健康度100%、6931時間、総書込17283GB、総読込16564GB、電源投入774回、アンセーフシャットダウン68回、クリティカル警告・データエラー・エラーログ各0。",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "商品説明には個別保証・返品条件の明記なし。",
+      "damage": "中古の傷・汚れ可能性あり（出品者記載）。",
+      "memo": "12/22 11:30 JST枠、メルカリ公式で販売中・送料込み確認。写真で診断と本体ラベル照合。管理番号SSD000117。出品者によるとBlanccoでデータ消去、12/22検品。12/26～1/3発送・問い合わせ休止。",
+      "need": "保証・返品条件確認。受取後SMARTと読み書き確認。",
+      "support": "M.2 2280 NVMe対応スロットが必要。M.2 SATA専用は非対応。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-22",
+          "price": 7980
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "SK hynix PC711 / HFS512GDE9X081N / 512GB / M.2 2280 NVMe / PCIe Gen3×4",
+      "stockStatus": "販売中（12/22 11:30 JST枠確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "M.2 2280 NVMe対応スロットが必要。M.2 SATA専用は非対応。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/shops/product/2JbFxtwEc7u7bMst8CYwYC",
+      "checkedAt": "2026-12-22",
+      "source": "mercari",
+      "listingId": "2JbFxtwEc7u7bMst8CYwYC",
       "listingStatus": "販売中"
     }
   ]
