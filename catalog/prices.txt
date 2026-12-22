@@ -1,4 +1,4 @@
-PartsBase 572件（円） 同期 2026-12-22T04:23:01+00:00
+PartsBase 573件（円） 同期 2026-12-22T04:51:57+00:00
 ASRock B550M Phantom Gaming 4｜7980｜ドスパラ通販
 MONTECH XR (W-DP) White · 白ガラスATXケース｜6980｜ドスパラ通販
 MSI MAG FORGE M120R AIRFLOW · 黒メッシュ MicroATXケース｜3980｜ドスパラ通販
@@ -570,4 +570,5 @@ SK hynix DDR4-3200 SO-DIMM 16GB（8GB×2）｜9000｜Yahoo!フリマ
 AMD Ryzen 7 5700X3D（バルク・MemTest86+写真あり）｜44000｜Yahoo!フリマ（個人出品）
 AMD Ryzen 7 5800X3D 10th Anniversary Edition BOX（新品未開封・納品書コピー）｜49999｜Yahoo!フリマ（個人出品）
 ASUS TURBO GeForce RTX 2080 SUPER 8GB EVO｜28500｜Yahoo!フリマ（個人出品）
+AMD Ryzen 7 5800X3D 10th Anniversary Edition（未開封・納品書付き）｜49999｜Yahoo!フリマ（個人出品）
 AMD Ryzen 7 5700X（未使用表記・バルク）｜18550｜Yahoo!フリマ（個人出品）
