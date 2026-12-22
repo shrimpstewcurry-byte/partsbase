@@ -1,4 +1,4 @@
-PartsBase 570件（円） 同期 2026-12-22T01:52:31+00:00
+PartsBase 572件（円） 同期 2026-12-22T02:22:50+00:00
 ASRock B550M Phantom Gaming 4｜7980｜ドスパラ通販
 MONTECH XR (W-DP) White · 白ガラスATXケース｜6980｜ドスパラ通販
 MSI MAG FORGE M120R AIRFLOW · 黒メッシュ MicroATXケース｜3980｜ドスパラ通販
@@ -449,6 +449,8 @@ Diginnos · Core i5-6500 / GTX 750 Ti｜10000｜ジモティー 越谷市大道
 白色コンパクトPCケース ＋ 玄人志向 KRPW-L5-600W/80+（セット）｜2880｜ジモティー 江戸川区西葛西
 Seasonic FOCUS 650W Gold ＋ G-GEAR PCケース（セット）｜3000｜ジモティー 松戸市金ケ作
 SanDisk X400 512GB SATA SSD（健康度100%・書込45GB）｜7000｜メルカリShops（HIGAKIN）
+SK hynix PC711 512GB NVMe（健康度100%・6,931時間）｜7980｜メルカリShops（レンタルPCネット）
+SK hynix PC711 512GB NVMe（健康度100%・3,777時間）｜8480｜メルカリShops（レンタルPCネット）
 折り畳み式卓上VESAモニタースタンド 10～27インチ｜1666｜メルカリShops（オーエープラザ）
 iiyama MicroATXケース（DVD-RW付き・型番不明）｜2500｜メルカリ（個人出品）
 Thermaltake Divider 200 TG Snow · 白ガラスキューブケース｜4500｜メルカリ（個人出品）
