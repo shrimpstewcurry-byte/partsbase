@@ -1,5 +1,5 @@
 {
-  "count": 633,
+  "count": 634,
   "currency": "JPY",
   "parts": [
     {
@@ -29738,6 +29738,54 @@
       "checkedAt": "2026-12-22",
       "source": "mercari",
       "listingId": "m38491457858",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "dospara-IC592627",
+      "name": "ASRock B650M Pro X3D WiFi（黒基板・銀ヒートシンク）",
+      "cat": 1,
+      "store": "ドスパラ通販（鹿児島アクロスプラザ与次郎店）",
+      "price": 12980,
+      "ship": 660,
+      "travel": 0,
+      "state": "中古Cランク並品、商品ページで在庫1・購入可能表示。掲載写真は黒基板・銀ヒートシンク、白いI/Oカバー。",
+      "own": "未確保",
+      "bios": "出荷時BIOS未確認／BIOS Flashback対応",
+      "upgrade": "AM5",
+      "warranty": "ドスパラ中古3ヶ月保証。中古不具合時は原則返金対応。",
+      "damage": "使用傷・付属品の詳細、テスト内容およびソケットピン詳細未確認。",
+      "memo": "12/22 21:30枠：販売ページで在庫1・購入ボタン・12,980円を確認。送料は公式案内の本州中古パーツ660円、合計13,640円。新品同型22,400円送料込と比較して8,760円安い。全白ではない。5日以内出荷表示。商品コード313169。公式 https://www.asrock.com/MB/AMD/B650M%20Pro%20X3D%20WiFi/index.jp.asp ; 送料 https://www.dospara.co.jp/shopping/shp_delivery.html",
+      "need": "アンテナ、M.2ネジ等の付属品、BIOS版、実際のソケット状態を確認。ケースmATX対応、AIOのAM5金具・ポンプ接続要件を確認。",
+      "support": "AM5 Ryzen 7000/8000/9000、DDR5×4、EXPO/XMP、ARGB 5V×3、CPU FAN×2・CHA FAN×3（CPU_FAN2/CHA最大3A）、BIOS Flashback。7000/9000はPCIe5.0 x16、8000はCPUによりレーン制限。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-22",
+          "price": 12980
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "マザーボード",
+      "socket": "AM5",
+      "memory": "DDR5",
+      "specs": "B650 / AM5 / MicroATX 244×244mm / DDR5×4 / 8+2+1 Dr.MOS / PCIe5.0 x16 / M.2×3 / Wi-Fi 6E / 2.5GbE / 前面USB-C",
+      "stockStatus": "販売中・在庫1（12/22 21:30枠確認）",
+      "compatibility": {
+        "socket": "AM5",
+        "memory": "DDR5",
+        "bios": "出荷版未確認／BIOS Flashback対応",
+        "support": "Ryzen 7000/8000/9000・DDR5／microATX／5V ARGB・4pin FAN対応。",
+        "buildExcluded": false
+      },
+      "url": "https://www.dospara.co.jp/SBR1521/IC592627.html",
+      "checkedAt": "2026-12-22",
+      "source": "dospara",
+      "listingId": "IC592627",
       "listingStatus": "販売中"
     }
   ]
