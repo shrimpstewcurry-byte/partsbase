@@ -26273,13 +26273,13 @@
       "upgrade": "対象外",
       "warranty": "保証の記載なし",
       "damage": "前面に線傷あり（出品者記載）。前面オーディオ端子は動作未確認。",
-      "memo": "送料込み3,999円。公式メルカリ連携で購入可能・出品者送料負担を確認。出品者記載ではケースファン3基（前2・後1）付き、PCパーツ・電源は付属しない。ファン動作とネジ類の完品は未確認。クリアランスは国内代理店仕様（https://www.ask-corp.jp/products/fractal-design/middle-pccase/define-s.html）。",
+      "memo": "送料込み3,999円。公式メルカリ連携で購入可能・出品者送料負担を確認。出品者記載ではケースファン3基（前2・後1）付き、PCパーツ・電源は付属しない。ファン動作とネジ類の完品は未確認。クリアランスは国内代理店仕様（https://www.ask-corp.jp/products/fractal-design/middle-pccase/define-s.html）。 12/23 03:30 JST、メルカリ公式連携と商品ページで販売終了を確認。最終価格3,999円、正確な購入時刻不明。",
       "need": "ケースの設置スペースとネジ・ブラケットの有無、ファン・前面端子の動作を確認。",
       "support": "ATX／MicroATX／Mini-ITX、GPU長425mmまで（前面ファン搭載時、ラジエーターなし）、CPUクーラー高180mmまで。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -26288,25 +26288,25 @@
         }
       ],
       "demo": false,
-      "revision": 0,
+      "revision": 1,
       "category": "ケース",
       "socket": "対象外",
       "memory": "対象外",
       "specs": "黒・吸音材付きATXミドルタワー / ATX・MicroATX・Mini-ITX / GPU最大425mm・クーラー最大180mm / ファン3基（出品者記載）",
-      "stockStatus": "販売中",
+      "stockStatus": "売り切れ（12/23 03:30 JST確認）",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
         "bios": "対象外",
         "support": "ATX／MicroATX／Mini-ITX、GPU長425mmまで（前面ファン搭載時、ラジエーターなし）、CPUクーラー高180mmまで。",
         "upgrade": "対象外",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m78868351765",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-23",
       "source": "mercari",
       "listingId": "m78868351765",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "dospara-IC469040",
