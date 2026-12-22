@@ -1,4 +1,4 @@
-PartsBase 580件（円） 同期 2026-12-22T12:51:51+00:00
+PartsBase 580件（円） 同期 2026-12-22T13:25:33+00:00
 ASRock B550M Phantom Gaming 4｜7980｜ドスパラ通販
 MONTECH XR (W-DP) White · 白ガラスATXケース｜6980｜ドスパラ通販
 ASRock B650M Pro X3D WiFi（黒基板・銀ヒートシンク）｜12980｜ドスパラ通販（鹿児島アクロスプラザ与次郎店）
@@ -462,7 +462,7 @@ AMD Ryzen 5 7600（負荷テスト記載・CPU単品）｜18000｜メルカリ�
 AZW DDR4-3200 SO-DIMM 16GB（8GB×2）｜8799｜メルカリ
 Fractal Design Define S Black · 静音ATXケース｜3999｜メルカリ（個人出品）
 Crucial MX300 525GB SATA SSD（健康度100%・使用2時間）｜7500｜メルカリ（個人出品）
-GALLERIA · i7-8700K / RX 5700 XT / 16GB｜54000｜メルカリ（個人出品）
+GALLERIA · i7-8700K / RX 5700 XT / 16GB｜53200｜メルカリ（個人出品）
 WD Blue SN550 500GB NVMe（WDS500G2B0C）｜8000｜メルカリ（個人出品）
 Seasonic SSR-550FM 550W Gold｜6600｜ハードオフ 葛飾水元店
 ドスパラセレクト 850W-GOLD-ATX31-BK｜9900｜ハードオフ 葛飾水元店
