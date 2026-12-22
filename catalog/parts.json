@@ -1,5 +1,5 @@
 {
-  "count": 627,
+  "count": 628,
   "currency": "JPY",
   "parts": [
     {
@@ -27731,7 +27731,7 @@
       "cat": 8,
       "category": "完成品PC",
       "store": "メルカリ（個人出品）",
-      "price": 55000,
+      "price": 54000,
       "ship": 0,
       "travel": 0,
       "state": "中古。FFXVベンチ高設定で『とても快適』と出品者記載。",
@@ -27740,7 +27740,7 @@
       "upgrade": "LGA1151（H370）",
       "warranty": "出品者は返品対応なしと記載",
       "damage": "外装は掲載写真参照",
-      "memo": "12/20 11:30 JST枠、メルカリ公式連携で送料込み・販売中。出品者記載ではWin11認証済み、電源ケーブル付属、他サイト併売。 12/21 18:00 JST枠：56,000円送料込、販売中（メルカリ公式連携）。 12/22 13:30 JST枠：55,000円送料込、販売中。",
+      "memo": "12/20 11:30 JST枠、メルカリ公式連携で送料込み・販売中。出品者記載ではWin11認証済み、電源ケーブル付属、他サイト併売。 12/21 18:00 JST枠：56,000円送料込、販売中（メルカリ公式連携）。 12/22 13:30 JST枠：55,000円送料込、販売中。 12/22 16:30 JST枠：54,000円送料込、販売中。",
       "need": "電源型番・SSDの健康度を確認。受取評価前にゲーム負荷・温度を確認。",
       "support": "完成品。Core i7-8700K / H370 / DDR4 / RX 5700 XT 8GB。",
       "perf": "未判定",
@@ -27760,14 +27760,18 @@
         {
           "date": "2026-12-22",
           "price": 55000
+        },
+        {
+          "date": "2026-12-22",
+          "price": 54000
         }
       ],
       "demo": false,
-      "revision": 2,
+      "revision": 3,
       "socket": "LGA1151（H370）",
       "memory": "DDR4 16GB（8GB×2）",
       "specs": "i7-8700K / ASUS PRIME H370-A / RX 5700 XT 8GB / DDR4 16GB / SSD 500GB",
-      "stockStatus": "販売中（12/22 13:30 JST枠確認）",
+      "stockStatus": "販売中（12/22 16:30 JST枠確認）",
       "compatibility": {
         "socket": "LGA1151（H370）",
         "memory": "DDR4",
@@ -29446,6 +29450,55 @@
       "source": "yahoo",
       "listingId": "z753084468",
       "listingStatus": "販売中"
+    },
+    {
+      "cat": 10,
+      "category": "その他",
+      "ship": 0,
+      "travel": 0,
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "未確認",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "demo": false,
+      "socket": "対象外",
+      "memory": "対象外",
+      "revision": 0,
+      "unknownPrice": false,
+      "checkedAt": "2026-12-22",
+      "source": "mercari",
+      "listingStatus": "販売中",
+      "stockStatus": "販売中（12/22 16:30 JST枠確認）",
+      "id": "mercari-m48882019324",
+      "listingId": "m48882019324",
+      "url": "https://jp.mercari.com/item/m48882019324",
+      "store": "メルカリ（個人出品）",
+      "name": "NB ERGONOMIC A5 メカニカルスプリング式モニターアーム（シルバー）",
+      "price": 2300,
+      "state": "中古。2026年4月購入、半年使用、汚れなしとの出品者記載。クランプ式の部品付属、VESAプレートは写真外だが付属と明記。",
+      "damage": "グロメット式パーツなし。固定ネジ・六角レンチ・保持力の現状は未確認。",
+      "memo": "12/22 16:30 JST枠、メルカリ公式商品詳細で販売中・送料込確認。掲載写真でシルバーのアーム2段とクランプを確認。公式仕様 https://nbergonomic.jp/products/a5 ：17〜32型、2〜9kg、VESA75/100、天板厚20〜90mm、奥行約60mm。公式表示価格3,280円（送料別途、シルバー在庫未確認）。",
+      "need": "VESA固定ネジと工具の有無、アームの保持力、設置先の天板厚と裏面スペースを確認。グロメット固定は不可。",
+      "support": "VESA75×75/100×100、2〜9kg、17〜32型。クランプ式（天板20〜90mm、奥行60mm）。",
+      "specs": "A5 / メカニカルスプリング / シルバー / VESA75・100 / 2〜9kg / クランプ",
+      "history": [
+        {
+          "date": "2026-12-22",
+          "price": 2300
+        }
+      ],
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "VESA75×75/100×100、2〜9kg、17〜32型。クランプ式。",
+        "buildExcluded": true
+      }
     }
   ]
 }
