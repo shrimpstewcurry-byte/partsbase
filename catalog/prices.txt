@@ -1,4 +1,4 @@
-PartsBase 580件（円） 同期 2026-12-22T13:25:33+00:00
+PartsBase 579件（円） 同期 2026-12-22T13:50:42+00:00
 ASRock B550M Phantom Gaming 4｜7980｜ドスパラ通販
 MONTECH XR (W-DP) White · 白ガラスATXケース｜6980｜ドスパラ通販
 ASRock B650M Pro X3D WiFi（黒基板・銀ヒートシンク）｜12980｜ドスパラ通販（鹿児島アクロスプラザ与次郎店）
@@ -451,7 +451,6 @@ Diginnos · Core i5-6500 / GTX 750 Ti｜10000｜ジモティー 越谷市大道
 Seasonic FOCUS 650W Gold ＋ G-GEAR PCケース（セット）｜3000｜ジモティー 松戸市金ケ作
 SanDisk X400 512GB SATA SSD（健康度100%・書込45GB）｜7000｜メルカリShops（HIGAKIN）
 SK hynix PC711 512GB NVMe（健康度100%・3,777時間）｜8480｜メルカリShops（レンタルPCネット）
-SK hynix PC711 512GB NVMe（健康度99%・7,490時間）｜7980｜メルカリShops（レンタルPCネット）
 折り畳み式卓上VESAモニタースタンド 10～27インチ｜1666｜メルカリShops（オーエープラザ）
 iiyama MicroATXケース（DVD-RW付き・型番不明）｜2400｜メルカリ（個人出品）
 Alienware Aurora R9 · i7-9700 / RTX 2060 SUPER｜68700｜メルカリ（個人出品）
