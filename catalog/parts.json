@@ -29165,13 +29165,13 @@
       "upgrade": "対象外",
       "warranty": "記載なし",
       "damage": "ネジ類・付属品は欠品あり（出品者記載）。ファン・前面端子の動作やガラス微細状態未確認。",
-      "memo": "12/22 11:00 JST枠に公式連携で送料込み4,500円・販売中を確認。白キューブ、現物に前後ファン2基。メーカー仕様 https://thermaltake.com/products/divider-200-tg-snow-micro-chassis 。別サイト併売の記載あり。八潮で確保済みの360mm水冷を流用する用途には不適。 12/22 12:30 JST枠：送料込4,000円に値下げ。説明追記でネジ類・付属品は完品ではないと判明、純正箱発送。",
-      "need": "設置幅約333mmとネジ類、ファンと前面端子の動作を確認。360mm水冷は使えない。",
+      "memo": "12/22 11:00 JST枠に公式連携で送料込み4,500円・販売中を確認。白キューブ、現物に前後ファン2基。メーカー仕様 https://thermaltake.com/products/divider-200-tg-snow-micro-chassis 。別サイト併売の記載あり。八潮で確保済みの360mm水冷を流用する用途には不適。 12/22 12:30 JST枠：送料込4,000円に値下げ。説明追記でネジ類・付属品は完品ではないと判明、純正箱発送。 12/22 13:00 JST枠：メルカリ公式商品詳細で販売終了を確認。成約か取り下げかは未確定。",
+      "need": "販売終了。",
       "support": "MicroATX／Mini-ITXのみ。GPU長340mm（ラジエーターなし）／310mm（27mm厚ラジエーターあり）、CPUクーラー高185mm、ATX電源奥行200mm（底面ファンなし）／180mm（あり）。ラジエーター最大280mm、360mm非対応。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -29184,24 +29184,24 @@
         }
       ],
       "demo": false,
-      "revision": 1,
+      "revision": 2,
       "socket": "対象外",
       "memory": "対象外",
       "specs": "CA-1V1-00S6WN-00 / mATX・Mini-ITX / 白・強化ガラス3面 / 幅333.2×奥行425.7×高364.7mm / ファン2基",
-      "stockStatus": "販売中（12/22 12:30 JST枠確認）",
+      "stockStatus": "販売終了（12/22 13:00 JST枠、公式詳細確認）",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
         "bios": "対象外",
         "support": "MicroATX／Mini-ITXのみ。GPU長340mm（ラジエーターなし）／310mm（27mm厚ラジエーターあり）、CPUクーラー高185mm、ATX電源奥行200mm（底面ファンなし）／180mm（あり）。ラジエーター最大280mm、360mm非対応。",
         "upgrade": "対象外",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m11429275251",
       "checkedAt": "2026-12-22",
       "source": "mercari",
       "listingId": "m11429275251",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "mercari-2JbFxtwMG5zyQbhoJ3zysF",
