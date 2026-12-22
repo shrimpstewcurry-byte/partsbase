@@ -1,5 +1,5 @@
 {
-  "count": 637,
+  "count": 638,
   "currency": "JPY",
   "parts": [
     {
@@ -29938,6 +29938,54 @@
         "buildExcluded": false
       },
       "checkedAt": "2026-12-23",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-m69100796774",
+      "name": "AMD Ryzen 7 7700（取り外し直前動作確認・CPU単品）",
+      "cat": 0,
+      "category": "CPU",
+      "store": "メルカリ（個人出品）",
+      "price": 22000,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古。出品者によると交換前まで正常動作、動作確認済み。具体的なテスト値は未掲載。",
+      "own": "未確保",
+      "bios": "対象マザーボードのCPU対応表・BIOS確認",
+      "upgrade": "AM5",
+      "warranty": "保証・初期不良対応条件未確認。",
+      "damage": "目立った傷や汚れなし（出品者申告）。接点・刻印の画像は確認できず、未確認。",
+      "memo": "12/23 02:30 JST メルカリ公式と販売ページで購入可能・送料込み確認、評価良24悪0。8コア16スレッド・65W・内蔵GPU。7500F 15,500円、7600 18,000円より高いが多コア用途にも有用。Yahoo!フリマの動作品成約20,300円(12/20)、21,500円(12/17)、21,700円(12/4)と比較して妥当な価格。ドスパラ中古3ヶ月保証品25,900円（送料別）も比較。CPU本体として販売、クーラー・箱の付属未確認。",
+      "need": "接点写真、テスト結果、付属品と初期不良対応を確認。",
+      "support": "AM5 / DDR5 / 8C16T / L3 32MB / 65W / PCIe 5.0 / 内蔵Radeon Graphicsあり",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-23",
+          "price": 22000
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "socket": "AM5",
+      "memory": "DDR5",
+      "specs": "Ryzen 7 7700 / Zen 4 / 3.8〜5.3GHz / L3 32MB / 65W",
+      "stockStatus": "販売中（12/23 02:30 JST確認）",
+      "compatibility": {
+        "socket": "AM5",
+        "memory": "DDR5",
+        "bios": "対象マザーボードのCPU対応表・BIOS確認",
+        "support": "AM5 / DDR5 / 8C16T / L3 32MB / 65W / PCIe 5.0 / 内蔵Radeon Graphicsあり",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m69100796774",
+      "checkedAt": "2026-12-23",
+      "source": "mercari",
+      "listingId": "m69100796774",
       "listingStatus": "販売中"
     }
   ]
