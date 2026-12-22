@@ -1,5 +1,5 @@
 {
-  "count": 625,
+  "count": 626,
   "currency": "JPY",
   "parts": [
     {
@@ -28724,7 +28724,7 @@
       "upgrade": "AM4",
       "warranty": "国内正規代理店3年保証との出品者記載、納品書コピー付属。AMDメーカー保証は原則最初の購入者のみ、譲渡先への販売店保証は未確認のため保証なし前提で比較。",
       "damage": "未開封との記載。現品動作・封印状態は未検証。",
-      "memo": "12/21 20:00 JST枠：現行商品ページで購入手続き有効、49,999円送料無料、出品12/20 20:17、出品者gerotan740_pp ゴールド・評価292・本人確認済み。箱と納品書の写真あり。クーポン1,000〜2,000円引きが適用なら47,999〜48,999円、適用未確認。先の49,000円新品は同日19:41成約。Joshin同型新品55,980円との差5,981円。AMD保証規定 https://www.amd.com/content/dam/amd/en/documents/products/processors/general/processor-warranty-update.pdf は原則初回購入者のみ、CFD https://www.cfd.co.jp/biz/other/support-warranty.html も未開封二次販売含め対象外。実際の代理店と譲渡可否未確認。",
+      "memo": "12/21 20:00 JST枠：現行商品ページで購入手続き有効、49,999円送料無料、出品12/20 20:17、出品者gerotan740_pp ゴールド・評価292・本人確認済み。箱と納品書の写真あり。クーポン1,000〜2,000円引きが適用なら47,999〜48,999円、適用未確認。先の49,000円新品は同日19:41成約。Joshin同型新品55,980円との差5,981円。AMD保証規定 https://www.amd.com/content/dam/amd/en/documents/products/processors/general/processor-warranty-update.pdf は原則初回購入者のみ、CFD https://www.cfd.co.jp/biz/other/support-warranty.html も未開封二次販売含め対象外。実際の代理店と譲渡可否未確認。 12/22 12:30〜14:00 JST枠：商品ページ404「この商品は存在しません」。販売終了の明示はなく状態保留。",
       "need": "封印、現用BIOS、代理店・販売店保証の譲渡可否を確認。初期不良時メーカー案内との記載。クーラー別途。",
       "support": "AM4、DDR4、8コア16スレッド、96MB L3、105W、内蔵GPUなし。現用PRIME B550M-AはBIOS 2423以降で5800X3D対応。",
       "perf": "未判定",
@@ -28739,11 +28739,11 @@
         }
       ],
       "demo": false,
-      "revision": 0,
+      "revision": 1,
       "socket": "AM4",
       "memory": "DDR4",
       "specs": "Ryzen 7 5800X3D / 10th Anniversary Edition / AM4 / 8C16T / 96MB L3 / 105W / CPU単品",
-      "stockStatus": "販売中（12/21 20:00 JST枠確認）",
+      "stockStatus": "販売状態未確認（12/22 14:00 JST枠：商品ページ404、販売終了未確定）",
       "compatibility": {
         "socket": "AM4",
         "memory": "DDR4",
@@ -28752,7 +28752,7 @@
         "buildExcluded": false
       },
       "url": "https://paypayfleamarket.yahoo.co.jp/item/z752498286",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-22",
       "source": "yahoo",
       "listingId": "z752498286",
       "listingStatus": "販売中"
@@ -29349,6 +29349,54 @@
       "checkedAt": "2026-12-22",
       "source": "mercari",
       "listingId": "m92338879394",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "yahoo-z753362526",
+      "name": "AMD Ryzen 7 5800X3D 10th Anniversary Edition（未開封・納品書付き）",
+      "cat": 0,
+      "category": "CPU",
+      "store": "Yahoo!フリマ（個人出品）",
+      "price": 49999,
+      "ship": 0,
+      "travel": 0,
+      "state": "新品未使用・未開封、国内正規代理店品、12/17購入（出品者記載）。外箱と納品書の一部の写真を確認。",
+      "own": "未確保",
+      "bios": "ASUS PRIME B550M-A公式対応BIOS 2423以上、現用BIOS要確認",
+      "upgrade": "AM4",
+      "warranty": "納品書付属との記載。AMDメーカー保証は原則初回購入者のみ。販売店保証の譲渡可否は未確認。",
+      "damage": "出品者は外箱良好と記載。未開封との申告、現物の全ての封印・動作は未確認。",
+      "memo": "12/22 14:00 JST枠、現行商品ページで購入手続き有効、49,999円送料無料。出品12/21 20:29、出品元埼玉、Black phantom ゴールド評価10・本人確認済み。出品写真の5800X3D外箱ラベル、納品書の一部を確認。既報同額候補は404で購入可否不明のため代替として登録。1,000〜2,000円クーポン適用時47,999〜48,999円（適用未確認）、最大10%ポイント還元は別条件・要エントリー。AMD保証規定 https://www.amd.com/content/dam/amd/en/documents/products/processors/general/processor-warranty-update.pdf 、CFD https://www.cfd.co.jp/biz/other/support-warranty.html 。",
+      "need": "現用BIOSと封印、代理店・販売店保証の譲渡可否、納品書を確認。クーラー別途。",
+      "support": "AM4、DDR4、8コア16スレッド、96MB L3、105W、内蔵GPUなし。現用PRIME B550M-AはBIOS 2423以降で5800X3D対応。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-22",
+          "price": 49999
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "socket": "AM4",
+      "memory": "DDR4",
+      "specs": "Ryzen 7 5800X3D / 10th Anniversary Edition / AM4 / 8C16T / 96MB L3 / 105W / CPU単品",
+      "stockStatus": "販売中（12/22 14:00 JST枠・現行商品ページ確認）",
+      "compatibility": {
+        "socket": "AM4",
+        "memory": "DDR4",
+        "bios": "ASUS PRIME B550M-A BIOS 2423以上",
+        "support": "AM4 / DDR4 / 8C16T / 105W / クーラー別途",
+        "buildExcluded": false
+      },
+      "url": "https://paypayfleamarket.yahoo.co.jp/item/z753362526",
+      "checkedAt": "2026-12-22",
+      "source": "yahoo",
+      "listingId": "z753362526",
       "listingStatus": "販売中"
     }
   ]
