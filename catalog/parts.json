@@ -1,5 +1,5 @@
 {
-  "count": 640,
+  "count": 641,
   "currency": "JPY",
   "parts": [
     {
@@ -30112,6 +30112,54 @@
       "checkedAt": "2026-12-23",
       "source": "mercari",
       "listingId": "m84277894228",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-m16905654795",
+      "name": "Samsung 860 EVO 500GB SATA SSD（健康度97%・長時間使用）",
+      "cat": 4,
+      "store": "メルカリ（個人出品）",
+      "price": 5500,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古、掲載CrystalDiskInfoで正常97%、25,732時間、ホスト書込31,059GBを確認。",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "保証・返品条件は未記載。",
+      "damage": "現物表裏写真とSMART画像あり。",
+      "memo": "12/23 19:30 JST枠：公式詳細で販売中・送料込み5,500円。掲載画像で現物と診断のシリアル一致、代替処理セクタ・訂正不能・CRCエラー・書込/消去失敗各0、電源投入2452回を確認。使用25,732時間と長め。予算最優先のSATA候補で、低使用時間・100%のX400(6,999円)とは状態差あり。発送4〜7日、地域未定。出品者本人確認済み、良138・悪1。",
+      "need": "使用時間の長さと保証条件を考慮。受取後SMART・読み書き確認。",
+      "support": "2.5インチSATA。SATAデータケーブルとSATA電源が必要。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-23",
+          "price": 5500
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "SSD／HDD",
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "Samsung SSD 860 EVO / 500GB / 2.5インチ SATA 6Gb/s / TLC V-NAND",
+      "stockStatus": "販売中（12/23 19:30 JST枠確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "2.5インチSATA。SATAデータケーブルとSATA電源が必要。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m16905654795",
+      "checkedAt": "2026-12-23",
+      "source": "mercari",
+      "listingId": "m16905654795",
       "listingStatus": "販売中"
     }
   ]
