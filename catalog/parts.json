@@ -1,5 +1,5 @@
 {
-  "count": 642,
+  "count": 643,
   "currency": "JPY",
   "parts": [
     {
@@ -26466,13 +26466,13 @@
       "upgrade": "対象外",
       "warranty": "保証の記載なし",
       "damage": "傷、へこみ、さび、剥がれ、汚れあり（出品者記載）。",
-      "memo": "送料込み1,900円、公式メルカリ連携で販売中。出品者によると前面USB・音声・電源ボタン確認済み、DVD-RWはDVD読み込みのみ確認。ファン異音なし、使用されていたネジ付き。電源やその他パーツの付属は未確認。 12/21 04:00 JST枠：2,500円に変更。 12/22 22:00 JST枠：2,400円に値下げ（小幅）。 12/23 23:30 JST枠：公式詳細で2,300円に小幅値下げを確認。",
+      "memo": "送料込み1,900円、公式メルカリ連携で販売中。出品者によると前面USB・音声・電源ボタン確認済み、DVD-RWはDVD読み込みのみ確認。ファン異音なし、使用されていたネジ付き。電源やその他パーツの付属は未確認。 12/21 04:00 JST枠：2,500円に変更。 12/22 22:00 JST枠：2,400円に値下げ（小幅）。 12/23 23:30 JST枠：公式詳細で2,300円に小幅値下げを確認。 12/24 07:30 JST枠：メルカリ公式詳細で販売終了（sold）。06:00/07:00枠では販売中、最終2,300円。",
       "need": "購入前にGPU長・クーラー高・電源の規格・必要なブラケットを確認。",
       "support": "MicroATX。GPU長・CPUクーラー高・搭載可能な電源の規格、型番は未確認。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -26490,28 +26490,33 @@
         {
           "date": "2026-12-23",
           "price": 2300
+        },
+        {
+          "date": "2026-12-24",
+          "price": 2300,
+          "status": "売り切れ"
         }
       ],
       "demo": false,
-      "revision": 3,
+      "revision": 4,
       "category": "ケース",
       "socket": "対象外",
       "memory": "対象外",
       "specs": "MicroATX / 外寸 幅19×奥42×高35.5cm（出品者実測） / DVD-RW付き",
-      "stockStatus": "販売中（12/23 23:30 JST枠確認）",
+      "stockStatus": "売り切れ（12/24 07:30 JST枠、メルカリ公式詳細確認）",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
         "bios": "対象外",
         "support": "MicroATX。GPU長・CPUクーラー高・搭載可能な電源の規格、型番は未確認。",
         "upgrade": "対象外",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m10655840714",
-      "checkedAt": "2026-12-23",
+      "checkedAt": "2026-12-24",
       "source": "mercari",
       "listingId": "m10655840714",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "mercari-m91337987019",
@@ -30231,6 +30236,54 @@
       "source": "mercari",
       "listingId": "m68942128024",
       "listingStatus": "売り切れ"
+    },
+    {
+      "id": "mercari-m79090459823",
+      "name": "SanDisk Ultra 3D 500GB SATA SSD（健康度97%・使用17,203時間）",
+      "cat": 4,
+      "store": "メルカリ（個人出品）",
+      "price": 5980,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古、掲載CrystalDiskInfoで正常97%、使用17,203時間、ホスト書込16,537GBを確認。",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "保証・返品条件の個別記載なし。",
+      "damage": "出品者表記：目立った傷や汚れなし。現物表裏と診断画像あり。",
+      "memo": "12/24 07:30 JST枠：メルカリ公式詳細で販売中、5,980円送料込み。掲載写真で実物と診断のシリアル一致。SMART健康度97%、使用17,203h、電源投入1,787回、ホスト読込16,748GB、書込16,537GB、NAND書込5,962GB。代替処理・訂正不能・CRC・書込/消去失敗各0、コマンドタイムアウト生値4。TxBENCHドライブ情報でSATA Gen3認識、速度実測値は未確認。既報のX400 6,999円（100%、881h）より1,019円安いが長時間使用。出品者良901・悪1、発送1〜2日、岩手県。",
+      "need": "長時間使用とコマンドタイムアウト4を考慮、保証・返品条件確認、受取後SMART・読み書き再確認。",
+      "support": "2.5インチSATA。SATAデータケーブルとSATA電源が必要。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-24",
+          "price": 5980
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "SSD／HDD",
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "SanDisk Ultra 3D / SDSSDH3-500G / 500GB / 2.5インチ SATA 6Gb/s",
+      "stockStatus": "販売中（12/24 07:30 JST枠、メルカリ公式詳細確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "2.5インチSATA。SATAデータケーブルとSATA電源が必要。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m79090459823",
+      "checkedAt": "2026-12-24",
+      "source": "mercari",
+      "listingId": "m79090459823",
+      "listingStatus": "販売中"
     }
   ]
 }
