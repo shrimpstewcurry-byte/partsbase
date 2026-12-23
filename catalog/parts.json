@@ -26615,7 +26615,7 @@
       "cat": 8,
       "category": "中古完成品",
       "store": "メルカリ（個人出品）",
-      "price": 68700,
+      "price": 68600,
       "ship": 0,
       "travel": 0,
       "state": "中古・整備と負荷テスト済み（出品者記載）",
@@ -26624,7 +26624,7 @@
       "upgrade": "換装時は適合確認",
       "warranty": "出品者は初回起動不良の対応を記載。期間・メーカー保証は未確認。",
       "damage": "外装に小傷あり（出品者記載）。",
-      "memo": "12/19 15:30 JST、公式メルカリ連携で販売中、送料込み。出品者は分解整備・負荷テスト済み、480GB SSD新品、Windows 11認証済みと記載。DDR4 16GB×1、Dell 850W、Wi-Fi/Bluetoothあり。SSDの銘柄・接続方式と保証期間は未確認。",
+      "memo": "12/19 15:30 JST、公式メルカリ連携で販売中、送料込み。出品者は分解整備・負荷テスト済み、480GB SSD新品、Windows 11認証済みと記載。DDR4 16GB×1、Dell 850W、Wi-Fi/Bluetoothあり。SSDの銘柄・接続方式と保証期間は未確認。 12/23 18:00枠：送料込み68,600円に値下げ。",
       "need": "初回不良の対応条件とSSD型番を要確認。",
       "support": "Dell Alienware Aurora R9。既製機なので部品換装時は規格・寸法・BIOSを確認。",
       "perf": "未判定",
@@ -26636,14 +26636,18 @@
         {
           "date": "2026-12-19",
           "price": 68700
+        },
+        {
+          "date": "2026-12-23",
+          "price": 68600
         }
       ],
       "demo": false,
-      "revision": 0,
+      "revision": 1,
       "socket": "LGA1151（第9世代）",
       "memory": "DDR4 16GB×1",
       "specs": "Core i7-9700 / RTX 2060 SUPER 8GB / 16GB / SSD 480GB / 850W / Windows 11",
-      "stockStatus": "販売中（12/19 15:30 JST確認）",
+      "stockStatus": "販売中（12/23 18:00枠確認）",
       "compatibility": {
         "socket": "LGA1151（第9世代）",
         "memory": "DDR4 16GB×1",
@@ -26652,7 +26656,7 @@
         "buildExcluded": false
       },
       "url": "https://jp.mercari.com/item/m18860394205",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2026-12-23",
       "source": "mercari",
       "listingId": "m18860394205",
       "listingStatus": "販売中"
