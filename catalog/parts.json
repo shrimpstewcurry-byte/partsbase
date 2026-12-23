@@ -29123,7 +29123,7 @@
       "name": "SanDisk X400 512GB SATA SSD（健康度100%・書込45GB）",
       "cat": 4,
       "store": "メルカリShops（HIGAKIN）",
-      "price": 7000,
+      "price": 6999,
       "ship": 0,
       "travel": 0,
       "state": "中古、動作確認済み表記。現物ラベルと一致するCrystalDiskInfo画像で健康度100%、881時間、ホスト書込45GB。",
@@ -29132,7 +29132,7 @@
       "upgrade": "対象外",
       "warranty": "個別の保証・返品条件は出品説明に記載なし。",
       "damage": "現物表裏の掲載写真あり。",
-      "memo": "12/22 10:30 JST枠、メルカリ公式詳細で販売中・送料込み。SMART画像で読込170GB、電源投入924回、代替処理・訂正不能・CRC各0を確認。NVMeではない。",
+      "memo": "12/22 10:30 JST枠、メルカリ公式詳細で販売中・送料込み。SMART画像で読込170GB、電源投入924回、代替処理・訂正不能・CRC各0を確認。NVMeではない。 12/23 10:00 JST枠：7,000円→6,999円、販売中確認。",
       "need": "2.5インチSATA接続。購入前に保証・返品条件を確認、受取後はSMART・読み書きを再確認。",
       "support": "2.5インチSATA。SATAデータケーブルとSATA電源が必要。",
       "perf": "未判定",
@@ -29144,15 +29144,19 @@
         {
           "date": "2026-12-22",
           "price": 7000
+        },
+        {
+          "date": "2026-12-23",
+          "price": 6999
         }
       ],
       "demo": false,
-      "revision": 0,
+      "revision": 1,
       "category": "SSD／HDD",
       "socket": "対象外",
       "memory": "対象外",
       "specs": "SanDisk X400 / SD8SB8U-512G-1122 / 512GB / 2.5インチ SATA 6Gb/s",
-      "stockStatus": "販売中（12/22 10:30 JST枠、メルカリ公式詳細確認）",
+      "stockStatus": "販売中（12/23 10:00 JST枠、メルカリ公式詳細確認）",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
@@ -29161,7 +29165,7 @@
         "buildExcluded": false
       },
       "url": "https://jp.mercari.com/shops/product/2JbFpYneSBybimV7shL78p",
-      "checkedAt": "2026-12-22",
+      "checkedAt": "2026-12-23",
       "source": "mercari",
       "listingId": "2JbFpYneSBybimV7shL78p",
       "listingStatus": "販売中"
@@ -29471,17 +29475,17 @@
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "demo": false,
       "socket": "対象外",
       "memory": "対象外",
-      "revision": 0,
+      "revision": 1,
       "unknownPrice": false,
-      "checkedAt": "2026-12-22",
+      "checkedAt": "2026-12-23",
       "source": "mercari",
-      "listingStatus": "販売中",
-      "stockStatus": "販売中（12/22 16:30 JST枠確認）",
+      "listingStatus": "売り切れ",
+      "stockStatus": "売り切れ（12/23 10:00 JST枠、メルカリ公式詳細で販売終了確認）",
       "id": "mercari-m48882019324",
       "listingId": "m48882019324",
       "url": "https://jp.mercari.com/item/m48882019324",
@@ -29490,7 +29494,7 @@
       "price": 2300,
       "state": "中古。2026年4月購入、半年使用、汚れなしとの出品者記載。クランプ式の部品付属、VESAプレートは写真外だが付属と明記。",
       "damage": "グロメット式パーツなし。固定ネジ・六角レンチ・保持力の現状は未確認。",
-      "memo": "12/22 16:30 JST枠、メルカリ公式商品詳細で販売中・送料込確認。掲載写真でシルバーのアーム2段とクランプを確認。公式仕様 https://nbergonomic.jp/products/a5 ：17〜32型、2〜9kg、VESA75/100、天板厚20〜90mm、奥行約60mm。公式表示価格3,280円（送料別途、シルバー在庫未確認）。",
+      "memo": "12/22 16:30 JST枠、メルカリ公式商品詳細で販売中・送料込確認。掲載写真でシルバーのアーム2段とクランプを確認。公式仕様 https://nbergonomic.jp/products/a5 ：17〜32型、2〜9kg、VESA75/100、天板厚20〜90mm、奥行約60mm。公式表示価格3,280円（送料別途、シルバー在庫未確認）。 12/23 10:00 JST枠：公式詳細で販売終了を確認。成約・取引中・取り下げの内訳は不明。",
       "need": "VESA固定ネジと工具の有無、アームの保持力、設置先の天板厚と裏面スペースを確認。グロメット固定は不可。",
       "support": "VESA75×75/100×100、2〜9kg、17〜32型。クランプ式（天板20〜90mm、奥行60mm）。",
       "specs": "A5 / メカニカルスプリング / シルバー / VESA75・100 / 2〜9kg / クランプ",
@@ -29498,6 +29502,11 @@
         {
           "date": "2026-12-22",
           "price": 2300
+        },
+        {
+          "date": "2026-12-23",
+          "price": 2300,
+          "status": "売り切れ"
         }
       ],
       "compatibility": {
@@ -29801,7 +29810,7 @@
       "name": "GIGABYTE B850M DS3H ICE（V2表記・白基板、リビジョン要確認）",
       "cat": 1,
       "store": "メルカリ（個人出品）",
-      "price": 13000,
+      "price": 12800,
       "ship": 0,
       "travel": 0,
       "state": "中古、目立った傷や汚れなし。出品者は数十時間使用・BIOS F12e更新済と記載。説明の未使用表記とは矛盾するため中古として扱う。",
@@ -29810,7 +29819,7 @@
       "upgrade": "AM5",
       "warranty": "保証・初期不良対応未確認。",
       "damage": "実物写真の詳細、付属品・ソケットピン、取り外し前テスト未確認。",
-      "memo": "12/22 23:30 JST枠：公式メルカリ販売中、送料込み13,800円。評価良73悪1。V2表題だが説明にMB6765（旧版）の記述あり、リビジョン要確認。メーカー公式B850M DS3H ICEは白基板／白系ヒートシンク・スロット。V2新品ドスパラ18,980円送料込、PC4U20,800円。在庫あり表示。メルカリ成約V2中古16,000円、旧版未開封14,000円。Wi-Fiなし。同額帯のASRock B650M Pro X3D WiFiは黒基板/銀ヒートシンク・中古3ヶ月保証付き。 12/23 09:00 JST枠：13,800円→13,000円、送料込・販売中を公式詳細で再確認。",
+      "memo": "12/22 23:30 JST枠：公式メルカリ販売中、送料込み13,800円。評価良73悪1。V2表題だが説明にMB6765（旧版）の記述あり、リビジョン要確認。メーカー公式B850M DS3H ICEは白基板／白系ヒートシンク・スロット。V2新品ドスパラ18,980円送料込、PC4U20,800円。在庫あり表示。メルカリ成約V2中古16,000円、旧版未開封14,000円。Wi-Fiなし。同額帯のASRock B650M Pro X3D WiFiは黒基板/銀ヒートシンク・中古3ヶ月保証付き。 12/23 09:00 JST枠：13,800円→13,000円、送料込・販売中を公式詳細で再確認。 12/23 10:00 JST枠：13,000円→12,800円、販売中確認。",
       "need": "ソケットピン状態、PCB上のRev.番号、動作確認、付属品・保証、ケースのmATX対応およびAIO AM5金具。",
       "support": "AM5 Ryzen 7000/8000/9000、DDR5×4、EXPO/XMP、Q-Flash Plus、ARGB 5V×3。Rev.1.2の公式仕様 https://www.gigabyte.com/jp/Motherboard/B850M-DS3H-ICE-rev-12 と公式製品画像を照合。PCIe/M.2の帯域はCPU依存、ファン/ポンプ端子と電流許容は実リビジョンの説明書を確認。",
       "perf": "未判定",
@@ -29826,15 +29835,19 @@
         {
           "date": "2026-12-23",
           "price": 13000
+        },
+        {
+          "date": "2026-12-23",
+          "price": 12800
         }
       ],
       "demo": false,
-      "revision": 1,
+      "revision": 2,
       "category": "マザーボード",
       "socket": "AM5",
       "memory": "DDR5",
       "specs": "B850 / AM5 / MicroATX / DDR5×4 / 8+2+2 Twin Digital VRM / PCIe5.0 x16（7000/9000） / M.2×2 / 2.5GbE / Wi-Fiなし / 前面USB-C",
-      "stockStatus": "販売中（12/23 09:00 JST枠確認）",
+      "stockStatus": "販売中（12/23 10:00 JST枠、メルカリ公式詳細確認）",
       "compatibility": {
         "socket": "AM5",
         "memory": "DDR5",
