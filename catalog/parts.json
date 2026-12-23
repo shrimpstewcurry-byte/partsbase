@@ -1,5 +1,5 @@
 {
-  "count": 641,
+  "count": 642,
   "currency": "JPY",
   "parts": [
     {
@@ -30170,6 +30170,54 @@
       "source": "mercari",
       "listingId": "m16905654795",
       "listingStatus": "売り切れ"
+    },
+    {
+      "id": "mercari-m68942128024",
+      "name": "GIGABYTE B850M EAGLE WIFI6E ICE（白基板・Wi-Fi 6E）",
+      "cat": 1,
+      "store": "メルカリ（個人出品）",
+      "price": 15000,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古、出品者記載は約1か月使用・動作確認済み。",
+      "own": "未確保",
+      "bios": "出荷時BIOS未確認。Q-Flash Plus対応、実リビジョンに合ったBIOSを使用。",
+      "upgrade": "AM5",
+      "warranty": "箱に国内3年保証表示あり、購入証明・譲渡可否・初期不良対応は未確認。",
+      "damage": "掲載写真で白基板・元箱・ソケット拡大写真確認。大きなピンの乱れは見えないが全ピン無傷は未保証。AIO用らしきスタンドオフが残っており純正AM5固定金具、Wi-Fiアンテナ等付属品は不明。",
+      "memo": "12/23 22:00 JST枠：公式連携と販売ページで税込送料込15,000円・購入可能。栃木県1〜2日発送、本人確認済み、良123悪1。新品約22,590円（コジマネット表示）、同型中古成約14,500円と適正価格。既存DS3H ICE 11,800円より3,200円高いがWi-Fi6E/BT、ソケット拡大写真、明確な実型番、短期使用が利点。保証付店舗の過去13,980〜14,980円表示は現時点在庫未確認。",
+      "need": "Wi-Fiアンテナ・純正AM5固定具・バックプレート・M.2取付部品・元箱の内容、Rev番号/BIOSと動作確認範囲、保証を購入前確認。ケースのmicroATX対応とAIO金具を確認。",
+      "support": "AM5 Ryzen 7000/8000/9000、DDR5×4 EXPO/XMP、Q-Flash Plus、ARGB 5V×3、ファン端子Smart Fan 6。公式Rev.1.0 https://www.gigabyte.com/jp/Motherboard/B850M-EAGLE-WIFI6E-ICE-rev-10/sp で確認。CPUによりPCIe帯域異なる。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-23",
+          "price": 15000
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "マザーボード",
+      "socket": "AM5",
+      "memory": "DDR5",
+      "specs": "B850 / AM5 / microATX / DDR5×4 / 8+2+2 Twin digital VRM / PCIe5.0 x16（7000/9000） / M.2×2（Gen5/Gen4） / 2.5GbE / Wi-Fi 6E+BT / フロントUSB-C",
+      "stockStatus": "販売中（12/23 22:00 JST枠確認）",
+      "compatibility": {
+        "socket": "AM5",
+        "memory": "DDR5",
+        "bios": "未確認、Q-Flash Plus対応",
+        "support": "MicroATX、Ryzen 7000/8000/9000、DDR5、ARGB5V",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m68942128024",
+      "checkedAt": "2026-12-23",
+      "source": "mercari",
+      "listingId": "m68942128024",
+      "listingStatus": "販売中"
     }
   ]
 }
