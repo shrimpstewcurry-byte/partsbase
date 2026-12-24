@@ -28818,13 +28818,13 @@
       "upgrade": "対象外",
       "warranty": "返品・初期不良対応の個別記載なし。",
       "damage": "目立った傷や汚れなし（出品者記載）。",
-      "memo": "12/21 21:00 JST枠：メルカリ公式詳細と販売ページで購入可、8,999円送料込。型番14.16.ZRW32080、AZW（Samsungチップと出品者記載）。2枚現物写真あり、動作確認方法・テスト画像なし。出品者本人確認済、良い401/悪い0。以前のGoldkey8,500円は販売終了。Samsung純正2400 7,900円も動作記載あり、ただし1,099円差で3200定格を優先。 22:00 JST枠：公式詳細で送料込8,899円へ値下げ確認。",
+      "memo": "12/21 21:00 JST枠：メルカリ公式詳細と販売ページで購入可、8,999円送料込。型番14.16.ZRW32080、AZW（Samsungチップと出品者記載）。2枚現物写真あり、動作確認方法・テスト画像なし。出品者本人確認済、良い401/悪い0。以前のGoldkey8,500円は販売終了。Samsung純正2400 7,900円も動作記載あり、ただし1,099円差で3200定格を優先。 22:00 JST枠：公式詳細で送料込8,899円へ値下げ確認。 12/25 00:30 JST枠：8,799円で販売終了（メルカリ公式商品ステータス sold）。",
       "need": "受取評価前に16GB認識・メモリテスト。実速度はLenovo機最大2933、SPD・保証未確認。",
       "support": "DDR4 SO-DIMM 260ピン・1.2V、ノートPC用。UDIMMやDDR5とは非互換。3200 MT/sはモジュール定格で、実速度は機器の上限まで。IdeaPad Gaming 3 15IMH05のi7-10750H構成はLenovo仕様でDDR4-2933。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -28841,12 +28841,12 @@
         }
       ],
       "demo": false,
-      "revision": 2,
+      "revision": 3,
       "category": "メモリ",
       "socket": "対象外",
       "memory": "DDR4-3200 SO-DIMM 8GB×2",
       "specs": "AZW 14.16.ZRW32080 / DDR4-3200 / SO-DIMM 260ピン / 8GB×2",
-      "stockStatus": "販売中（12/22 10:30 JST枠、8,799円に値下げ）",
+      "stockStatus": "売り切れ（12/25 00:30 JST枠、メルカリ公式販売状況確認）",
       "compatibility": {
         "socket": "対象外",
         "memory": "DDR4-3200 SO-DIMM",
@@ -28855,10 +28855,10 @@
         "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m78072759276",
-      "checkedAt": "2026-12-22",
+      "checkedAt": "2026-12-25",
       "source": "mercari",
       "listingId": "m78072759276",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "yahoo-z740680042",
