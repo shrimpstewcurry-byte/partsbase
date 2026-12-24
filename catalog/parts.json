@@ -1,5 +1,5 @@
 {
-  "count": 644,
+  "count": 645,
   "currency": "JPY",
   "parts": [
     {
@@ -30361,6 +30361,54 @@
       "socket": "対象外",
       "memory": "対象外",
       "specs": "Biwin NV3500 / BNV3500512G-RGX / 512GB / M.2 2280 NVMe PCIe Gen3×4"
+    },
+    {
+      "id": "mercari-m61983184616",
+      "name": "Samsung DDR5-5600 UDIMM 16GB（8GB×2・1Rx16）",
+      "cat": 3,
+      "store": "メルカリ",
+      "price": 24000,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古、メモリ交換による取り外し品と出品者記載。動作試験画像・同一型番の現物照合は未確認。",
+      "own": "未確保",
+      "bios": "実動作速度はCPU・BIOS構成依存",
+      "upgrade": "32GB化は同型増設より16GB×2を推奨する場合あり",
+      "warranty": "保証・初期不良対応の個別記載なし。",
+      "damage": "目立った傷や汚れなし（出品者記載）",
+      "memo": "12/24 21:00 JST枠に販売中・送料込みを公式詳細で確認。出品者説明：型番M323R1GB4PB0-CWM00、8GB×2、メモリ入替えで余った品。良133/悪0、1～2日発送。現在の16GB DDR5高騰下で比較的安いが、32GB化なら16GB×1購入も比較。",
+      "need": "型番・枚数・動作確認、可能ならMemTest86結果を購入前に確認。",
+      "support": "DDR5-5600 UDIMM 288ピン 8GB×2（合計16GB）、1Rx16、PC5-5600B。DDR4/SO-DIMM非互換。AM5対応DDR5スロット、実動作速度はCPU・BIOS・メモリ構成に依存。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-24",
+          "price": 24000
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "メモリ",
+      "socket": "AM5のDDR5対応マザーボード",
+      "memory": "DDR5-5600 UDIMM 8GB×2",
+      "specs": "Samsung M323R1GB4PB0-CWM00（出品者記載） / DDR5-5600 / UDIMM / 8GB×2 / 1Rx16",
+      "stockStatus": "販売中（12/24 21:00 JST枠確認）",
+      "compatibility": {
+        "socket": "AM5",
+        "memory": "DDR5-5600 UDIMM",
+        "bios": "CPU・BIOSに依存",
+        "support": "DDR5-5600 UDIMM 288ピン 8GB×2（合計16GB）、1Rx16、PC5-5600B。DDR4/SO-DIMM非互換。AM5対応DDR5スロット、実動作速度はCPU・BIOS・メモリ構成に依存。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m61983184616",
+      "checkedAt": "2026-12-24",
+      "source": "mercari",
+      "listingId": "m61983184616",
+      "listingStatus": "販売中"
     }
   ]
 }
