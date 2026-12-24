@@ -1,5 +1,5 @@
 {
-  "count": 646,
+  "count": 647,
   "currency": "JPY",
   "parts": [
     {
@@ -30472,6 +30472,55 @@
       "source": "mercari",
       "listingId": "m13284153094",
       "listingStatus": "販売中"
+    },
+    {
+      "id": "offmall-6598080",
+      "name": "ASRock B650M Pro RS（黒基板・白銀ヒートシンク）",
+      "cat": 1,
+      "store": "ハードオフ行田店（オフモール）",
+      "price": 11000,
+      "ship": 800,
+      "travel": 0,
+      "state": "中古Bランク、商品ページでカート表示・店頭併売。実物写真で白銀のヒートシンク・黒基板、箱を確認。",
+      "own": "未確保",
+      "bios": "出荷版未確認／BIOS Flashback対応",
+      "upgrade": "AM5",
+      "warranty": "店舗記載の3ヶ月保証",
+      "damage": "Bランク。ソケットカバー付きでピンの詳細・テスト内容は未確認。",
+      "memo": "12/25 03:30 JST枠：公式商品ページで11,000円、埼玉県選択時の参考送料800円、計11,800円、カート表示ありを確認。店舗受取は11,000円（行田店）。WEB No.2014120000109476。店舗3ヶ月保証・発送目安1〜2日。全白ではないが白銀ヒートシンクが大きい。登録済み白基板B850M DS3H ICEと同額で保証の点が強み。メーカー公式 https://www.asrock.com/MB/AMD/B650M%20Pro%20RS/index.jp.asp 。店頭併売のため確保・実送料は注文時に最終確認。",
+      "need": "実物ソケットピン、付属品、動作確認範囲・出荷BIOSを確認。ケースmATX対応、AIOのAM5金具とポンプ接続確認。",
+      "support": "AMD AM5 Ryzen 7000/8000/9000（BIOS・CPUによる）、DDR5×4、EXPO/XMP、BIOS Flashback、PCIe4.0 x16、M.2×3、前面USB-C、2.5GbE、5V ARGB対応。Wi-Fi非搭載。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-25",
+          "price": 11000
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "マザーボード",
+      "socket": "AM5",
+      "memory": "DDR5",
+      "specs": "B650 / AM5 / microATX / DDR5×4 / 8+2+1 Dr.MOS / PCIe4.0 x16 / M.2×3（Gen5x4/Gen4x4/Gen4x2） / 2.5GbE / Wi-Fiなし / 前面USB-C",
+      "stockStatus": "販売中（12/25 03:30 JST枠、公式カート表示・店頭併売）",
+      "compatibility": {
+        "socket": "AM5",
+        "memory": "DDR5",
+        "bios": "出荷版未確認／BIOS Flashback対応",
+        "support": "Ryzen 7000/8000/9000・DDR5／microATX・5V ARGB対応。",
+        "buildExcluded": false
+      },
+      "url": "https://netmall.hardoff.co.jp/product/6598080/",
+      "checkedAt": "2026-12-25",
+      "source": "offmall",
+      "listingId": "6598080",
+      "listingStatus": "販売中",
+      "shippingNote": "埼玉県選択時の参考送料800円。店頭受取は送料0円。"
     }
   ]
 }
