@@ -1,5 +1,5 @@
 {
-  "count": 647,
+  "count": 648,
   "currency": "JPY",
   "parts": [
     {
@@ -30521,6 +30521,54 @@
       "listingId": "6598080",
       "listingStatus": "販売中",
       "shippingNote": "埼玉県選択時の参考送料800円。店頭受取は送料0円。"
+    },
+    {
+      "id": "mercari-m66331840307",
+      "name": "SanDisk Ultra 3D 500GB SATA SSD（健康度98%・使用22,131時間）",
+      "cat": 4,
+      "store": "メルカリ（個人出品）",
+      "price": 5980,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古、掲載CrystalDiskInfoで正常98%、使用22,131時間、ホスト書込12,356GB。",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "保証・返品条件の個別記載なし。",
+      "damage": "出品者表記：目立った傷や汚れなし。表裏・診断画像あり。",
+      "memo": "12/25 07:00 JST枠：メルカリ公式詳細と掲載写真で販売中、送料込み5,980円。CrystalDiskInfoで正常98%、使用22,131h、電源投入1,365回、ホスト読込12,053GB、書込12,356GB、NAND書込4,963GB。代替処理・訂正不能・CRC・書込/消去失敗・コマンドタイムアウト各0。現物ラベルと診断のシリアル1944G2456613が一致。長時間稼働は注意、速度実測未確認。出品者良902・悪1、発送1〜2日、岩手県。既報860 EVO 6,500円(99%、10,763h)より520円安い。",
+      "need": "長時間稼働を考慮。保証・返品条件は未確認、受取後SMARTと読み書き再確認。",
+      "support": "2.5インチSATA。SATAデータケーブルとSATA電源が必要。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-25",
+          "price": 5980
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "SSD／HDD",
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "SanDisk Ultra 3D / SDSSDH3-500G / 500GB / 2.5インチ SATA 6Gb/s",
+      "stockStatus": "販売中（12/25 07:00 JST枠、メルカリ公式詳細・掲載写真確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "2.5インチSATA。SATAデータケーブルとSATA電源が必要。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m66331840307",
+      "checkedAt": "2026-12-25",
+      "source": "mercari",
+      "listingId": "m66331840307",
+      "listingStatus": "販売中"
     }
   ]
 }
