@@ -1,5 +1,5 @@
 {
-  "count": 643,
+  "count": 644,
   "currency": "JPY",
   "parts": [
     {
@@ -30293,6 +30293,54 @@
       "source": "mercari",
       "listingId": "m79090459823",
       "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-m50410938123",
+      "store": "メルカリ（個人出品）",
+      "ship": 0,
+      "travel": 0,
+      "own": "未確保",
+      "damage": "目立った傷や汚れなし（出品者記載）",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-24",
+          "price": 8499
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "stockStatus": "販売中（12/24 18:00 JST枠確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "M.2 2280 NVMe、PCIe Gen3×4。SATA専用M.2には非対応。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m50410938123",
+      "checkedAt": "2026-12-24",
+      "source": "mercari",
+      "listingStatus": "販売中",
+      "listingId": "m50410938123",
+      "name": "Biwin NV3500 512GB NVMe（健康度99%・269時間）",
+      "cat": 4,
+      "category": "SSD／HDD",
+      "price": 8499,
+      "state": "中古・動作確認済み。CrystalDiskInfoの現物一致：健康度99%、269時間、総書込3680GB・総読込3722GB、電源投入100回、アンセーフシャットダウン7回、クリティカル警告・データエラー・エラーログ各0。",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "メーカー保証・個別返品条件は未確認。",
+      "memo": "12/24 18:00 JST枠、販売中・送料込み確認。S/N BSAC36120202884が現物ラベルと診断画像で一致。箱あり。埼玉県発送、4～7日で発送。",
+      "need": "受取後にSMART・速度を確認、保証条件は購入前に確認推奨。",
+      "support": "M.2 2280 NVMe、PCIe Gen3×4。SATA専用M.2には非対応。",
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "Biwin NV3500 / BNV3500512G-RGX / 512GB / M.2 2280 NVMe PCIe Gen3×4"
     }
   ]
 }
