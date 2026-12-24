@@ -30265,39 +30265,44 @@
       "upgrade": "対象外",
       "warranty": "保証・返品条件の個別記載なし。",
       "damage": "出品者表記：目立った傷や汚れなし。現物表裏と診断画像あり。",
-      "memo": "12/24 07:30 JST枠：メルカリ公式詳細で販売中、5,980円送料込み。掲載写真で実物と診断のシリアル一致。SMART健康度97%、使用17,203h、電源投入1,787回、ホスト読込16,748GB、書込16,537GB、NAND書込5,962GB。代替処理・訂正不能・CRC・書込/消去失敗各0、コマンドタイムアウト生値4。TxBENCHドライブ情報でSATA Gen3認識、速度実測値は未確認。既報のX400 6,999円（100%、881h）より1,019円安いが長時間使用。出品者良901・悪1、発送1〜2日、岩手県。",
+      "memo": "12/24 07:30 JST枠：メルカリ公式詳細で販売中、5,980円送料込み。掲載写真で実物と診断のシリアル一致。SMART健康度97%、使用17,203h、電源投入1,787回、ホスト読込16,748GB、書込16,537GB、NAND書込5,962GB。代替処理・訂正不能・CRC・書込/消去失敗各0、コマンドタイムアウト生値4。TxBENCHドライブ情報でSATA Gen3認識、速度実測値は未確認。既報のX400 6,999円（100%、881h）より1,019円安いが長時間使用。出品者良901・悪1、発送1〜2日、岩手県。 12/24 20:00 JST枠：売り切れを確認（19:30枠は販売中）。",
       "need": "長時間使用とコマンドタイムアウト4を考慮、保証・返品条件確認、受取後SMART・読み書き再確認。",
       "support": "2.5インチSATA。SATAデータケーブルとSATA電源が必要。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
           "date": "2026-12-24",
           "price": 5980
+        },
+        {
+          "date": "2026-12-24",
+          "price": 5980,
+          "status": "売り切れ"
         }
       ],
       "demo": false,
-      "revision": 0,
+      "revision": 1,
       "category": "SSD／HDD",
       "socket": "対象外",
       "memory": "対象外",
       "specs": "SanDisk Ultra 3D / SDSSDH3-500G / 500GB / 2.5インチ SATA 6Gb/s",
-      "stockStatus": "販売中（12/24 07:30 JST枠、メルカリ公式詳細確認）",
+      "stockStatus": "売り切れ（12/24 20:00 JST枠、メルカリ公式詳細確認）",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
         "bios": "対象外",
         "support": "2.5インチSATA。SATAデータケーブルとSATA電源が必要。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m79090459823",
       "checkedAt": "2026-12-24",
       "source": "mercari",
       "listingId": "m79090459823",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "mercari-m50410938123",
