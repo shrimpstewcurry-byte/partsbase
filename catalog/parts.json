@@ -29373,39 +29373,44 @@
       "upgrade": "対象外",
       "warranty": "保証・返品条件の個別記載なし。",
       "damage": "現物写真あり。",
-      "memo": "12/22 13:30 JST枠、メルカリ公式詳細で販売中・送料込み。SMART写真で電源投入135回、予期せぬ電源断3回、代替処理・訂正不能・CRC・書込失敗・消去失敗各0を確認。2.5インチSATAでNVMeではない。メーカー仕様：https://content.crucial.com/content/dam/crucial/ssd-products/mx300-full/flyer/crucial-mx300-ssd-full-productflyer-a4-ja.pdf 。既報NVMe 512GB 7,980円は速度重視なら有力。",
+      "memo": "12/22 13:30 JST枠、メルカリ公式詳細で販売中・送料込み。SMART写真で電源投入135回、予期せぬ電源断3回、代替処理・訂正不能・CRC・書込失敗・消去失敗各0を確認。2.5インチSATAでNVMeではない。メーカー仕様：https://content.crucial.com/content/dam/crucial/ssd-products/mx300-full/flyer/crucial-mx300-ssd-full-productflyer-a4-ja.pdf 。既報NVMe 512GB 7,980円は速度重視なら有力。 12/24 23:30 JST枠：7,500円で販売終了を確認（23:00枠は販売中）。",
       "need": "2.5インチSATA接続。購入前に保証・返品条件を確認、受取後はSMART・読み書きを再確認。",
       "support": "2.5インチSATA。SATAデータケーブルとSATA電源が必要。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
           "date": "2026-12-22",
           "price": 7500
+        },
+        {
+          "date": "2026-12-24",
+          "price": 7500,
+          "status": "売り切れ"
         }
       ],
       "demo": false,
-      "revision": 0,
+      "revision": 1,
       "category": "SSD／HDD",
       "socket": "対象外",
       "memory": "対象外",
       "specs": "Crucial MX300 / CT525MX300SSD1 / 525GB / 2.5インチ SATA 6Gb/s / 7mm",
-      "stockStatus": "販売中（12/22 13:30 JST枠、メルカリ公式詳細確認）",
+      "stockStatus": "売り切れ（12/24 23:30 JST枠、メルカリ公式詳細確認）",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
         "bios": "対象外",
         "support": "2.5インチSATA。SATAデータケーブルとSATA電源が必要。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m92338879394",
-      "checkedAt": "2026-12-22",
+      "checkedAt": "2026-12-24",
       "source": "mercari",
       "listingId": "m92338879394",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "yahoo-z753362526",
