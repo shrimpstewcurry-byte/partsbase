@@ -27037,13 +27037,13 @@
       "upgrade": "換装時は適合確認",
       "warranty": "記載なし。",
       "damage": "状態欄はやや傷や汚れあり。",
-      "memo": "12/20 01:00 JST枠、メルカリ公式連携で送料込み75,000円・販売中。メルカリ公式連携で販売中・送料込み。出品者によればWindows 11 Pro起動、ゲーム使用実績あり。12/19の掲載値はNVMe健康96%・6,408時間、HDD正常・12,138時間。初期化予定。電源型番、GPU負荷テスト結果、OS認証、保証は未確認。付属品なし。",
+      "memo": "12/20 01:00 JST枠、メルカリ公式連携で送料込み75,000円・販売中。メルカリ公式連携で販売中・送料込み。出品者によればWindows 11 Pro起動、ゲーム使用実績あり。12/19の掲載値はNVMe健康96%・6,408時間、HDD正常・12,138時間。初期化予定。電源型番、GPU負荷テスト結果、OS認証、保証は未確認。付属品なし。 12/25 13:00 JST、メルカリ公式連携soldおよび実ページの「売り切れました」を確認。表示価格75,000円。履歴保存のため掲載対象から除外。",
       "need": "電源コードを用意。電源型番とWindows認証、初期不良対応を確認。",
       "support": "完成品LEVEL∞。電源型番・容量とケース内の寸法は換装前に確認。電源コードを含め付属品なし。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -27056,23 +27056,23 @@
         }
       ],
       "demo": false,
-      "revision": 1,
+      "revision": 2,
       "socket": "LGA1151（第9世代）",
       "memory": "DDR4 32GB（16GB×2）",
       "specs": "Core i7-9700 / RTX 2070 SUPER 8GB / DDR4 32GB / FIKWOT FX991 NVMe 500GB + 東芝HDD 2TB / Blu-ray / Windows 11 Pro（出品者記載）",
-      "stockStatus": "販売中（12/20 01:00 JST枠確認）",
+      "stockStatus": "売り切れ（12/25 13:00 JST確認）",
       "compatibility": {
         "socket": "LGA1151（第9世代）",
         "memory": "DDR4 32GB",
         "bios": "未確認",
         "support": "完成品LEVEL∞。電源型番・容量とケース内の寸法は換装前に確認。電源コードを含め付属品なし。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m46696879023",
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-12-25",
       "source": "mercari",
       "listingId": "m46696879023",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "mercari-m83501457819",
