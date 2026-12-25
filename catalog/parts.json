@@ -30439,13 +30439,13 @@
       "upgrade": "対象外",
       "warranty": "保証・返品条件の個別記載なし。",
       "damage": "出品者表記：目立った傷や汚れなし。箱・本体と診断画像あり。",
-      "memo": "12/24 22:00 JST枠：メルカリ公式詳細と掲載写真で販売中、送料込み6,500円。CrystalDiskInfo画像：正常99%、使用10,763h、電源投入7,407回、ホスト書込17,199GB、代替処理・訂正不能・CRC・書込／消去失敗・不良ブロック各0。診断シリアルS4FNNE0M734754B、本体裏面写真なしのためシリアル一致は未確認。速度実測なし。出品者良138・悪1、発送4〜7日。",
+      "memo": "12/24 22:00 JST枠：メルカリ公式詳細と掲載写真で販売中、送料込み6,500円。CrystalDiskInfo画像：正常99%、使用10,763h、電源投入7,407回、ホスト書込17,199GB、代替処理・訂正不能・CRC・書込／消去失敗・不良ブロック各0。診断シリアルS4FNNE0M734754B、本体裏面写真なしのためシリアル一致は未確認。速度実測なし。出品者良138・悪1、発送4〜7日。 12/25 16:00 JST枠：公式商品詳細 sold、販売ページに「売り切れました」と表示。販売対象から除外、履歴は保持。",
       "need": "現物シリアル一致・保証／返品条件を確認。受取後SMART・読み書き再確認。",
       "support": "2.5インチSATA。SATAデータケーブルとSATA電源が必要。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -30454,24 +30454,24 @@
         }
       ],
       "demo": false,
-      "revision": 0,
+      "revision": 1,
       "category": "SSD／HDD",
       "socket": "対象外",
       "memory": "対象外",
       "specs": "Samsung 860 EVO / 500GB / 2.5インチ SATA 6Gb/s",
-      "stockStatus": "販売中（12/24 22:00 JST枠、メルカリ公式詳細・掲載写真確認）",
+      "stockStatus": "売り切れ（12/25 16:00 JST枠、メルカリ公式詳細・販売ページ確認）",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
         "bios": "対象外",
         "support": "2.5インチSATA。SATAデータケーブルとSATA電源が必要。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m13284153094",
-      "checkedAt": "2026-12-24",
+      "checkedAt": "2026-12-25",
       "source": "mercari",
       "listingId": "m13284153094",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "offmall-6598080",
