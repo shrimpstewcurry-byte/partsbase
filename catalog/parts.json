@@ -1,5 +1,5 @@
 {
-  "count": 651,
+  "count": 652,
   "currency": "JPY",
   "parts": [
     {
@@ -30686,13 +30686,13 @@
       "upgrade": "対象外",
       "warranty": "出品者保証・メーカー保証の適用未確認。",
       "damage": "目立った傷や汚れなし（出品者記載）。",
-      "memo": "12/25 17:30 JST枠：メルカリ公式詳細・販売ページで販売中、送料込み8,000円。CrystalDiskInfo正常100%、580h、書込6,695GB・読込5,894GB、クリティカル警告／データエラー／エラーログ各0。ラベルと診断画像のシリアル一致。PCIe Gen3 x2 NVMe（公式データシートで2280確認）、速度実測なし。出品者レビュー93件、本人確認済み。2〜3日で発送。",
+      "memo": "12/25 17:30 JST枠：メルカリ公式詳細・販売ページで販売中、送料込み8,000円。CrystalDiskInfo正常100%、580h、書込6,695GB・読込5,894GB、クリティカル警告／データエラー／エラーログ各0。ラベルと診断画像のシリアル一致。PCIe Gen3 x2 NVMe（公式データシートで2280確認）、速度実測なし。出品者レビュー93件、本人確認済み。2〜3日で発送。 12/25 19:00 JST枠：公式詳細でsold、販売ページで「売り切れました」を確認。",
       "need": "受取後にSMARTと速度確認。保証条件は購入前に確認推奨。",
       "support": "M.2 2280 PCIe Gen3 x2 NVMe B+M。SATA専用M.2には非対応。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -30701,23 +30701,71 @@
         }
       ],
       "demo": false,
-      "revision": 1,
+      "revision": 2,
       "category": "SSD／HDD",
       "socket": "対象外",
       "memory": "対象外",
       "specs": "WD PC SN520 / SDAPNUW-512G-1006 / 512GB / M.2 2280 PCIe Gen3 x2 NVMe",
-      "stockStatus": "販売中（12/25 17:30 JST枠確認）",
+      "stockStatus": "売り切れ（12/25 19:00 JST枠確認）",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
         "bios": "対象外",
         "support": "M.2 2280 PCIe Gen3 x2 NVMe B+M。SATA専用M.2には非対応。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m46963435120",
       "checkedAt": "2026-12-25",
       "source": "mercari",
       "listingId": "m46963435120",
+      "listingStatus": "売り切れ"
+    },
+    {
+      "id": "mercari-m20904842181",
+      "name": "AMD Ryzen 7 5700X3D（Prime95 30分正常との記載）",
+      "cat": 0,
+      "category": "CPU",
+      "store": "メルカリ（個人出品）",
+      "price": 47000,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古。取り外しまで正常、12/15 Prime95全スレッド約30分・エラー0、WHEA0との出品者記載。試験画像はなし。",
+      "own": "未確保",
+      "bios": "ASUS PRIME B550M-A BIOS 2803以降",
+      "upgrade": "AM4",
+      "warranty": "CPU本体のみ、メーカー・出品者保証未確認。",
+      "damage": "掲載表裏写真あり。大きなピン曲がりは見えないが精細な確認は不可。",
+      "memo": "12/25 19:00 JST枠：メルカリ公式詳細と販売ページで販売中、送料込47,000円。ASUS TUF B450M-PRO GAMING BIOS4622で使用、12/15にPrime95全スレッド約30分エラー0・WHEA0と記載。実測画像なし。CPU写真表裏あり、Ryzen9の箱は代用とのこと。評価48/悪0、本人確認済。発送2〜3日。登録済Yahoo44,000円より3,000円高いがストレス試験の記載が具体的な比較候補。",
+      "need": "購入前にPrime95・WHEA試験画像、CPU刻印・全ピン・初期不良対応を確認。受取評価前に動作確認。",
+      "support": "AM4 / DDR4 / 8C16T / 96MB L3 / 105W / 内蔵GPUなし・クーラー別途",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-25",
+          "price": 47000
+        }
+      ],
+      "demo": false,
+      "revision": 1,
+      "socket": "AM4",
+      "memory": "DDR4",
+      "specs": "AMD Ryzen 7 5700X3D / 100-000001503 / 8C16T / 3.0〜4.1GHz / L3 96MB / 105W / AM4",
+      "stockStatus": "販売中（12/25 19:00 JST枠確認）",
+      "compatibility": {
+        "socket": "AM4",
+        "memory": "DDR4",
+        "bios": "ASUS PRIME B550M-A BIOS 2803以降",
+        "support": "AM4 / DDR4 / 8C16T / 96MB L3 / 105W / 内蔵GPUなし・クーラー別途",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m20904842181",
+      "checkedAt": "2026-12-25",
+      "source": "mercari",
+      "listingId": "m20904842181",
       "listingStatus": "販売中"
     }
   ]
