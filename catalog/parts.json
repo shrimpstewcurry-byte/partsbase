@@ -1,5 +1,5 @@
 {
-  "count": 649,
+  "count": 650,
   "currency": "JPY",
   "parts": [
     {
@@ -30622,6 +30622,55 @@
       "source": "mercari",
       "listingId": "m24883576141",
       "listingStatus": "販売中"
+    },
+    {
+      "id": "offmall-6791479",
+      "name": "MSI PRO B650-S（黒基板・ATX・3ヶ月保証、低価格代替）",
+      "cat": 1,
+      "store": "ハードオフ大阪大正店（オフモール）",
+      "price": 7700,
+      "ship": 1200,
+      "travel": 0,
+      "state": "中古Bランク。掲載実物写真でPCB表記PRO B650-S・AM5ソケットを確認。カート表示あり、店頭併売。",
+      "own": "未確保",
+      "bios": "出荷BIOS未確認／Flash BIOS Button対応",
+      "upgrade": "AM5",
+      "warranty": "店舗記載：3ヶ月保証",
+      "damage": "Bランク。ソケット写真では大きなピンの乱れは見当たらないが、微細な曲がり・動作検査範囲は未確認。",
+      "memo": "12/25 17:00 JST枠：公式商品ページで7,700円、埼玉県選択時の参考送料1,200円、計8,900円、カート表示を確認。WEB No.1011230000007973。I/OパネルとCPUクーラー付き、発送3〜4日。店舗説明のAMD B560はPCB表記およびMSI公式B650仕様と不一致。黒基板・黒ヒートシンク・フルATXで白microATX候補の代替にはケース互換要確認。行田B650M Pro RS 11,800円届より2,900円安い。メーカー公式 https://www.msi.com/Motherboard/PRO-B650-S/Specification 。",
+      "need": "3,000円のピラーレスケースへのフルATX装着可否（未確認）、BIOS、保証範囲、ソケット詳細、付属品を確認。MSI FORGE 340RはATX対応。",
+      "support": "AM5 Ryzen 7000/8000/9000（BIOS・CPUによる）、DDR5×4、EXPO、Flash BIOS Button、PCIe4.0 x16、M.2×2、2.5GbE、前面USB-C、5V ARGB×2、CPU/Pump/SYSファン端子。Wi-Fi無し。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-25",
+          "price": 7700
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "マザーボード",
+      "socket": "AM5",
+      "memory": "DDR5",
+      "specs": "B650 / AM5 / ATX / DDR5×4 / PCIe4.0 x16 / M.2×2 / 2.5GbE / Wi-Fiなし",
+      "stockStatus": "販売中（12/25 17:00 JST枠、公式カート表示・店頭併売）",
+      "compatibility": {
+        "socket": "AM5",
+        "memory": "DDR5",
+        "bios": "出荷版未確認／Flash BIOS Button対応",
+        "support": "AM5・DDR5／ATX。mATX専用ケース不可。5V ARGB対応。",
+        "buildExcluded": false
+      },
+      "url": "https://netmall.hardoff.co.jp/product/6791479/",
+      "checkedAt": "2026-12-25",
+      "source": "offmall",
+      "listingId": "6791479",
+      "listingStatus": "販売中",
+      "shippingNote": "埼玉県選択時の参考送料1,200円。実送料・在庫は注文時に最終確認。"
     }
   ]
 }
