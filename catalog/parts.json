@@ -1,5 +1,5 @@
 {
-  "count": 654,
+  "count": 656,
   "currency": "JPY",
   "parts": [
     {
@@ -30863,6 +30863,102 @@
       "checkedAt": "2026-12-25",
       "source": "mercari",
       "listingId": "m15237146745",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-m80017931812",
+      "name": "WD PC SN520 512GB NVMe（健康度100%・使用25時間）",
+      "cat": 4,
+      "store": "メルカリ（個人出品）",
+      "price": 8200,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古・未使用に近い（出品者記載）。CrystalDiskInfo正常100%、使用25時間、ホスト書込93GB・読込44GB。クリティカル警告・データエラー・エラーログ各0。",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "保証・返品条件未確認。",
+      "damage": "未使用に近い（出品者記載）。",
+      "memo": "12/25 23:30 JST枠：メルカリ公式詳細・販売ページで販売中、送料込み8,200円。掲載写真の診断結果および現物ラベルのシリアル2030B8801912が一致。説明欄-1008だが写真と診断は-1006。PCIe Gen3 x2、温度51℃（撮影時）。出品者良470・悪1、1〜2日で発送。速度実測なし。",
+      "need": "受取後に現物シリアル・SMART・速度確認。保証条件は購入前に確認推奨。",
+      "support": "M.2 2280 PCIe Gen3 x2 NVMe B+M。SATA専用M.2には非対応。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-25",
+          "price": 8200
+        }
+      ],
+      "demo": false,
+      "revision": 1,
+      "category": "SSD／HDD",
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "WD PC SN520 / SDAPNUW-512G-1006 / 512GB / M.2 2280 PCIe Gen3 x2 NVMe",
+      "stockStatus": "販売中（12/25 23:30 JST枠確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "M.2 2280 PCIe Gen3 x2 NVMe B+M。SATA専用M.2には非対応。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m80017931812",
+      "checkedAt": "2026-12-25",
+      "source": "mercari",
+      "listingId": "m80017931812",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-m93523323246",
+      "name": "Samsung PM981 512GB NVMe（健康度100%・使用102時間）",
+      "cat": 4,
+      "store": "メルカリ（個人出品）",
+      "price": 8300,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古。CrystalDiskInfo正常100%、使用102時間、ホスト書込2,749GB、読込1,880GB。クリティカル警告・データエラー0、エラーログ12（16進0C、原因不明）。",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "出品者は基本返品不可と記載。メーカー保証未確認。",
+      "damage": "目立った傷や汚れなし（出品者記載）。",
+      "memo": "12/25 23:30 JST枠：メルカリ公式詳細・販売ページで販売中、送料込み8,300円。掲載写真のCrystalDiskInfoと現物ラベルのシリアル一致。警告およびメディア・データ整合性エラー0だがエラーログ12、原因不明。出品者良93・悪0、2〜3日で発送。速度実測なし。",
+      "need": "受取後に現物シリアル・SMART・速度確認。保証条件は購入前に確認推奨。",
+      "support": "M.2 2280 PCIe Gen3 x4 NVMe。SATA専用M.2には非対応。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-25",
+          "price": 8300
+        }
+      ],
+      "demo": false,
+      "revision": 1,
+      "category": "SSD／HDD",
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "Samsung PM981 / MZ-VLB512A / 512GB / M.2 2280 PCIe Gen3 x4 NVMe",
+      "stockStatus": "販売中（12/25 23:30 JST枠確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "M.2 2280 PCIe Gen3 x4 NVMe。SATA専用M.2には非対応。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m93523323246",
+      "checkedAt": "2026-12-25",
+      "source": "mercari",
+      "listingId": "m93523323246",
       "listingStatus": "販売中"
     }
   ]
