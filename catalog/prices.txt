@@ -1,4 +1,4 @@
-PartsBase 577件（円） 同期 2026-12-25T09:52:02+00:00
+PartsBase 574件（円） 同期 2026-12-25T10:12:00+00:00
 ASRock B550M Phantom Gaming 4｜7980｜ドスパラ通販
 MONTECH XR (W-DP) White · 白ガラスATXケース｜6980｜ドスパラ通販
 ASRock B650M Pro X3D WiFi（黒基板・銀ヒートシンク）｜12980｜ドスパラ通販（鹿児島アクロスプラザ与次郎店）
@@ -569,10 +569,7 @@ Logitec ポータブルDVDドライブ｜3300｜ハードオフ 草加店
 AVerMedia GC550 PLUS LGX2｜4400｜ハードオフ 草加店
 CUSU C300 512GB｜6899｜Yahoo!フリマ
 SK hynix DDR4-3200 SO-DIMM 16GB（8GB×2）｜9000｜Yahoo!フリマ
-AMD Ryzen 7 5700X3D（バルク・MemTest86+写真あり）｜44000｜Yahoo!フリマ（個人出品）
-AMD Ryzen 5 7600X（FF14/FF15ベンチ完走記載）｜17800｜Yahoo!フリマ（個人出品）
 AMD Ryzen 5 7500F（動作確認1回と表記・バルク）｜15500｜Yahoo!フリマ（個人出品）
-AMD Ryzen 5 5600X（未使用表記・バルク・グリス付き）｜15800｜Yahoo!フリマ（個人出品）
 AMD Ryzen 7 5800X3D 10th Anniversary Edition BOX（新品未開封・納品書コピー）｜49999｜Yahoo!フリマ（個人出品）
 Samsung DDR4-3200 SO-DIMM 16GB（8GB×2・1Rx8・MemTest86 3周PASS）｜9800｜Yahoo!フリマ
 AMD Ryzen 7 5800X3D 10th Anniversary Edition（未開封・納品書付き）｜49999｜Yahoo!フリマ（個人出品）
