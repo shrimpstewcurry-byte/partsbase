@@ -1,5 +1,5 @@
 {
-  "count": 653,
+  "count": 654,
   "currency": "JPY",
   "parts": [
     {
@@ -30816,6 +30816,54 @@
       "source": "mercari",
       "listingId": "m74137332479",
       "listingStatus": "売り切れ"
+    },
+    {
+      "id": "mercari-m15237146745",
+      "name": "AMD Ryzen 5 8400F（低予算AM5候補）",
+      "cat": 0,
+      "category": "CPU",
+      "store": "メルカリ（個人出品）",
+      "price": 11000,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古・出品者が動作確認済みと記載。試験方法・証拠は不明。",
+      "own": "未確保",
+      "bios": "対象マザーボードのCPU対応表・BIOS確認",
+      "upgrade": "AM5",
+      "warranty": "保証・初期不良対応未確認。",
+      "damage": "接点・IHS・付属品の詳細は未確認（Web商品ページ取得不可）。",
+      "memo": "12/25 22:00 JST枠：メルカリ公式商品詳細で販売中、送料込み11,000円、評価良65悪0、4〜7日発送。出品者はPCを使わないため出品、動作確認済みと記載。Yahoo!フリマの動作品11,000円の成約例 z707794800あり。7500Fの14,980円より3,980円安いが、L3半分・PCIe 4.0・最大ブースト4.7GHz、ゲーム向け優先は7500F。https://www.amd.com/en/products/processors/desktops/ryzen/8000-series/amd-ryzen-5-8400f.html",
+      "need": "現物刻印・接点、動作画面、BIOS対応、クーラー有無、返金条件確認。",
+      "support": "AM5 / DDR5 UDIMM / Zen 4 / 6C12T / L3 16MB / 65W / PCIe 4.0 / 内蔵GPUなし",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-25",
+          "price": 11000
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "socket": "AM5",
+      "memory": "DDR5",
+      "specs": "Ryzen 5 8400F / Zen4 / 6C12T / 4.2〜4.7GHz / L3 16MB / TDP65W",
+      "stockStatus": "販売中（12/25 22:00 JST枠 メルカリ公式詳細）",
+      "compatibility": {
+        "socket": "AM5",
+        "memory": "DDR5",
+        "bios": "対象マザーボードのCPU対応表・BIOS確認",
+        "support": "AM5 / DDR5 UDIMM / Zen 4 / 6C12T / L3 16MB / 65W / PCIe 4.0 / 内蔵GPUなし",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m15237146745",
+      "checkedAt": "2026-12-25",
+      "source": "mercari",
+      "listingId": "m15237146745",
+      "listingStatus": "販売中"
     }
   ]
 }
