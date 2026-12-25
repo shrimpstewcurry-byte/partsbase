@@ -1,5 +1,5 @@
 {
-  "count": 650,
+  "count": 651,
   "currency": "JPY",
   "parts": [
     {
@@ -30671,6 +30671,54 @@
       "listingId": "6791479",
       "listingStatus": "販売中",
       "shippingNote": "埼玉県選択時の参考送料1,200円。実送料・在庫は注文時に最終確認。"
+    },
+    {
+      "id": "mercari-m46963435120",
+      "name": "WD PC SN520 512GB NVMe（健康度100%・使用580時間）",
+      "cat": 4,
+      "store": "メルカリ（個人出品）",
+      "price": 8000,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古。CrystalDiskInfo正常100%、使用580時間、ホスト書込6,695GB・読込5,894GB。クリティカル警告・データエラー・エラーログ各0。",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "出品者保証・メーカー保証の適用未確認。",
+      "damage": "目立った傷や汚れなし（出品者記載）。",
+      "memo": "12/25 17:30 JST枠：メルカリ公式詳細・販売ページで販売中、送料込み8,000円。CrystalDiskInfo正常100%、580h、書込6,695GB・読込5,894GB、クリティカル警告／データエラー／エラーログ各0。ラベルと診断画像のシリアル一致。PCIe Gen3 x2 NVMe（公式データシートで2280確認）、速度実測なし。出品者レビュー93件、本人確認済み。2〜3日で発送。",
+      "need": "受取後にSMARTと速度確認。保証条件は購入前に確認推奨。",
+      "support": "M.2 2280 PCIe Gen3 x2 NVMe B+M。SATA専用M.2には非対応。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-25",
+          "price": 8000
+        }
+      ],
+      "demo": false,
+      "revision": 1,
+      "category": "SSD／HDD",
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "WD PC SN520 / SDAPNUW-512G-1006 / 512GB / M.2 2280 PCIe Gen3 x2 NVMe",
+      "stockStatus": "販売中（12/25 17:30 JST枠確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "M.2 2280 PCIe Gen3 x2 NVMe B+M。SATA専用M.2には非対応。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m46963435120",
+      "checkedAt": "2026-12-25",
+      "source": "mercari",
+      "listingId": "m46963435120",
+      "listingStatus": "販売中"
     }
   ]
 }
