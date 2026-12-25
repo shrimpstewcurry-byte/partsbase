@@ -30883,13 +30883,13 @@
       "upgrade": "対象外",
       "warranty": "保証・返品条件未確認。",
       "damage": "未使用に近い（出品者記載）。",
-      "memo": "12/25 23:30 JST枠：メルカリ公式詳細・販売ページで販売中、送料込み8,200円。掲載写真の診断結果および現物ラベルのシリアル2030B8801912が一致。説明欄-1008だが写真と診断は-1006。PCIe Gen3 x2、温度51℃（撮影時）。出品者良470・悪1、1〜2日で発送。速度実測なし。",
+      "memo": "12/25 23:30 JST枠：メルカリ公式詳細・販売ページで販売中、送料込み8,200円。掲載写真の診断結果および現物ラベルのシリアル2030B8801912が一致。説明欄-1008だが写真と診断は-1006。PCIe Gen3 x2、温度51℃（撮影時）。出品者良470・悪1、1〜2日で発送。速度実測なし。 12/26 08:00 JST枠：メルカリ公式詳細でsold（販売終了）を確認。個別終了理由未確認。",
       "need": "受取後に現物シリアル・SMART・速度確認。保証条件は購入前に確認推奨。",
       "support": "M.2 2280 PCIe Gen3 x2 NVMe B+M。SATA専用M.2には非対応。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -30898,24 +30898,24 @@
         }
       ],
       "demo": false,
-      "revision": 1,
+      "revision": 2,
       "category": "SSD／HDD",
       "socket": "対象外",
       "memory": "対象外",
       "specs": "WD PC SN520 / SDAPNUW-512G-1006 / 512GB / M.2 2280 PCIe Gen3 x2 NVMe",
-      "stockStatus": "販売中（12/25 23:30 JST枠確認）",
+      "stockStatus": "販売終了（12/26 08:00 JST枠・公式詳細sold確認）",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
         "bios": "対象外",
         "support": "M.2 2280 PCIe Gen3 x2 NVMe B+M。SATA専用M.2には非対応。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m80017931812",
-      "checkedAt": "2026-12-25",
+      "checkedAt": "2026-12-26",
       "source": "mercari",
       "listingId": "m80017931812",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "mercari-m93523323246",
