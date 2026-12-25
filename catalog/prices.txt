@@ -1,4 +1,4 @@
-PartsBase 574件（円） 同期 2026-12-25T11:22:36+00:00
+PartsBase 575件（円） 同期 2026-12-25T12:51:26+00:00
 ASRock B550M Phantom Gaming 4｜7980｜ドスパラ通販
 MONTECH XR (W-DP) White · 白ガラスATXケース｜6980｜ドスパラ通販
 ASRock B650M Pro X3D WiFi（黒基板・銀ヒートシンク）｜12980｜ドスパラ通販（鹿児島アクロスプラザ与次郎店）
@@ -452,6 +452,7 @@ Seasonic FOCUS 650W Gold ＋ G-GEAR PCケース（セット）｜3000｜ジモ�
 AMD Ryzen 7 9700X（大宮区引取・現役稼働申告）｜26000｜ジモティー さいたま市大宮区
 SanDisk X400 512GB SATA SSD（健康度100%・書込45GB）｜6999｜メルカリShops（HIGAKIN）
 折り畳み式卓上VESAモニタースタンド 10～27インチ｜1666｜メルカリShops（オーエープラザ）
+AMD Ryzen 5 8400F（低予算AM5候補）｜11000｜メルカリ（個人出品）
 Alienware Aurora R9 · i7-9700 / RTX 2060 SUPER｜68600｜メルカリ（個人出品）
 AMD Ryzen 7 5700X3D（Prime95 30分正常との記載）｜47000｜メルカリ（個人出品）
 SK hynix PC401 512GB NVMe（健康度99%・使用2,008時間）｜8300｜メルカリ（個人出品）
