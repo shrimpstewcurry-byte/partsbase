@@ -30782,13 +30782,13 @@
       "upgrade": "対象外",
       "warranty": "保証・初期不良対応の記載なし。",
       "damage": "前面3連F360 RGB Core(Case Version)は付属しない。背面ファン・ガラス・付属品・前面端子の具体的動作は未確認。Web写真確認は429のため不可。",
-      "memo": "12/25 19:30 JST枠：メルカリ公式商品詳細で販売中、送料込み5,000円、評価良13悪0、2〜3日発送と確認。出品者記載はH5 Flow RGB V2 WHITE、購入2025/8、ネジ類はF240箱に入れて発送、F360 RGB Coreは欠品。NZXT公式2024仕様は前面360mmラジエーター対応、保有のAQUA ELITE 360を前面に使う場合は純正3連ファン欠品の不利益が小さい。ドスパラ新品同型掲載価格11,780円（直近Web表示、ファン付き）との比較で6,780円安い。Web商品ページ429で掲載写真の目視・背面ファンの有無は未確認。ケースは既に所有のため白ATX代替候補。公式仕様 https://support.nzxt.com/hc/ja/articles/40225168535451 ドスパラ https://www.dospara.co.jp/SBR1959/IC509670.html",
+      "memo": "12/25 19:30 JST枠：メルカリ公式商品詳細で販売中、送料込み5,000円、評価良13悪0、2〜3日発送と確認。出品者記載はH5 Flow RGB V2 WHITE、購入2025/8、ネジ類はF240箱に入れて発送、F360 RGB Coreは欠品。NZXT公式2024仕様は前面360mmラジエーター対応、保有のAQUA ELITE 360を前面に使う場合は純正3連ファン欠品の不利益が小さい。ドスパラ新品同型掲載価格11,780円（直近Web表示、ファン付き）との比較で6,780円安い。Web商品ページ429で掲載写真の目視・背面ファンの有無は未確認。ケースは既に所有のため白ATX代替候補。公式仕様 https://support.nzxt.com/hc/ja/articles/40225168535451 ドスパラ https://www.dospara.co.jp/SBR1959/IC509670.html\n12/25 20:30 JST枠：メルカリ公式商品詳細でsold（販売終了）を確認、掲載対象から除外。価格履歴は保持。",
       "need": "側板ガラス、付属ネジ・背面ファン、フロントUSB/電源ボタン動作、前面ラジエーター装着時のGPU実クリアランス確認。",
       "support": "ATX／MicroATX／Mini-ITX／E-ATX幅277mmまで、前面最大360mm水冷・天面最大240mm（低背メモリなら280mm）、GPU長410mm（前面ラジエーターで減少）、CPUクーラー高170mm、ATX電源奥行200mmまで。前面USB-Cヘッダー要対応。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -30797,25 +30797,25 @@
         }
       ],
       "demo": false,
-      "revision": 0,
+      "revision": 1,
       "category": "ケース",
       "socket": "対象外",
       "memory": "対象外",
       "specs": "NZXT H5 Flow RGB 2024 White（CC-H52FW-R1相当、現物型番ラベル未確認） / ATX・mATX・Mini-ITX / 225×430×465mm / 前面360mmラジエーター / GPU410mm / CPUクーラー170mm / 前面F360ファン欠品",
-      "stockStatus": "販売中（12/25 19:30 JST枠 メルカリ公式詳細）",
+      "stockStatus": "売り切れ（12/25 20:30 JST枠 メルカリ公式詳細で販売終了）",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
         "bios": "対象外",
         "upgrade": "対象外",
         "support": "ATX／MicroATX／Mini-ITX／E-ATX幅277mmまで、前面最大360mm水冷・天面最大240mm（低背メモリなら280mm）、GPU長410mm（前面ラジエーターで減少）、CPUクーラー高170mm、ATX電源奥行200mmまで。前面USB-Cヘッダー要対応。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m74137332479",
       "checkedAt": "2026-12-25",
       "source": "mercari",
       "listingId": "m74137332479",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     }
   ]
 }
