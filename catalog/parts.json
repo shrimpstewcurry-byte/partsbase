@@ -30589,13 +30589,13 @@
       "upgrade": "対象外",
       "warranty": "出品者は基本返品不可と記載。メーカー保証未確認。",
       "damage": "目立った傷や汚れなし（出品者記載）。",
-      "memo": "12/25 16:30 JST枠：メルカリ公式詳細と販売ページで購入可能、送料込み8,300円。掲載診断画像でモデルHFS512GD9TNG-62A0A、健康度99%、使用2,008h、ホスト書込16,816GB、読込23,582GB、クリティカル警告・データエラー・エラーログ各0。現物ラベルとのシリアル一致は未確認、速度実測なし。出品者良93・悪0、2〜3日で発送。",
+      "memo": "12/25 16:30 JST枠：メルカリ公式詳細と販売ページで購入可能、送料込み8,300円。掲載診断画像でモデルHFS512GD9TNG-62A0A、健康度99%、使用2,008h、ホスト書込16,816GB、読込23,582GB、クリティカル警告・データエラー・エラーログ各0。現物ラベルとのシリアル一致は未確認、速度実測なし。出品者良93・悪0、2〜3日で発送。 12/25 22:30 JST枠：メルカリ公式詳細でsold（販売終了）を確認。販売ページの個別終了理由は未確認。",
       "need": "受取後に現物シリアル・SMART・速度を確認。保証条件は購入前に確認推奨。",
       "support": "M.2 2280 NVMe。SATA専用M.2には非対応。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -30604,24 +30604,24 @@
         }
       ],
       "demo": false,
-      "revision": 1,
+      "revision": 2,
       "category": "SSD／HDD",
       "socket": "対象外",
       "memory": "対象外",
       "specs": "SK hynix PC401 / HFS512GD9TNG-62A0A / 512GB / M.2 2280 NVMe",
-      "stockStatus": "販売中（12/25 16:30 JST枠確認）",
+      "stockStatus": "販売終了（12/25 22:30 JST枠・公式詳細sold確認）",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
         "bios": "対象外",
         "support": "M.2 2280 NVMe。SATA専用M.2には非対応。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m24883576141",
       "checkedAt": "2026-12-25",
       "source": "mercari",
       "listingId": "m24883576141",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "offmall-6791479",
