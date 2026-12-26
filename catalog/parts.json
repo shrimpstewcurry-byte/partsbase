@@ -26034,13 +26034,13 @@
       "upgrade": "対象外",
       "warranty": "3か月保証（店舗記載）",
       "damage": "",
-      "memo": "税込38,500円＋送料（未確認）。カート表示あり・店頭併売・3〜4日後発送目安。店舗は動作確認済みと記載、負荷テストの内容・付属品は未記載。NVIDIA Broadcast・DLSS対応。フリマの割安品ではなく保証を優先する場合の候補。ASUS仕様：https://www.asus.com/motherboards-components/graphics-cards/dual/dual-rtx3060ti-8gd6x/techspec/",
+      "memo": "税込38,500円＋送料（未確認）。カート表示あり・店頭併売・3〜4日後発送目安。店舗は動作確認済みと記載、負荷テストの内容・付属品は未記載。NVIDIA Broadcast・DLSS対応。フリマの割安品ではなく保証を優先する場合の候補。ASUS仕様：https://www.asus.com/motherboards-components/graphics-cards/dual/dual-rtx3060ti-8gd6x/techspec/ 2026/12/26 19:00 JST枠：オフモール公式商品ページのSOLDOUT表示をWebとブラウザで確認、公開候補から除外。",
       "need": "電源側のPCIe 8ピン2口、メーカー推奨電源容量、ケース内寸、送料を事前確認",
       "support": "PCIe 4.0 x16、補助電源8ピン×2、230×120×42mm・2スロット。ASUS推奨750W。現用の旧720W電源はそのまま使える前提にしない。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -26049,23 +26049,23 @@
         }
       ],
       "demo": false,
-      "revision": 0,
+      "revision": 1,
       "category": "GPU",
       "socket": "対象外",
       "memory": "対象外",
       "specs": "RTX 3060 Ti / 8GB GDDR6X / PCIe 4.0 x16 / 補助電源8ピン×2 / 230×120×42mm / 2スロット",
-      "stockStatus": "販売中（12/18 18:00 JSTにカート表示確認、店頭併売）",
+      "stockStatus": "売り切れ",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
         "support": "PCIe 4.0 x16、補助電源8ピン×2、230×120×42mm・2スロット。ASUS推奨750W。現用の旧720W電源はそのまま使える前提にしない。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://netmall.hardoff.co.jp/product/6818777/",
-      "checkedAt": "2026-12-18",
+      "checkedAt": "2026-12-26",
       "source": "offmall",
       "listingId": "6818777",
-      "listingStatus": "販売中",
+      "listingStatus": "売り切れ",
       "shippingNote": "別途・金額未確認"
     },
     {
