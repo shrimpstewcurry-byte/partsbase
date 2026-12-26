@@ -1,5 +1,5 @@
 {
-  "count": 663,
+  "count": 664,
   "currency": "JPY",
   "parts": [
     {
@@ -31310,6 +31310,54 @@
       "source": "mercari",
       "listingId": "m85873020632",
       "listingStatus": "売り切れ"
+    },
+    {
+      "id": "mercari-m73986179571",
+      "store": "メルカリ（個人出品）",
+      "ship": 0,
+      "travel": 0,
+      "own": "未確保",
+      "damage": "目立った傷や汚れなし、基板表裏写真あり",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-26",
+          "price": 8380
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "stockStatus": "販売中（12/26 20:00 JST枠確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "M.2 2280 NVMe、PCIe Gen3×4。SATA専用M.2には非対応。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m73986179571",
+      "checkedAt": "2026-12-26",
+      "source": "mercari",
+      "listingStatus": "販売中",
+      "listingId": "m73986179571",
+      "name": "Kingston A2000 500GB NVMe (SA2000M8/500G)",
+      "cat": 4,
+      "category": "SSD／HDD",
+      "price": 8380,
+      "state": "中古・正常動作PCから取り外し、CDI正常98%（写真確認）",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "初期不良対応・メーカー保証残存未確認。出品者は相性・装着時破損を保証外と記載。",
+      "memo": "12/26 20:00 JST枠、公式アプリと購入ボタンを確認。送料込8,380円。CDI画像（12/20計測）正常98%、23,460時間、2,390回、ホスト書込8,650GB/読込14,785GB、メディア・データ整合性エラー0、エラーログ0と読める。ラベル・診断同型、S/N一致との記載。長時間稼働に注意。メーカー公称350TBW。付属品なし、RAWで発送との説明。実測速度・初期不良対応未確認。東京都2〜3日発送、本人確認済み37良0悪。",
+      "need": "使用時間が長いため価格との比較、購入前に初期不良対応確認、M.2取付ネジを用意。",
+      "support": "M.2 2280 NVMe、PCIe Gen3×4。SATA専用M.2には非対応。",
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "Kingston A2000 / 500GB / M.2 2280 NVMe PCIe Gen3×4 / 公称350TBW / 98%"
     }
   ]
 }
