@@ -29167,13 +29167,13 @@
       "upgrade": "対象外",
       "warranty": "個別の保証・返品条件は出品説明に記載なし。",
       "damage": "現物表裏の掲載写真あり。",
-      "memo": "12/22 10:30 JST枠、メルカリ公式詳細で販売中・送料込み。SMART画像で読込170GB、電源投入924回、代替処理・訂正不能・CRC各0を確認。NVMeではない。 12/23 10:00 JST枠：7,000円→6,999円、販売中確認。",
+      "memo": "12/22 10:30 JST枠、メルカリ公式詳細で販売中・送料込み。SMART画像で読込170GB、電源投入924回、代替処理・訂正不能・CRC各0を確認。NVMeではない。 12/23 10:00 JST枠：7,000円→6,999円、販売中確認。 12/26 22:30 JST枠：メルカリ公式商品詳細で6,999円の販売終了を2回確認、公開候補から除外。",
       "need": "2.5インチSATA接続。購入前に保証・返品条件を確認、受取後はSMART・読み書きを再確認。",
       "support": "2.5インチSATA。SATAデータケーブルとSATA電源が必要。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -29191,19 +29191,19 @@
       "socket": "対象外",
       "memory": "対象外",
       "specs": "SanDisk X400 / SD8SB8U-512G-1122 / 512GB / 2.5インチ SATA 6Gb/s",
-      "stockStatus": "販売中（12/23 10:00 JST枠、メルカリ公式詳細確認）",
+      "stockStatus": "売り切れ（12/26 22:30 JST枠・メルカリ公式商品詳細でsoldを再確認）",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
         "bios": "対象外",
         "support": "2.5インチSATA。SATAデータケーブルとSATA電源が必要。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/shops/product/2JbFpYneSBybimV7shL78p",
-      "checkedAt": "2026-12-23",
+      "checkedAt": "2026-12-26",
       "source": "mercari",
       "listingId": "2JbFpYneSBybimV7shL78p",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "mercari-m11429275251",
