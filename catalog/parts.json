@@ -30931,13 +30931,13 @@
       "upgrade": "対象外",
       "warranty": "出品者は基本返品不可と記載。メーカー保証未確認。",
       "damage": "目立った傷や汚れなし（出品者記載）。",
-      "memo": "12/25 23:30 JST枠：メルカリ公式詳細・販売ページで販売中、送料込み8,300円。掲載写真のCrystalDiskInfoと現物ラベルのシリアル一致。警告およびメディア・データ整合性エラー0だがエラーログ12、原因不明。出品者良93・悪0、2〜3日で発送。速度実測なし。",
+      "memo": "12/25 23:30 JST枠：メルカリ公式詳細・販売ページで販売中、送料込み8,300円。掲載写真のCrystalDiskInfoと現物ラベルのシリアル一致。警告およびメディア・データ整合性エラー0だがエラーログ12、原因不明。出品者良93・悪0、2〜3日で発送。速度実測なし。 12/26 09:30 JST枠：メルカリ公式詳細でsold（販売終了）確認。個別終了理由未確認。",
       "need": "受取後に現物シリアル・SMART・速度確認。保証条件は購入前に確認推奨。",
       "support": "M.2 2280 PCIe Gen3 x4 NVMe。SATA専用M.2には非対応。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -30946,24 +30946,24 @@
         }
       ],
       "demo": false,
-      "revision": 1,
+      "revision": 2,
       "category": "SSD／HDD",
       "socket": "対象外",
       "memory": "対象外",
       "specs": "Samsung PM981 / MZ-VLB512A / 512GB / M.2 2280 PCIe Gen3 x4 NVMe",
-      "stockStatus": "販売中（12/25 23:30 JST枠確認）",
+      "stockStatus": "販売終了（12/26 09:30 JST枠・公式詳細sold確認）",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
         "bios": "対象外",
         "support": "M.2 2280 PCIe Gen3 x4 NVMe。SATA専用M.2には非対応。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m93523323246",
-      "checkedAt": "2026-12-25",
+      "checkedAt": "2026-12-26",
       "source": "mercari",
       "listingId": "m93523323246",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "mercari-m68341926291",
