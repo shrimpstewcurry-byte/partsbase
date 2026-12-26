@@ -31032,13 +31032,13 @@
       "upgrade": "AM5",
       "warranty": "初期不良対応・保証未確認。",
       "damage": "グリス汚れ記載。商品写真で刻印・LGA接点に目立つ損傷は見えない。",
-      "memo": "12/26 03:30 JST巡回で公式販売中、送料込、評価良57悪0・本人確認済、発送2–3日。箱・使用済みクーラー付（グリスなし）。認識写真あり、負荷完走/温度未確認。既報18,000円より2,000円安く、7500F 14,980円に＋1,020円でiGPU付。 12/27 02:00 JST 16,000→15,000円値下げ、送料込。7500F 14,980円との差20円（前回確認価格）。",
+      "memo": "12/26 03:30 JST巡回で公式販売中、送料込、評価良57悪0・本人確認済、発送2–3日。箱・使用済みクーラー付（グリスなし）。認識写真あり、負荷完走/温度未確認。既報18,000円より2,000円安く、7500F 14,980円に＋1,020円でiGPU付。 12/27 02:00 JST 16,000→15,000円値下げ、送料込。7500F 14,980円との差20円（前回確認価格）。 12/27 06:30 JST枠：送料込15,000円で売り切れを公式商品詳細2回で確認。公開候補から除外。",
       "need": "初期不良対応と負荷テスト確認。受取時に起動・認識・負荷確認。",
       "support": "AM5 / DDR5 / 6C12T / L3 32MB / 65W / PCIe 5.0 / 内蔵Radeon Graphicsあり",
       "perf": "未判定",
       "fps": "",
       "cool": true,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -31055,19 +31055,19 @@
       "socket": "AM5",
       "memory": "DDR5",
       "specs": "Ryzen 5 7600 / Zen 4 / 3.8〜5.1GHz / L3 32MB / 65W",
-      "stockStatus": "販売中（12/27 02:00 JST巡回確認）",
+      "stockStatus": "売り切れ（12/27 06:30 JST枠・公式商品詳細2回確認）",
       "compatibility": {
         "socket": "AM5",
         "memory": "DDR5",
         "bios": "対象マザーボードのCPU対応表・BIOS確認",
         "support": "AM5 / DDR5 / 6C12T / L3 32MB / 65W / PCIe 5.0 / 内蔵Radeon Graphicsあり",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m80062652273",
       "checkedAt": "2026-12-27",
       "source": "mercari",
       "listingId": "m80062652273",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "offmall-6838801",
