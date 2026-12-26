@@ -1,5 +1,5 @@
 {
-  "count": 664,
+  "count": 665,
   "currency": "JPY",
   "parts": [
     {
@@ -31358,6 +31358,54 @@
       "socket": "対象外",
       "memory": "対象外",
       "specs": "Kingston A2000 / 500GB / M.2 2280 NVMe PCIe Gen3×4 / 公称350TBW / 98%"
+    },
+    {
+      "id": "mercari-m31472096013",
+      "store": "メルカリ（個人出品）",
+      "ship": 0,
+      "travel": 0,
+      "own": "未確保",
+      "damage": "目立った傷汚れなしと出品者記載、基板の表裏・ラベル掲載写真確認。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-26",
+          "price": 7500
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "stockStatus": "販売中（12/26 23:00 JST枠・公式詳細と購入ボタン確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "M.2 2280 NVMe、PCIe Gen3×4。SATA専用M.2には非対応。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m31472096013",
+      "checkedAt": "2026-12-26",
+      "source": "mercari",
+      "listingStatus": "販売中",
+      "listingId": "m31472096013",
+      "name": "WD Blue SN570 500GB NVMe（健康状態98%・出品者記載）",
+      "cat": 4,
+      "category": "SSD／HDD",
+      "price": 7500,
+      "state": "中古、12/26 取り外し前認識・動作確認、健康98%と出品者記載。診断画像なし。",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "初期不良対応・メーカー保証未確認。",
+      "memo": "12/26 23:00 JST枠：出品約10分で発見、送料込7,500円。WD Blue SN570 500GB、2022年購入、12/26動作と認識を確認しセキュアイレース済との説明。全5枚の写真は基板のみで診断画像なし。健康98%は売主申告。使用時間・総書込量・SMARTエラー・実測・保証未確認。神奈川県2〜3日発送、本人確認済、良610悪0（公式詳細）。A2000の8,380円より880円安い。SATA A58 6,800円との差700円。公称300TBW（WD製品資料）。",
+      "need": "購入前にCrystalDiskInfo画像・初期不良対応確認を推奨。M.2取付ネジを用意。",
+      "support": "M.2 2280 NVMe、PCIe Gen3×4。SATA専用M.2には非対応。",
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "WD Blue SN570 / WDS500G3B0C / 500GB / M.2 2280 NVMe PCIe Gen3×4 / 300TBW（公称）"
     }
   ]
 }
