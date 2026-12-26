@@ -1,5 +1,5 @@
 {
-  "count": 658,
+  "count": 659,
   "currency": "JPY",
   "parts": [
     {
@@ -31064,6 +31064,55 @@
       "source": "mercari",
       "listingId": "m80062652273",
       "listingStatus": "販売中"
+    },
+    {
+      "id": "offmall-6838801",
+      "name": "HP S700 500GB SATA（使用69時間・3ヶ月保証）",
+      "cat": 4,
+      "store": "ハードオフさいたま浦和南店（オフモール）",
+      "price": 6600,
+      "ship": 600,
+      "travel": 0,
+      "state": "中古Bランク。店舗記載：電源投入60回、使用69時間。健康度・総書込量・エラー詳細は未確認。",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "店舗記載：3ヶ月保証。",
+      "damage": "中古Bランク（店舗評価）。外箱写真あり。",
+      "memo": "12/26 10:00 JST枠：公式ページで税込6,600円、埼玉県選択時参考送料600円（計7,200円）、カート表示・入荷ホヤホヤ・店頭併売を確認。店頭受取6,600円（交通費別）。店の稼働時間69h・電源投入60回・3ヶ月保証が強み。健康度・書き込み総量・エラー詳細未公表、保証範囲・実送料は要最終確認。WEB No.2011670000116409。公式仕様 https://hp.biwintech.com/products/hps7002.5%22ssd/ 。",
+      "need": "SMART健康度、総書込量、代替・訂正不可エラー等の確認推奨。ケーブル・マウント有無、実送料と保証範囲確認。",
+      "support": "2.5インチ SATA 6Gb/s。SATAデータケーブル・SATA電源・2.5インチマウントが必要。M.2 NVMeではない。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-26",
+          "price": 6600
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "SSD／HDD",
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "HP S700 / 500GB / 2.5インチ SATA 6Gb/s / 約6.7mm厚",
+      "stockStatus": "販売中（12/26 10:00 JST枠公式カート表示・店頭併売）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "2.5インチ SATA 6Gb/s。SATAデータケーブル・SATA電源・2.5インチマウントが必要。M.2 NVMeではない。",
+        "buildExcluded": false
+      },
+      "url": "https://netmall.hardoff.co.jp/product/6838801/",
+      "checkedAt": "2026-12-26",
+      "source": "offmall",
+      "listingId": "6838801",
+      "listingStatus": "販売中",
+      "shippingNote": "埼玉県選択時参考送料600円。販売元店頭受取は送料0円。"
     }
   ]
 }
