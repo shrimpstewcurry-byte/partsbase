@@ -1,5 +1,5 @@
 {
-  "count": 659,
+  "count": 660,
   "currency": "JPY",
   "parts": [
     {
@@ -31113,6 +31113,54 @@
       "listingId": "6838801",
       "listingStatus": "販売中",
       "shippingNote": "埼玉県選択時参考送料600円。販売元店頭受取は送料0円。"
+    },
+    {
+      "id": "mercari-m18178729697",
+      "name": "KLEVV DDR4-3200 SO-DIMM 16GB（8GB×2・開封未使用記載）",
+      "cat": 3,
+      "store": "メルカリ",
+      "price": 7777,
+      "ship": 0,
+      "travel": 0,
+      "state": "開封済み未使用との出品者説明。実物パッケージに同型の2枚、DDR4-3200 CL22、8GB×2、1.2Vを確認。動作テスト未提示。",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "初期不良対応・メーカー保証譲渡未確認。",
+      "damage": "未使用に近い（出品者記載）。",
+      "memo": "12/26 11:00 JST枠：出品約5分で発見、メルカリ公式商品詳細と販売ページで送料込み7,777円、購入ボタンを確認。実物写真のラベルKD48GS881-32N220D、8GB×2のパッケージ。開封未使用と説明、MemTest等の写真なし。出品者本人確認済、良1260・悪1（公式詳細時点）、1〜2日発送。衣料品タグが多数混ざるため購入前に説明と初期不良条件を念のため確認。YahooのMemTest済9,000円より1,223円安い。",
+      "need": "受取評価前に16GB認識・MemTest86等を確認。ノートの最大速度DDR4-2933。開封未使用との説明で動作保証は未確認。",
+      "support": "DDR4 SO-DIMM 260ピン・1.2V、ノートPC用。UDIMMやDDR5とは非互換。3200 MT/sはモジュール定格で、実速度は機器の上限まで。IdeaPad Gaming 3 15IMH05のi7-10750H構成はLenovo仕様でDDR4-2933。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-26",
+          "price": 7777
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "メモリ",
+      "socket": "対象外",
+      "memory": "DDR4-3200 SO-DIMM 8GB×2",
+      "specs": "KLEVV KD48GS881-32N220D / DDR4-3200 CL22 / SO-DIMM 260ピン / 8GB×2 / 1.2V",
+      "stockStatus": "販売中（12/26 11:00 JST枠、公式詳細と購入ボタン確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "DDR4-3200 SO-DIMM",
+        "bios": "対象外",
+        "support": "DDR4 SO-DIMM 260ピン・1.2V、ノートPC用。UDIMMやDDR5とは非互換。3200 MT/sはモジュール定格で、実速度は機器の上限まで。IdeaPad Gaming 3 15IMH05のi7-10750H構成はLenovo仕様でDDR4-2933。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m18178729697",
+      "checkedAt": "2026-12-26",
+      "source": "mercari",
+      "listingId": "m18178729697",
+      "listingStatus": "販売中"
     }
   ]
 }
