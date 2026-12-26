@@ -31273,13 +31273,13 @@
       "upgrade": "対象外",
       "warranty": "保証・返品条件の個別記載なし。",
       "damage": "目立った傷や汚れなし（出品者記載）。本体写真・診断画像あり。",
-      "memo": "12/26 17:30 JST枠：公式商品詳細と販売ページで送料込5,900円・購入ボタン確認。CDI写真を拡大し正常95%、16,079時間、電源投入1,507回、ホスト読込32,218GB・書込15,765GB、NAND書込7,395GB、代替処理・訂正不能・CRC・書込/消去失敗各0。CDIはWDC WDS500G2B0A-00SM50 500.1GB、シリアル伏せられているため現物照合不可。メーカー公称200TBW、実測速度・保証未確認。出品者良75悪0・本人確認済、1〜2日発送。使用時間は長めだが価格重視ならA58 6,800円より900円安い。 12/26 18:30 JST枠で5,800円に値下げ確認。",
+      "memo": "12/26 17:30 JST枠：公式商品詳細と販売ページで送料込5,900円・購入ボタン確認。CDI写真を拡大し正常95%、16,079時間、電源投入1,507回、ホスト読込32,218GB・書込15,765GB、NAND書込7,395GB、代替処理・訂正不能・CRC・書込/消去失敗各0。CDIはWDC WDS500G2B0A-00SM50 500.1GB、シリアル伏せられているため現物照合不可。メーカー公称200TBW、実測速度・保証未確認。出品者良75悪0・本人確認済、1〜2日発送。使用時間は長めだが価格重視ならA58 6,800円より900円安い。 12/26 18:30 JST枠で5,800円に値下げ確認。 12/26 19:00 JST枠：送料込5,800円で売り切れ表示を公式アプリと商品ページで確認し公開候補から除外。",
       "need": "CDI写真が現物と一致するか、初期不良対応、速度実測を確認。",
       "support": "2.5インチSATA。SATAデータケーブルとSATA電源が必要。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -31292,24 +31292,24 @@
         }
       ],
       "demo": false,
-      "revision": 1,
+      "revision": 2,
       "category": "SSD／HDD",
       "socket": "対象外",
       "memory": "対象外",
       "specs": "WD Blue 3D NAND / WDS500G2B0A-00SM50 / 500GB / 2.5インチ SATA 6Gb/s / 公称200TBW",
-      "stockStatus": "販売中（12/26 18:30 JST枠・メルカリ公式詳細確認）",
+      "stockStatus": "売り切れ（12/26 19:00 JST枠・公式詳細および販売ページ確認）",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
         "bios": "対象外",
         "support": "2.5インチSATA。SATAデータケーブルとSATA電源が必要。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m85873020632",
       "checkedAt": "2026-12-26",
       "source": "mercari",
       "listingId": "m85873020632",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     }
   ]
 }
