@@ -1,5 +1,5 @@
 {
-  "count": 668,
+  "count": 669,
   "currency": "JPY",
   "parts": [
     {
@@ -31586,6 +31586,55 @@
       "checkedAt": "2026-12-27",
       "source": "mercari",
       "listingId": "m42176629862",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-m15852209246",
+      "name": "ZALMAN P10 Black（ピラーレス・ファン4基）",
+      "cat": 6,
+      "store": "メルカリ",
+      "price": 3600,
+      "ship": 0,
+      "travel": 0,
+      "state": "自作PC解体品。写真に上面3基・背面1基のファン、出品説明にCOOLMOON製ARGBコントローラーとリモコン付属。",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "保証・返品条件の個別記載なし。",
+      "damage": "小傷・ホコリ等あり。背面写真に空きPCIeスロットあり。ガラスの傷・欠けは写真のみでは確定不可。",
+      "memo": "12/27 20:00 JST枠：販売ページで購入手続き可能・送料込み3,600円確認。実物写真でファン4基を確認、最後は組み込みイメージ。公式代理店仕様（https://www.ask-corp.jp/products/zalman/minitower-pccase/p10.html）。工房新品参考7,110円。ファン個別動作、ARGB制御、前面I/O、ネジ・VGAサポートブラケット等付属未確認。現在の360mm AIOには不適合、別の空冷/240mm水冷機向き。",
+      "need": "ガラス、ファン・I/O動作、取付ネジ・ブラケットやスロットカバーの不足を確認。",
+      "support": "Micro-ATX／Mini-ITX。公式上限GPU長384mm、CPUクーラー高173mm、ATX電源奥行175mm、上面ラジエーター240/120mm。360mm水冷不可。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 3600
+        }
+      ],
+      "demo": false,
+      "revision": 1,
+      "category": "ケース",
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "mATX / Mini-ITX / GPU長384mm / 空冷高さ173mm / 上面240mm水冷まで / 白羽ファン4基 / ARGBコントローラー・リモコン",
+      "stockStatus": "販売中（12/27 20:00 JST枠確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "Micro-ATX／Mini-ITX。公式上限GPU長384mm、CPUクーラー高173mm、ATX電源奥行175mm、上面ラジエーター240/120mm。360mm水冷不可。",
+        "upgrade": "対象外",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m15852209246",
+      "checkedAt": "2026-12-27",
+      "source": "mercari",
+      "listingId": "m15852209246",
       "listingStatus": "販売中"
     }
   ]
