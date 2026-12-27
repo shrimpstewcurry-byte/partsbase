@@ -27079,7 +27079,7 @@
       "name": "InWin 303 Black（IW-CF06B）",
       "cat": 6,
       "store": "メルカリ",
-      "price": 4500,
+      "price": 4000,
       "ship": 0,
       "travel": 0,
       "state": "中古・2か月前まで使用（出品者記載）。ファン4基付き。",
@@ -27088,40 +27088,44 @@
       "upgrade": "対象外",
       "warranty": "現状渡し・返品不可と出品者記載。",
       "damage": "スレ・傷・ホコリ残り。ガラス割れ・欠けなしと出品者記載。",
-      "memo": "ファン4基、ネジ類・GPUホルダー、取説あり。一部純正付属品欠品。前面端子とファン個別のテストは未確認。公式仕様で寸法確認。",
+      "memo": "12/27 19:00 JST日次確認：同一出品ID・同型番でメルカリ公式詳細availableを確認、販売再開。4,000円送料込み。 ファン4基、ネジ類・GPUホルダー、取説あり。一部純正付属品欠品。前面端子とファン個別のテストは未確認。公式仕様で寸法確認。",
       "need": "前面I/O、付属ファン、必要なネジとスペーサーを確認。",
       "support": "ATX／Micro-ATX／Mini-ITX。公式上限GPU長350mm・高さ164mm、CPUクーラー高160mm、ATX電源200mm。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": true,
+      "excluded": false,
       "checks": [],
       "history": [
         {
           "date": "2026-12-19",
           "price": 4500
+        },
+        {
+          "date": "2026-12-27",
+          "price": 4000
         }
       ],
       "demo": false,
-      "revision": 1,
+      "revision": 2,
       "category": "ケース",
       "socket": "対象外",
       "memory": "対象外",
       "specs": "ATX / mATX / Mini-ITX / GPU長350mm / クーラー高160mm / 中古ファン4基付き / 本体約10.88kg",
-      "stockStatus": "販売終了（12/20 00:00 JST枠、メルカリ公式アプリ）",
+      "stockStatus": "販売中（12/27 19:00 JST日次確認・再開）",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
         "bios": "対象外",
         "support": "ATX／Micro-ATX／Mini-ITX。公式上限GPU長350mm・高さ164mm、CPUクーラー高160mm、ATX電源200mm。",
         "upgrade": "対象外",
-        "buildExcluded": true
+        "buildExcluded": false
       },
       "url": "https://jp.mercari.com/item/m83501457819",
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-12-27",
       "source": "mercari",
       "listingId": "m83501457819",
-      "listingStatus": "売り切れ"
+      "listingStatus": "販売中"
     },
     {
       "id": "mercari-m83714869830",
@@ -27229,7 +27233,7 @@
       "cat": 1,
       "category": "マザーボード",
       "store": "メルカリ（個人出品）",
-      "price": 9980,
+      "price": 11000,
       "ship": 0,
       "travel": 0,
       "state": "新品未開封（出品者記載）",
@@ -27238,38 +27242,42 @@
       "upgrade": "X3D用は要BIOS確認",
       "warranty": "購入証明・メーカー保証が使えるか未確認",
       "damage": "未開封のため未確認",
-      "memo": "12/19 20:30 JST枠、公式アプリで販売中・送料込み。出品者は正規代理店購入と記載。BIOS版数、購入証明、保証未確認。 12/21 04:00 JST枠：公式商品詳細で販売終了再確認（購入不可、成約かは未確認）。",
+      "memo": "12/27 19:00 JST日次確認：同一出品ID、同型番・新品未開封の説明で公式詳細availableを確認、販売再開。11,000円送料込み。購入証明・保証未確認。 12/19 20:30 JST枠、公式アプリで販売中・送料込み。出品者は正規代理店購入と記載。BIOS版数、購入証明、保証未確認。 12/21 04:00 JST枠：公式商品詳細で販売終了再確認（購入不可、成約かは未確認）。",
       "need": "購入証明と保証条件を確認。5700X3D搭載前にBIOS確認。",
       "support": "AM4 / microATX / DDR4。ASUS公式CPU表で5700X3DはBIOS 2803以降。現品のBIOS版数は不明。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": true,
+      "excluded": false,
       "checks": [],
       "history": [
         {
           "date": "2026-12-19",
           "price": 9980
+        },
+        {
+          "date": "2026-12-27",
+          "price": 11000
         }
       ],
       "demo": false,
-      "revision": 1,
+      "revision": 2,
       "socket": "AM4",
       "memory": "DDR4",
       "specs": "B550 / AM4 / microATX / DDR4×4 / Wi-Fi 6",
-      "stockStatus": "販売終了（12/21 04:00 JST枠再確認）",
+      "stockStatus": "販売中（12/27 19:00 JST日次確認・再開）",
       "compatibility": {
         "socket": "AM4",
         "memory": "DDR4",
         "bios": "版数不明",
         "support": "AM4 / microATX / DDR4。ASUS公式CPU表で5700X3DはBIOS 2803以降。現品のBIOS版数は不明。",
-        "buildExcluded": true
+        "buildExcluded": false
       },
       "url": "https://jp.mercari.com/item/m33708280776",
-      "checkedAt": "2026-12-21",
+      "checkedAt": "2026-12-27",
       "source": "mercari",
       "listingId": "m33708280776",
-      "listingStatus": "売り切れ"
+      "listingStatus": "販売中"
     },
     {
       "id": "mercari-m58336692061",
@@ -29022,13 +29030,13 @@
       "upgrade": "対象外",
       "warranty": "返品・初期不良対応の明示なし。",
       "damage": "目立った傷や汚れなし（出品者記載）。",
-      "memo": "12/22 02:30 JST枠：販売ページで購入手続きボタン・送料込み9,000円を確認。写真からSK hynix、8GB 1Rx16 PC4-3200AA-SC0-13の同型2枚。商品ページのブランド分類SAMSUNGは現物ラベルと不一致。Memtest86+エラーなしは出品者記載、テスト画面・周回数なし。Yahoo!オークションからの出品で一部機能制限。本人確認済み評価36。クーポン適用可否・対象条件・期限未確認、1,000〜2,000円引き適用時のみ7,000〜8,000円。AZW 8,899円より101円高いがテスト方法が明確。",
+      "memo": "12/27 19:00 JST日次確認：Yahoo!フリマ実ページでSOLD表示・9,000円送料無料を確認。成約日時は表示なし。 12/22 02:30 JST枠：販売ページで購入手続きボタン・送料込み9,000円を確認。写真からSK hynix、8GB 1Rx16 PC4-3200AA-SC0-13の同型2枚。商品ページのブランド分類SAMSUNGは現物ラベルと不一致。Memtest86+エラーなしは出品者記載、テスト画面・周回数なし。Yahoo!オークションからの出品で一部機能制限。本人確認済み評価36。クーポン適用可否・対象条件・期限未確認、1,000〜2,000円引き適用時のみ7,000〜8,000円。AZW 8,899円より101円高いがテスト方法が明確。",
       "need": "受取評価前に16GB認識・メモリテスト。保証とYahooクーポン適用は未確認。Lenovo機実速度上限2933。",
       "support": "DDR4 SO-DIMM 260ピン・1.2V、ノートPC用。UDIMMやDDR5とは非互換。3200 MT/sはモジュール定格で、実速度は機器の上限まで。IdeaPad Gaming 3 15IMH05のi7-10750H構成はLenovo仕様でDDR4-2933。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -29037,12 +29045,12 @@
         }
       ],
       "demo": false,
-      "revision": 0,
+      "revision": 1,
       "category": "メモリ",
       "socket": "対象外",
       "memory": "DDR4-3200 SO-DIMM 8GB×2 1Rx16",
       "specs": "SK hynix / PC4-3200AA-SC0-13 / SO-DIMM 260ピン / 8GB 1Rx16 ×2",
-      "stockStatus": "販売中（12/22 02:30 JST枠確認）",
+      "stockStatus": "売り切れ",
       "compatibility": {
         "socket": "対象外",
         "memory": "DDR4-3200 SO-DIMM",
@@ -29051,10 +29059,10 @@
         "buildExcluded": true
       },
       "url": "https://paypayfleamarket.yahoo.co.jp/item/n1256998238",
-      "checkedAt": "2026-12-22",
+      "checkedAt": "2026-12-27",
       "source": "yahoo",
       "listingId": "n1256998238",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "cat": 10,
@@ -29664,7 +29672,7 @@
       "cat": 0,
       "category": "CPU",
       "store": "Yahoo!フリマ（個人出品）",
-      "price": 15500,
+      "price": 14980,
       "ship": 0,
       "travel": 0,
       "state": "未使用に近い。タイトルに動作確認1回、本文は新品未使用と記載。テスト方法・結果は未確認。",
@@ -29673,38 +29681,42 @@
       "upgrade": "AM5",
       "warranty": "返品不可。メーカー保証・初期不良対応未確認。",
       "damage": "個体の端子・外観の詳細は要確認。",
-      "memo": "12/22 20:32 JST、購入手続き表示、15,500円送料無料、12/18 23:26出品、本人確認済・評価198。別メルカリ中古17,000〜19,800円。クーポン対象なら13,500〜14,500円（未確認）。ゲーム用AM5の低価格候補。",
+      "memo": "12/27 19:00 JST日次確認：Yahoo!フリマ実ページでSOLDと購入日時12/27 04:20、14,980円送料無料を確認。 12/22 20:32 JST、購入手続き表示、15,500円送料無料、12/18 23:26出品、本人確認済・評価198。別メルカリ中古17,000〜19,800円。クーポン対象なら13,500〜14,500円（未確認）。ゲーム用AM5の低価格候補。",
       "need": "動作確認1回と未使用表記の差、実際の起動テスト・初期不良対応を確認。別途GPU必須。",
       "support": "AM5 / DDR5 / 6C12T / L3 32MB / 65W / PCIe 5.0 / 内蔵GPUなし",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
           "date": "2026-12-22",
           "price": 15500
+        },
+        {
+          "date": "2026-12-27",
+          "price": 14980
         }
       ],
       "demo": false,
-      "revision": 0,
+      "revision": 1,
       "socket": "AM5",
       "memory": "DDR5",
       "specs": "Ryzen 5 7500F / Zen 4 / 3.7〜5.0GHz / L3 32MB / 65W",
-      "stockStatus": "販売中（12/22 20:32 JST確認）",
+      "stockStatus": "売り切れ",
       "compatibility": {
         "socket": "AM5",
         "memory": "DDR5",
         "bios": "対象マザーボードのCPU対応表・BIOS確認",
         "support": "AM5 / DDR5 / 6C12T / L3 32MB / 65W / PCIe 5.0 / 内蔵GPUなし",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://paypayfleamarket.yahoo.co.jp/item/z750862426",
-      "checkedAt": "2026-12-22",
+      "checkedAt": "2026-12-27",
       "source": "yahoo",
       "listingId": "z750862426",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "mercari-m75253053235",
@@ -30072,7 +30084,7 @@
       "cat": 0,
       "category": "CPU",
       "store": "ジモティー さいたま市大宮区",
-      "price": 26000,
+      "price": 25000,
       "ship": 0,
       "travel": 0,
       "state": "中古。出品者は現在使用中で問題なしと説明。テスト結果は未掲載。",
@@ -30081,38 +30093,42 @@
       "upgrade": "AM5",
       "warranty": "ノークレームとの記載。保証・初期不良対応未確認。",
       "damage": "程度良好（出品者申告）。接点写真未確認。",
-      "memo": "12/23 06:30 JST、12/22 07:48更新の公開ページで問い合わせ可能を確認。取引の成立・在庫は未確認。大宮区手渡し26,000円、交通費は受渡場所未確定のため別途（travel=0は未算入）。評価5.0（3件）、付属品はエンブレム以外ありとの申告。メルカリの同CPU動確品30,000円（12/17頃）、30,500円（12/9頃）、34,800円（12/21頃）成約と比較。7700 22,000円より4,000円上でZen5。移動費と動作証拠を確認後検討。",
+      "memo": "12/27 19:00 JST日次確認：ジモティー実ページに『お問い合わせの受付は終了いたしました』と明記。表示価格25,000円（12/26 18:03更新）、成約額・成約有無は不明。 12/23 06:30 JST、12/22 07:48更新の公開ページで問い合わせ可能を確認。取引の成立・在庫は未確認。大宮区手渡し26,000円、交通費は受渡場所未確定のため別途（travel=0は未算入）。評価5.0（3件）、付属品はエンブレム以外ありとの申告。メルカリの同CPU動確品30,000円（12/17頃）、30,500円（12/9頃）、34,800円（12/21頃）成約と比較。7700 22,000円より4,000円上でZen5。移動費と動作証拠を確認後検討。",
       "need": "具体的な受け渡し場所、接点・CPU識別・起動/負荷テスト、付属品・保証確認。",
       "support": "AM5 / DDR5 / 8C16T / L3 32MB / 65W / PCIe 5.0 / 内蔵Radeon Graphicsあり",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
           "date": "2026-12-23",
           "price": 26000
+        },
+        {
+          "date": "2026-12-27",
+          "price": 25000
         }
       ],
       "demo": false,
-      "revision": 0,
+      "revision": 1,
       "socket": "AM5",
       "memory": "DDR5",
       "specs": "Ryzen 7 9700X / Zen 5 / 3.8〜5.5GHz / L3 32MB / 65W",
-      "stockStatus": "問い合わせ可能（12/23 06:30 JST確認・取引可否未確認）",
+      "stockStatus": "売り切れ",
       "compatibility": {
         "socket": "AM5",
         "memory": "DDR5",
         "bios": "対象マザーボードのCPU対応表・BIOS確認",
         "support": "AM5 / DDR5 / 8C16T / L3 32MB / 65W / PCIe 5.0 / 内蔵Radeon Graphicsあり",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://www.jmty.jp/saitama/sale-pcp/article-1u23pe",
-      "checkedAt": "2026-12-23",
+      "checkedAt": "2026-12-27",
       "source": "jimoty",
       "listingId": "1u23pe",
-      "listingStatus": "問い合わせ可能・取引可否未確認"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "mercari-m84277894228",
