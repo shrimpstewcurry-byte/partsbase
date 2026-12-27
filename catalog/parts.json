@@ -1,5 +1,5 @@
 {
-  "count": 666,
+  "count": 667,
   "currency": "JPY",
   "parts": [
     {
@@ -31466,6 +31466,55 @@
       "source": "mercari",
       "listingId": "m33035119943",
       "listingStatus": "売り切れ"
+    },
+    {
+      "id": "mercari-m76820370319",
+      "name": "ASRock B650M Pro X3D（Wi-Fiなし・白銀ヒートシンク）",
+      "cat": 1,
+      "store": "メルカリ（個人出品）",
+      "price": 9800,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古、取り外し直前まで正常動作と出品者説明。ソケット接写と購入履歴写真あり。",
+      "own": "未確保",
+      "bios": "出荷版未確認／BIOS Flashback対応",
+      "upgrade": "AM5",
+      "warranty": "出品者はメーカー保証期限内と記載するが、外箱のアスク保証シールと公式規定を確認。フリマ等2次流通は代理店保証対象外。個別初期不良対応未確認。",
+      "damage": "出品者記載は目立った傷汚れなし。写真でソケットに大きな曲がりは見えない（軽微な曲がり・導通は未確認）。外箱、ソケット保護カバー、SATAケーブル2、M.2固定ネジ1を確認。",
+      "memo": "12/27 14:00 JST枠、送料込9,800円、販売中。約10分前出品。実物の基板・AM5ソケット接写、箱のB650M PRO X3D表記（非Wi-Fi）、アスク保証シール、ツクモ楽天で2025年8月購入の履歴画像確認。動作テスト画像／BIOS未確認。使用期間約1年1カ月と売主説明。本人確認済、良347悪1、愛知県4〜7日発送。保証は2次流通対象外 https://support.ask-corp.jp/hc/ja/articles/360025076034 。製品仕様 https://www.asrock.com/mb/AMD/B650M%20Pro%20X3D/index.jp.asp 。",
+      "need": "ピン曲がり・全メモリスロット動作・BIOS版・初期不良対応を購入前に確認。ケースmATX、AIO AM5取付金具確認。",
+      "support": "AM5 Ryzen 7000/8000/9000（BIOS・CPUによる）、DDR5×4、BIOS Flashback、PCIe5.0 x16（CPUによる）、M.2×3、2.5GbE、前面USB-C、5V ARGB。Wi-Fiなし。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 9800
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "マザーボード",
+      "socket": "AM5",
+      "memory": "DDR5",
+      "specs": "B650 / AM5 / microATX / DDR5×4 / 8+2+1 Dr.MOS / PCIe5.0 x16 / M.2 Gen5x4＋Gen4x4×2（CPUによる） / 2.5GbE / Wi-Fiなし",
+      "stockStatus": "販売中（12/27 14:00 JST枠確認）",
+      "compatibility": {
+        "socket": "AM5",
+        "memory": "DDR5",
+        "bios": "出荷版未確認／BIOS Flashback対応",
+        "support": "Ryzen 7000/8000/9000・DDR5／microATX・5V ARGB対応。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m76820370319",
+      "checkedAt": "2026-12-27",
+      "source": "mercari",
+      "listingId": "m76820370319",
+      "listingStatus": "販売中",
+      "shippingNote": "送料込み（4〜7日発送）"
     }
   ]
 }
