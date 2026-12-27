@@ -1,5 +1,5 @@
 {
-  "count": 667,
+  "count": 668,
   "currency": "JPY",
   "parts": [
     {
@@ -31519,6 +31519,54 @@
       "listingId": "m76820370319",
       "listingStatus": "販売中",
       "shippingNote": "送料込み（4〜7日発送）"
+    },
+    {
+      "id": "mercari-m42176629862",
+      "name": "CFD MGAX 512GB SATA SSD（健康100%・684時間）",
+      "cat": 4,
+      "store": "メルカリ（個人出品）",
+      "price": 6480,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古、CDI正常100%、684時間、ホスト書込1,766GB、CrystalDiskMark読553/書525MB/s。",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "保証・返品条件の個別記載なし。",
+      "damage": "やや傷汚れあり。実物のラベルと診断画像のS/N一致。",
+      "memo": "12/27 15:00 JST枠、公式アプリ・購入ボタン確認。送料込6,480円。CDI画像：正常100%、684時間、780回、ホスト読込1,487GB/書込1,766GB、NAND書込1,777GB。代替処理、書込/消去失敗、訂正不能、PHY/CRC、再割り当て各0。S/N 234900004472とFW VE0R6355の現物ラベル・診断画面一致。CDM9.0.2 1GiB×3、SEQ Q8T1 553.16/524.89MB/s、Q1T1 497.01/483.71MB/s。本人確認済 良10悪0、京都2〜3日発送。速度・健康度・価格とも良。保証未確認。",
+      "need": "診断画像が現物と一致するか、保証・返品条件を購入前に確認。",
+      "support": "2.5インチSATA。SATAデータケーブルとSATA電源が必要。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 6480
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "SSD／HDD",
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "CFD CSSD-S6L512MGAX / 512GB / 2.5インチ SATA 6Gb/s / 3D TLC（出品説明）",
+      "stockStatus": "販売中（12/27 15:00 JST枠確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "2.5インチSATA。SATAデータケーブルとSATA電源が必要。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m42176629862",
+      "checkedAt": "2026-12-27",
+      "source": "mercari",
+      "listingId": "m42176629862",
+      "listingStatus": "販売中"
     }
   ]
 }
