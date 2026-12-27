@@ -31643,7 +31643,7 @@
       "cat": 0,
       "category": "CPU",
       "store": "Yahoo!フリマ（個人出品）",
-      "price": 15800,
+      "price": 15100,
       "ship": 0,
       "travel": 0,
       "state": "出品者は約半年使用しスペックアップに伴い出品と記載。やや傷や汚れあり。",
@@ -31652,18 +31652,22 @@
       "upgrade": "AM5",
       "warranty": "メーカー保証・初期不良対応の記載なし。",
       "damage": "商品状態はやや傷や汚れあり。接点の詳細未確認。",
-      "memo": "12/27 20:30 JST枠：Yahoo!フリマ商品ページで15,800円送料無料、購入手続きボタン確認（検索表示16,300円から500円安い）。12/14 19:12出品、本人確認済・評価405。現行メルカリ正常品17,000〜17,450円、今朝の別出品14,980円成約。1,000〜2,000円クーポン適用できれば14,800〜13,800円（対象・期限・最低額未確認）。半年使用後アップグレードとのことだが動作確認や負荷試験の証拠なし。AMD公式仕様 https://www.amd.com/ja/support/downloads/drivers.html/processors/ryzen/ryzen-7000-series/amd-ryzen-5-7500f.html 。",
+      "memo": "12/27 20:30 JST枠：Yahoo!フリマ商品ページで15,800円送料無料、購入手続きボタン確認（検索表示16,300円から500円安い）。12/14 19:12出品、本人確認済・評価405。現行メルカリ正常品17,000〜17,450円、今朝の別出品14,980円成約。1,000〜2,000円クーポン適用できれば14,800〜13,800円（対象・期限・最低額未確認）。半年使用後アップグレードとのことだが動作確認や負荷試験の証拠なし。AMD公式仕様 https://www.amd.com/ja/support/downloads/drivers.html/processors/ryzen/ryzen-7000-series/amd-ryzen-5-7500f.html 。 12/27 22:30 JST枠：購入日時22:13、成約価格15,100円（700円値下げ後）を商品ページで確認。構成候補から除外。",
       "need": "購入前に取り外し直前の起動・認識、負荷試験、接点状態、保証を確認。GPU必須。",
       "support": "AM5 / DDR5 / 6C12T / L3 32MB / 65W / PCIe 5.0 / 内蔵GPUなし",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
           "date": "2026-12-27",
           "price": 15800
+        },
+        {
+          "date": "2026-12-27",
+          "price": 15100
         }
       ],
       "demo": false,
@@ -31671,19 +31675,19 @@
       "socket": "AM5",
       "memory": "DDR5",
       "specs": "Ryzen 5 7500F / Zen 4 / 3.7〜5.0GHz / L3 32MB / 65W",
-      "stockStatus": "販売中（12/27 20:30 JST枠）",
+      "stockStatus": "売り切れ（12/27 22:13 JST成約）",
       "compatibility": {
         "socket": "AM5",
         "memory": "DDR5",
         "bios": "対象マザーボードのCPU対応表・BIOS確認",
         "support": "AM5 / DDR5 / 6C12T / L3 32MB / 65W / PCIe 5.0 / 内蔵GPUなし",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://paypayfleamarket.yahoo.co.jp/item/z747557964",
       "checkedAt": "2026-12-27",
       "source": "yahoo",
       "listingId": "z747557964",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "yahoo-z755445264",
