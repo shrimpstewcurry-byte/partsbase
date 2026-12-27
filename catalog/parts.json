@@ -31405,7 +31405,7 @@
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -31419,18 +31419,18 @@
       ],
       "demo": false,
       "revision": 0,
-      "stockStatus": "販売中（12/28 07:30 JST枠・公式詳細確認）",
+      "stockStatus": "売り切れ（12/28 09:00 JST枠・公式詳細確認）",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
         "bios": "対象外",
         "support": "M.2 2280 NVMe、PCIe Gen3×4。SATA専用M.2には非対応。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m31472096013",
       "checkedAt": "2026-12-28",
       "source": "mercari",
-      "listingStatus": "販売中",
+      "listingStatus": "売り切れ",
       "listingId": "m31472096013",
       "name": "WD Blue SN570 500GB NVMe（健康状態98%・出品者記載）",
       "cat": 4,
@@ -31440,7 +31440,7 @@
       "bios": "対象外",
       "upgrade": "対象外",
       "warranty": "初期不良対応・メーカー保証未確認。",
-      "memo": "12/26 23:00 JST枠：出品約10分で発見、送料込7,500円。WD Blue SN570 500GB、2022年購入、12/26動作と認識を確認しセキュアイレース済との説明。全5枚の写真は基板のみで診断画像なし。健康98%は売主申告。使用時間・総書込量・SMARTエラー・実測・保証未確認。神奈川県2〜3日発送、本人確認済、良610悪0（公式詳細）。A2000の8,380円より880円安い。SATA A58 6,800円との差700円。公称300TBW（WD製品資料）。 12/28 07:30 JST枠：7,500→7,000円に値下げ、送料込。販売中。A58 6,400円との差600円、CFD 6,480円との差520円。",
+      "memo": "12/26 23:00 JST枠：出品約10分で発見、送料込7,500円。WD Blue SN570 500GB、2022年購入、12/26動作と認識を確認しセキュアイレース済との説明。全5枚の写真は基板のみで診断画像なし。健康98%は売主申告。使用時間・総書込量・SMARTエラー・実測・保証未確認。神奈川県2〜3日発送、本人確認済、良610悪0（公式詳細）。A2000の8,380円より880円安い。SATA A58 6,800円との差700円。公称300TBW（WD製品資料）。 12/28 07:30 JST枠：7,500→7,000円に値下げ、送料込。販売中。A58 6,400円との差600円、CFD 6,480円との差520円。 12/28 09:00 JST枠：公式詳細で販売終了（sold）確認。履歴を保持し構成候補から除外。",
       "need": "購入前にCrystalDiskInfo画像・初期不良対応確認を推奨。M.2取付ネジを用意。",
       "support": "M.2 2280 NVMe、PCIe Gen3×4。SATA専用M.2には非対応。",
       "socket": "対象外",
@@ -31562,13 +31562,13 @@
       "upgrade": "対象外",
       "warranty": "保証・返品条件の個別記載なし。",
       "damage": "やや傷汚れあり。実物のラベルと診断画像のS/N一致。",
-      "memo": "12/27 15:00 JST枠、公式アプリ・購入ボタン確認。送料込6,480円。CDI画像：正常100%、684時間、780回、ホスト読込1,487GB/書込1,766GB、NAND書込1,777GB。代替処理、書込/消去失敗、訂正不能、PHY/CRC、再割り当て各0。S/N 234900004472とFW VE0R6355の現物ラベル・診断画面一致。CDM9.0.2 1GiB×3、SEQ Q8T1 553.16/524.89MB/s、Q1T1 497.01/483.71MB/s。本人確認済 良10悪0、京都2〜3日発送。速度・健康度・価格とも良。保証未確認。",
+      "memo": "12/27 15:00 JST枠、公式アプリ・購入ボタン確認。送料込6,480円。CDI画像：正常100%、684時間、780回、ホスト読込1,487GB/書込1,766GB、NAND書込1,777GB。代替処理、書込/消去失敗、訂正不能、PHY/CRC、再割り当て各0。S/N 234900004472とFW VE0R6355の現物ラベル・診断画面一致。CDM9.0.2 1GiB×3、SEQ Q8T1 553.16/524.89MB/s、Q1T1 497.01/483.71MB/s。本人確認済 良10悪0、京都2〜3日発送。速度・健康度・価格とも良。保証未確認。 12/28 09:00 JST枠：公式詳細で販売終了（sold）確認。履歴を保持し構成候補から除外。",
       "need": "診断画像が現物と一致するか、保証・返品条件を購入前に確認。",
       "support": "2.5インチSATA。SATAデータケーブルとSATA電源が必要。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -31582,19 +31582,19 @@
       "socket": "対象外",
       "memory": "対象外",
       "specs": "CFD CSSD-S6L512MGAX / 512GB / 2.5インチ SATA 6Gb/s / 3D TLC（出品説明）",
-      "stockStatus": "販売中（12/27 15:00 JST枠確認）",
+      "stockStatus": "売り切れ（12/28 09:00 JST枠・公式詳細確認）",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
         "bios": "対象外",
         "support": "2.5インチSATA。SATAデータケーブルとSATA電源が必要。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m42176629862",
-      "checkedAt": "2026-12-27",
+      "checkedAt": "2026-12-28",
       "source": "mercari",
       "listingId": "m42176629862",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "mercari-m15852209246",
