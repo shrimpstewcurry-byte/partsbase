@@ -1,5 +1,5 @@
 {
-  "count": 670,
+  "count": 671,
   "currency": "JPY",
   "parts": [
     {
@@ -31683,6 +31683,54 @@
       "checkedAt": "2026-12-27",
       "source": "yahoo",
       "listingId": "z747557964",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "yahoo-z755445264",
+      "name": "AMD Ryzen 5 7500F（数回使用・動作確認済み表記）",
+      "cat": 0,
+      "category": "CPU",
+      "store": "Yahoo!フリマ（個人出品）",
+      "price": 15000,
+      "ship": 0,
+      "travel": 0,
+      "state": "数回使用、用途に合わず出品。出品者は動作確認済みと記載。未使用に近い。",
+      "own": "未確保",
+      "bios": "対象マザーボードのCPU対応表・BIOS確認",
+      "upgrade": "AM5",
+      "warranty": "メーカー保証・初期不良対応の記載なし。",
+      "damage": "表裏写真で大きな損傷は見受けられないが、拡大検査・動作画像なし。",
+      "memo": "12/27 22:00 JST枠：Yahoo!フリマ現物ページ15,000円送料無料、購入手続きボタン確認。12/25 10:38出品、約2時間前更新、本人確認済・評価28。前の15,800円の個体より800円安く、今朝成約14,980円と同水準。商品写真で7500F刻印と裏面を確認。動作確認は出品者申告で負荷試験・保証なし。1,000〜2,000円クーポン適用可なら14,000〜13,000円（条件未確認）。",
+      "need": "動作確認方法、負荷試験の有無、初期不良対応を購入前に確認。GPU必須。",
+      "support": "AM5 / DDR5 / 6C12T / L3 32MB / 65W / PCIe 5.0 / 内蔵GPUなし",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 15000
+        }
+      ],
+      "demo": false,
+      "revision": 1,
+      "socket": "AM5",
+      "memory": "DDR5",
+      "specs": "Ryzen 5 7500F / Zen 4 / 3.7〜5.0GHz / L3 32MB / 65W",
+      "stockStatus": "販売中（12/27 22:00 JST枠）",
+      "compatibility": {
+        "socket": "AM5",
+        "memory": "DDR5",
+        "bios": "対象マザーボードのCPU対応表・BIOS確認",
+        "support": "AM5 / DDR5 / 6C12T / L3 32MB / 65W / PCIe 5.0 / 内蔵GPUなし",
+        "buildExcluded": false
+      },
+      "url": "https://paypayfleamarket.yahoo.co.jp/item/z755445264",
+      "checkedAt": "2026-12-27",
+      "source": "yahoo",
+      "listingId": "z755445264",
       "listingStatus": "販売中"
     }
   ]
