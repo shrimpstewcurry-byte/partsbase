@@ -1,5 +1,5 @@
 {
-  "count": 672,
+  "count": 673,
   "currency": "JPY",
   "parts": [
     {
@@ -30750,7 +30750,7 @@
       "cat": 0,
       "category": "CPU",
       "store": "メルカリ（個人出品）",
-      "price": 47000,
+      "price": 46000,
       "ship": 0,
       "travel": 0,
       "state": "中古。取り外しまで正常、12/15 Prime95全スレッド約30分・エラー0、WHEA0との出品者記載。試験画像はなし。",
@@ -30759,7 +30759,7 @@
       "upgrade": "AM4",
       "warranty": "CPU本体のみ、メーカー・出品者保証未確認。",
       "damage": "掲載表裏写真あり。大きなピン曲がりは見えないが精細な確認は不可。",
-      "memo": "12/25 19:00 JST枠：メルカリ公式詳細と販売ページで販売中、送料込47,000円。ASUS TUF B450M-PRO GAMING BIOS4622で使用、12/15にPrime95全スレッド約30分エラー0・WHEA0と記載。実測画像なし。CPU写真表裏あり、Ryzen9の箱は代用とのこと。評価48/悪0、本人確認済。発送2〜3日。登録済Yahoo44,000円より3,000円高いがストレス試験の記載が具体的な比較候補。",
+      "memo": "12/25 19:00 JST枠：メルカリ公式詳細と販売ページで販売中、送料込47,000円。ASUS TUF B450M-PRO GAMING BIOS4622で使用、12/15にPrime95全スレッド約30分エラー0・WHEA0と記載。実測画像なし。CPU写真表裏あり、Ryzen9の箱は代用とのこと。評価48/悪0、本人確認済。発送2〜3日。登録済Yahoo44,000円より3,000円高いがストレス試験の記載が具体的な比較候補。 12/27 23:30 JST枠：公式商品詳細で46,000円への値下げ・販売継続確認。",
       "need": "購入前にPrime95・WHEA試験画像、CPU刻印・全ピン・初期不良対応を確認。受取評価前に動作確認。",
       "support": "AM4 / DDR4 / 8C16T / 96MB L3 / 105W / 内蔵GPUなし・クーラー別途",
       "perf": "未判定",
@@ -30771,6 +30771,10 @@
         {
           "date": "2026-12-25",
           "price": 47000
+        },
+        {
+          "date": "2026-12-27",
+          "price": 46000
         }
       ],
       "demo": false,
@@ -30778,7 +30782,7 @@
       "socket": "AM4",
       "memory": "DDR4",
       "specs": "AMD Ryzen 7 5700X3D / 100-000001503 / 8C16T / 3.0〜4.1GHz / L3 96MB / 105W / AM4",
-      "stockStatus": "販売中（12/25 19:00 JST枠確認）",
+      "stockStatus": "販売中（12/27 23:30 JST枠確認）",
       "compatibility": {
         "socket": "AM4",
         "memory": "DDR4",
@@ -30787,7 +30791,7 @@
         "buildExcluded": false
       },
       "url": "https://jp.mercari.com/item/m20904842181",
-      "checkedAt": "2026-12-25",
+      "checkedAt": "2026-12-27",
       "source": "mercari",
       "listingId": "m20904842181",
       "listingStatus": "販売中"
@@ -31783,6 +31787,54 @@
       "checkedAt": "2026-12-27",
       "source": "yahoo",
       "listingId": "z757130410",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-m72899598172",
+      "name": "Samsung DDR4-3200 SO-DIMM 16GB（8GB×2・OCCT30分エラー0）",
+      "cat": 3,
+      "store": "メルカリ",
+      "price": 9980,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古、2枚同一型番・同一製造週。CPU-Z 16GB・2×64bit・1596MHz、OCCTメモリ30分エラー0、Windowsメモリ診断エラーなしの画像確認。",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "説明と異なる不具合は受取評価前に連絡との記載。保証・返品対応の具体条件未確認。",
+      "damage": "目立った傷や汚れなし（出品者記載）。現物2枚写真あり。",
+      "memo": "12/27 23:30 JST枠：約37分前出品、公式商品詳細9,980円送料込・販売中。Samsung M471A1K43EB1-CWE 1Rx8、2022年45週同一、現物ラベル末尾16ECC0B1/16ECC1E6とCPU-Z SPDの各シリアル一致。16GBデュアルチャネル・DDR4-3200 CL22、OCCTメモリ30分完了エラーなし・12/27 Windowsメモリ診断エラーなし画像確認。売主評価良36悪2。発送埼玉1〜2日。予算上限ギリギリだが動作証拠が優秀。",
+      "need": "受取評価前にノートで16GB認識・MemTest等を確認。初期不良条件を購入前に確認。",
+      "support": "DDR4 SO-DIMM 260ピン・1.2V、ノートPC用。UDIMMやDDR5とは非互換。3200 MT/sはモジュール定格で、実速度は機器の上限まで。IdeaPad Gaming 3 15IMH05のi7-10750H構成はLenovo仕様でDDR4-2933。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-27",
+          "price": 9980
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "メモリ",
+      "socket": "対象外",
+      "memory": "DDR4-3200 SO-DIMM 8GB×2",
+      "specs": "Samsung M471A1K43EB1-CWE / DDR4-3200 CL22 / 8GB×2 / 1Rx8 / SO-DIMM 260ピン / 1.2V",
+      "stockStatus": "販売中（12/27 23:30 JST枠確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "DDR4-3200 SO-DIMM",
+        "bios": "対象外",
+        "support": "DDR4 SO-DIMM 260ピン・1.2V、ノートPC用。UDIMMやDDR5とは非互換。3200 MT/sはモジュール定格で、実速度は機器の上限まで。IdeaPad Gaming 3 15IMH05のi7-10750H構成はLenovo仕様でDDR4-2933。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m72899598172",
+      "checkedAt": "2026-12-27",
+      "source": "mercari",
+      "listingId": "m72899598172",
       "listingStatus": "販売中"
     }
   ]
