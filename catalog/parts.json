@@ -1,5 +1,5 @@
 {
-  "count": 683,
+  "count": 684,
   "currency": "JPY",
   "parts": [
     {
@@ -32336,6 +32336,54 @@
       ],
       "demo": false,
       "revision": 1
+    },
+    {
+      "id": "offmall-6854782",
+      "name": "AMD Ryzen 5 7500F（ハードオフ6ヶ月保証）",
+      "cat": 0,
+      "category": "CPU",
+      "store": "ハードオフ大阪湯里店",
+      "price": 16500,
+      "ship": 1000,
+      "travel": 0,
+      "state": "中古Bランク、入荷ホヤホヤ。販売店6ヶ月保証あり。負荷テスト条件・結果未掲載。",
+      "own": "未確保",
+      "bios": "対象マザーボードのCPU対応表・BIOS確認",
+      "upgrade": "AM5",
+      "warranty": "店舗6ヶ月保証。詳細条件は販売店に準拠。",
+      "damage": "透明ケース越しの表裏写真で刻印7500F、裏接点に大きな欠損は見えない。微細な傷・実物状態は未確認。",
+      "memo": "12/29 01:30 JST枠：オフモール商品ページで購入ボタンあり、税込16,500円。都道府県埼玉を選択し参考送料1,000円、計17,500円。発送1〜2日目安、入荷ホヤホヤ、店舗6ヶ月保証。個人売買13,500〜14,980円に対し2,520〜4,000円上乗せだが、保証ありの安心候補。保証の個別条件・負荷テスト・付属品詳細未確認。",
+      "need": "GPU別途必須。対応BIOSと店の保証条件、付属品・送料の最終表示を確認。",
+      "support": "AM5 / DDR5 / 6C12T / L3 32MB / 65W / PCIe 5.0 / 内蔵GPUなし",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-29",
+          "price": 16500
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "socket": "AM5",
+      "memory": "DDR5",
+      "specs": "Ryzen 5 7500F / Zen 4 / 3.7〜5.0GHz / L3 32MB / 65W",
+      "stockStatus": "販売中（12/29 01:30 JST枠）",
+      "compatibility": {
+        "socket": "AM5",
+        "memory": "DDR5",
+        "bios": "対象マザーボードのCPU対応表・BIOS確認",
+        "support": "AM5 / DDR5 / 6C12T / L3 32MB / 65W / PCIe 5.0 / 内蔵GPUなし",
+        "buildExcluded": false
+      },
+      "url": "https://netmall.hardoff.co.jp/product/6854782/",
+      "checkedAt": "2026-12-29",
+      "source": "offmall",
+      "listingId": "6854782",
+      "listingStatus": "販売中"
     }
   ]
 }
