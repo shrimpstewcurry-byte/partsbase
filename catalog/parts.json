@@ -22989,13 +22989,13 @@
       "upgrade": "対象外",
       "warranty": "5年（国内正規保証の規定に準ずる）",
       "damage": "",
-      "memo": "販売ページで税込5,910円・送料無料・24時間以内出荷・購入ボタンを確認。ケーブル固定式。PCIe 6+2ピン×2はメーカー仕様。離島等は配送条件を確認。 12/20 19:00 JST枠：ドスパラ通販の購入欄で在庫なし。店舗在庫とは区別。",
+      "memo": "販売ページで税込5,910円・送料無料・24時間以内出荷・購入ボタンを確認。ケーブル固定式。PCIe 6+2ピン×2はメーカー仕様。離島等は配送条件を確認。 12/20 19:00 JST枠：ドスパラ通販の購入欄で在庫なし。店舗在庫とは区別。 12/28 19:00 JST枠：同じドスパラ商品ページに税込5,910円、24時間以内出荷、カートに入れる表示が復活。既存の販売終了非表示を解除（電源単品チャット通知停止は継続）。",
       "need": "ケースのATX電源規格・配線スペースとGPU補助電源コネクターを確認",
       "support": "標準ATX電源。ケースのATX対応・奥行きと、グラボの補助電源を要確認。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": true,
+      "excluded": false,
       "checks": [],
       "history": [
         {
@@ -23004,25 +23004,25 @@
         }
       ],
       "demo": false,
-      "revision": 1,
+      "revision": 2,
       "category": "電源",
       "socket": "対象外",
       "memory": "対象外",
       "specs": "650W / 80 PLUS Bronze / ATX / 奥行き140mm / PCIe 6+2ピン×2 / 非モジュラー",
-      "stockStatus": "売り切れ",
+      "stockStatus": "販売中（12/28 19:00 JST枠：通販24時間以内出荷・カート確認）",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
         "bios": "対象外",
         "support": "標準ATX電源。ケースのATX対応・奥行きと、グラボの補助電源を要確認。",
         "upgrade": "対象外",
-        "buildExcluded": true
+        "buildExcluded": false
       },
       "url": "https://www.dospara.co.jp/SBR83/IC501875.html",
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2026-12-28",
       "source": "dospara",
       "listingId": "IC501875",
-      "listingStatus": "売り切れ"
+      "listingStatus": "販売中"
     },
     {
       "id": "find-hanada-20261211-unknown-left-top",
