@@ -1,5 +1,5 @@
 {
-  "count": 674,
+  "count": 675,
   "currency": "JPY",
   "parts": [
     {
@@ -31892,6 +31892,54 @@
       "source": "mercari",
       "listingId": "m70957257028",
       "listingStatus": "売り切れ"
+    },
+    {
+      "id": "mercari-m91116784312",
+      "name": "AMD Ryzen 5 7500F（動作確認済み表記・CPU単品）",
+      "cat": 0,
+      "category": "CPU",
+      "store": "メルカリ（個人出品）",
+      "price": 14980,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古、出品タイトルに動作確認済み表記。テスト条件・画面未確認。",
+      "own": "未確保",
+      "bios": "対象マザーボードのCPU対応表・BIOS確認",
+      "upgrade": "AM5",
+      "warranty": "メーカー保証・初期不良対応未確認。",
+      "damage": "外観写真で刻印7500F、IHSに大きな線傷は見えず、縁に少量のグリス様付着。裏接点に目立つ欠損は見えない。",
+      "memo": "12/28 11:00 JST枠：出品13分で発見、公式詳細14,980円送料込、1〜2日発送、評価良1422悪1。タイトル動作確認済USED、CPU本体のみ。写真4枚、IHS刻印・接点確認、診断/負荷試験画像はなく保証も未確認。既報13,500円（IHSに目立つ傷、CPU-Zあり）より1,480円高いが外観と取引評価で比較候補。AMD公式L3 32MB、65W。",
+      "need": "テスト内容と初期不良対応を確認。GPU別途必須。",
+      "support": "AM5 / DDR5 / 6C12T / L3 32MB / 65W / PCIe 5.0 / 内蔵GPUなし",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-28",
+          "price": 14980
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "socket": "AM5",
+      "memory": "DDR5",
+      "specs": "Ryzen 5 7500F / Zen 4 / 3.7〜5.0GHz / L3 32MB / 65W",
+      "stockStatus": "販売中（12/28 11:00 JST枠・公式詳細確認）",
+      "compatibility": {
+        "socket": "AM5",
+        "memory": "DDR5",
+        "bios": "対象マザーボードのCPU対応表・BIOS確認",
+        "support": "AM5 / DDR5 / 6C12T / L3 32MB / 65W / PCIe 5.0 / 内蔵GPUなし",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m91116784312",
+      "checkedAt": "2026-12-28",
+      "source": "mercari",
+      "listingId": "m91116784312",
+      "listingStatus": "販売中"
     }
   ]
 }
