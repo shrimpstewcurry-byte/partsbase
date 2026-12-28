@@ -32293,17 +32293,17 @@
       "category": "GPU",
       "source": "mercari",
       "store": "メルカリ（個人出品）",
-      "price": 22980,
+      "price": 21000,
       "ship": 0,
       "travel": 0,
       "checkedAt": "2026-12-29",
-      "listingStatus": "販売中",
-      "stockStatus": "販売中（12/29 01:00 JST枠）",
+      "listingStatus": "売り切れ",
+      "stockStatus": "売り切れ（12/29 02:30 JST枠）",
       "state": "中古。出品者は特に問題なしと記載。WindowsでRTX2070 SUPER 8GB認識画像あり。",
       "own": "未確保",
       "damage": "搭載中の写真でバックプレートに細かな埃、ネジ周辺変色。ファン・端子未確認。",
       "warranty": "保証・初期不良対応未確認。",
-      "memo": "12/29 00:30 JST枠：公式メルカリで送料込23,280円販売中、出品21分前。良213悪0。Windowsシステム情報でRTX2070 SUPER 8GB認識。現物ラベルEAN4710562241020がPalit RTX2070 SUPER X 8G NE6207S019P2-180Fと一致する販売店情報。負荷テスト、ファン音、各端子テスト、保証未確認。直近成約22,000〜24,800円で相場並み。現用RTX2080より性能アップではない。 12/29 01:00 JST枠：公式詳細で23280円から22980円に小幅値下げ、販売中。",
+      "memo": "12/29 00:30 JST枠：公式メルカリで送料込23,280円販売中、出品21分前。良213悪0。Windowsシステム情報でRTX2070 SUPER 8GB認識。現物ラベルEAN4710562241020がPalit RTX2070 SUPER X 8G NE6207S019P2-180Fと一致する販売店情報。負荷テスト、ファン音、各端子テスト、保証未確認。直近成約22,000〜24,800円で相場並み。現用RTX2080より性能アップではない。 12/29 01:00 JST枠：公式詳細で23280円から22980円に小幅値下げ、販売中。 12/29 02:30 JST枠：公式詳細で21,000円に値下がり後、販売終了を確認。組み立て候補から除外。",
       "need": "GPU-Z、負荷テスト、ファン音・端子、補助電源と寸法、保証を確認。",
       "specs": "RTX2070 SUPER / GDDR6 8GB / DP×3 HDMI（出品者記載） / Palit X 8G",
       "support": "PCIe x16。個別の補助電源・長さと電源容量は購入前に確認。",
@@ -32313,7 +32313,7 @@
         "bios": "対象外",
         "support": "PCIe x16。個別の補助電源・長さと電源容量は購入前に確認。",
         "upgrade": "対象外",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "socket": "PCIe x16",
       "memory": "GDDR6 8GB",
@@ -32322,7 +32322,7 @@
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -32332,6 +32332,10 @@
         {
           "date": "2026-12-29",
           "price": 22980
+        },
+        {
+          "date": "2026-12-29",
+          "price": 21000
         }
       ],
       "demo": false,
