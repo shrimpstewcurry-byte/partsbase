@@ -1,5 +1,5 @@
 {
-  "count": 678,
+  "count": 679,
   "currency": "JPY",
   "parts": [
     {
@@ -32085,6 +32085,54 @@
       "source": "mercari",
       "listingId": "m26368573171",
       "listingStatus": "売り切れ"
+    },
+    {
+      "id": "mercari-m66067831344",
+      "name": "Crucial MX500 500GB SATA SSD（健康度99%・1,483時間）",
+      "cat": 4,
+      "store": "メルカリ（個人出品）",
+      "price": 6900,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古。掲載CDIで正常99%、1,483時間、書込3,727GB。取り外し後フォーマット・認識確認。",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "販売者の保証・返品条件は個別記載なし。",
+      "damage": "目立った傷や汚れなしとの出品表示。ラベル・端子写真あり。",
+      "memo": "12/28 22:30 JST枠：メルカリ公式詳細で販売中、送料込み6,900円。掲載CrystalDiskInfo画像の型番CT500MX500SSD1、シリアル1830E14AE237は現物ラベルと一致。正常99%、1,483時間、電源投入2,208回、ホスト書込3,727GB。代替NAND・訂正不能エラー・CRC・保留/回復不能セクタ・書込/消去失敗各0。USB外付けケース経由で認識・フォーマット。速度実測・保証未確認。出品者良181悪0、1〜2日発送。HP S700保証付き7,200円との差300円、MX500の状態・診断証拠が良好。NVMeも引き続き比較。",
+      "need": "速度実測と初期不良への対応を確認。SATAデータケーブルと電源ケーブルが必要。",
+      "support": "2.5インチSATA。SATAデータケーブルとSATA電源が必要。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-28",
+          "price": 6900
+        }
+      ],
+      "demo": false,
+      "revision": 1,
+      "category": "SSD／HDD",
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "Crucial CT500MX500SSD1 / 500GB / 2.5インチ SATA 6Gb/s",
+      "stockStatus": "販売中（12/28 22:30 JST枠・メルカリ公式詳細）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "2.5インチSATA。SATAデータケーブルとSATA電源が必要。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m66067831344",
+      "checkedAt": "2026-12-28",
+      "source": "mercari",
+      "listingId": "m66067831344",
+      "listingStatus": "販売中"
     }
   ]
 }
