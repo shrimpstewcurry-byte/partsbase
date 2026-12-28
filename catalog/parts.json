@@ -1,5 +1,5 @@
 {
-  "count": 680,
+  "count": 681,
   "currency": "JPY",
   "parts": [
     {
@@ -32181,6 +32181,55 @@
       "source": "mercari",
       "listingId": "m44408293955",
       "listingStatus": "販売中"
+    },
+    {
+      "cat": 10,
+      "category": "その他",
+      "ship": 0,
+      "travel": 0,
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "出品者は初期不良時メーカー連絡と記載。メーカー保証の譲渡・購入証明は未確認。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "demo": false,
+      "socket": "対象外",
+      "memory": "対象外",
+      "revision": 1,
+      "unknownPrice": false,
+      "checkedAt": "2026-12-29",
+      "source": "mercari",
+      "listingStatus": "販売中",
+      "stockStatus": "販売中（12/29 00:00 JST枠）",
+      "id": "mercari-m61004834503",
+      "listingId": "m61004834503",
+      "url": "https://jp.mercari.com/item/m61004834503",
+      "store": "メルカリ（個人出品）",
+      "name": "NB ERGONOMIC MODEL-F80 ガススプリング式モニターアーム（マットチャコール）",
+      "price": 2600,
+      "state": "新品未開封との出品者記載。箱写真でMODEL-F80、17〜30型、最大9kg、マットチャコール確認。",
+      "damage": "外箱角に小さな潰れ・スレ。未開封のため内部・動作・付属品未確認。",
+      "memo": "12/29 00:00 JST枠：メルカリ公式詳細で送料込み2,600円販売中、出品約32分前。良336悪5、2〜3日発送。箱の実物写真でモデルF80を確認。公式F80の17〜30型・2〜9kg仕様 https://www.northbayou.ae/product/f80-gas-strut-desktop-mount/ 。国内公式F80系3,830円（送料別） https://nbergonomic.jp/products/f80-g 。新品未開封として低価格。",
+      "need": "モニター本体の重量・VESA穴、机の厚さと強度、ネジ、付属品、初期不良対応を確認。",
+      "support": "17〜30型、2〜9kg、VESA75×75／100×100、クランプ・グロメット。天板厚・裏面スペース・モニター重量とネジの確認が必要。",
+      "specs": "MODEL-F80 / ガススプリング / 17〜30型 / 2〜9kg / VESA75・100 / クランプ・グロメット / マットチャコール",
+      "history": [
+        {
+          "date": "2026-12-29",
+          "price": 2600
+        }
+      ],
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "17〜30型、2〜9kg、VESA75×75／100×100、クランプ・グロメット。天板厚・裏面スペース・モニター重量とネジの確認が必要。",
+        "buildExcluded": false
+      }
     }
   ]
 }
