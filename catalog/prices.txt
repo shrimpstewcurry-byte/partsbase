@@ -1,4 +1,4 @@
-PartsBase 574件（円） 同期 2026-12-28T01:52:45+00:00
+PartsBase 575件（円） 同期 2026-12-28T04:52:50+00:00
 ASRock B550M Phantom Gaming 4｜7980｜ドスパラ通販
 MONTECH XR (W-DP) White · 白ガラスATXケース｜6980｜ドスパラ通販
 ASRock B650M Pro X3D WiFi（黒基板・銀ヒートシンク）｜12980｜ドスパラ通販（鹿児島アクロスプラザ与次郎店）
@@ -455,6 +455,7 @@ AMD Ryzen 5 8400F（低予算AM5候補）｜11000｜メルカリ（個人出品�
 Alienware Aurora R9 · i7-9700 / RTX 2060 SUPER｜68600｜メルカリ（個人出品）
 ASUS PRIME B550M-A WIFI II（未開封）｜10900｜メルカリ（個人出品）
 ASRock B850M Steel Legend WiFi（白基板・銀ヒートシンク）｜17000｜メルカリ（個人出品）
+Cooler Master MasterBox MB600L Blue（MCB-B600L-KA5N-S01相当）｜2650｜メルカリ
 Samsung DDR4-3200 SO-DIMM 16GB（8GB×2・OCCT30分エラー0）｜9980｜メルカリ
 AMD Ryzen 5 7600（負荷テスト記載・CPU単品）｜18000｜メルカリ（個人出品）
 InWin 303 Black（IW-CF06B）｜4000｜メルカリ
