@@ -1,4 +1,4 @@
-PartsBase 580件（円） 同期 2026-12-28T15:24:07+00:00
+PartsBase 580件（円） 同期 2026-12-28T15:51:12+00:00
 ASRock B550M Phantom Gaming 4｜7980｜ドスパラ通販
 MSI MAG A650BNL · 650W Bronze｜5910｜ドスパラ通販
 MONTECH XR (W-DP) White · 白ガラスATXケース｜6980｜ドスパラ通販
@@ -455,8 +455,8 @@ ASRock B650M Pro RS（白銀ヒートシンク・Aランク・欠品あり）｜
 AMD Ryzen 5 8400F（低予算AM5候補）｜11000｜メルカリ（個人出品）
 Alienware Aurora R9 · i7-9700 / RTX 2060 SUPER｜68600｜メルカリ（個人出品）
 ASUS TUF B450M-PLUS GAMING（BIOS 4645）｜6000｜メルカリ（個人出品）
-Palit GeForce RTX 2070 SUPER X 8G（認識画像あり）｜23280｜メルカリ（個人出品）
-ASUS PRIME B550M-A WIFI II（未開封）｜10900｜メルカリ（個人出品）
+Palit GeForce RTX 2070 SUPER X 8G（認識画像あり）｜22980｜メルカリ（個人出品）
+ASUS PRIME B550M-A WIFI II（未開封）｜10800｜メルカリ（個人出品）
 ASRock B850M Steel Legend WiFi（白基板・銀ヒートシンク）｜17000｜メルカリ（個人出品）
 Samsung 860 EVO 500GB SATA SSD（健康度99%・2,698時間）｜7000｜メルカリ（個人出品）
 ENERMAXケース自作PC · Ryzen 5 2600 / GTX 1080 8GB / DDR4 16GB / SSD 500GB｜35000｜メルカリ（個人出品）
