@@ -1,5 +1,5 @@
 {
-  "count": 673,
+  "count": 674,
   "currency": "JPY",
   "parts": [
     {
@@ -27233,7 +27233,7 @@
       "cat": 1,
       "category": "マザーボード",
       "store": "メルカリ（個人出品）",
-      "price": 11000,
+      "price": 10900,
       "ship": 0,
       "travel": 0,
       "state": "新品未開封（出品者記載）",
@@ -27242,7 +27242,7 @@
       "upgrade": "X3D用は要BIOS確認",
       "warranty": "購入証明・メーカー保証が使えるか未確認",
       "damage": "未開封のため未確認",
-      "memo": "12/27 19:00 JST日次確認：同一出品ID、同型番・新品未開封の説明で公式詳細availableを確認、販売再開。11,000円送料込み。購入証明・保証未確認。 12/19 20:30 JST枠、公式アプリで販売中・送料込み。出品者は正規代理店購入と記載。BIOS版数、購入証明、保証未確認。 12/21 04:00 JST枠：公式商品詳細で販売終了再確認（購入不可、成約かは未確認）。",
+      "memo": "12/27 19:00 JST日次確認：同一出品ID、同型番・新品未開封の説明で公式詳細availableを確認、販売再開。11,000円送料込み。購入証明・保証未確認。 12/19 20:30 JST枠、公式アプリで販売中・送料込み。出品者は正規代理店購入と記載。BIOS版数、購入証明、保証未確認。 12/21 04:00 JST枠：公式商品詳細で販売終了再確認（購入不可、成約かは未確認）。 12/28 10:00 JST枠：11,000→10,900円。販売中、保証とBIOS未確認。",
       "need": "購入証明と保証条件を確認。5700X3D搭載前にBIOS確認。",
       "support": "AM4 / microATX / DDR4。ASUS公式CPU表で5700X3DはBIOS 2803以降。現品のBIOS版数は不明。",
       "perf": "未判定",
@@ -27258,6 +27258,10 @@
         {
           "date": "2026-12-27",
           "price": 11000
+        },
+        {
+          "date": "2026-12-28",
+          "price": 10900
         }
       ],
       "demo": false,
@@ -27265,7 +27269,7 @@
       "socket": "AM4",
       "memory": "DDR4",
       "specs": "B550 / AM4 / microATX / DDR4×4 / Wi-Fi 6",
-      "stockStatus": "販売中（12/27 19:00 JST日次確認・再開）",
+      "stockStatus": "販売中（12/28 10:00 JST枠・公式詳細確認）",
       "compatibility": {
         "socket": "AM4",
         "memory": "DDR4",
@@ -27274,7 +27278,7 @@
         "buildExcluded": false
       },
       "url": "https://jp.mercari.com/item/m33708280776",
-      "checkedAt": "2026-12-27",
+      "checkedAt": "2026-12-28",
       "source": "mercari",
       "listingId": "m33708280776",
       "listingStatus": "販売中"
@@ -31839,6 +31843,54 @@
       "checkedAt": "2026-12-27",
       "source": "mercari",
       "listingId": "m72899598172",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-m70957257028",
+      "name": "Silicon Power A58 512GB SATA SSD ⑮（健康100%・4,420時間）",
+      "cat": 4,
+      "store": "メルカリ（個人出品）",
+      "price": 6200,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古、掲載CDI正常100%、4,420時間、ホスト書込3,585GB、NAND書込2,668GB。",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "保証・返品条件の個別記載なし。",
+      "damage": "目立つ傷汚れなしと出品者記載。本体表裏・ラベル写真あり。",
+      "memo": "12/28 10:00 JST枠：公式詳細販売中、送料込み6,200円。出品者同じ別個体⑮。CDI 9.8.0：正常100%、4,420時間、1,210回、ホスト読込5,418GB/書込3,585GB、NAND書込2,668GB。代替処理・訂正不能・CRC・稼働後不良ブロック・書込/消去失敗各0、初期不良ブロック4。現物写真A58 512GB SATA、CDI内部S/N末尾6215と外側バーコード24035857-080195は異なり対応関係未確認。売主は掲載画像3が当該品の診断との説明。初期化済との記載、1〜2日発送、良287悪1、保証・速度実測未確認。直近の別個体6,400円及びCFD6,480円売切、SATAの割安候補。",
+      "need": "診断画像が現物と一致するか、保証・返品条件を購入前に確認。",
+      "support": "2.5インチSATA。SATAデータケーブルとSATA電源が必要。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-28",
+          "price": 6200
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "SSD／HDD",
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "Silicon Power A58 / 512GB / 2.5インチ SATA 6Gb/s",
+      "stockStatus": "販売中（12/28 10:00 JST枠・公式詳細確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "2.5インチSATA。SATAデータケーブルとSATA電源が必要。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m70957257028",
+      "checkedAt": "2026-12-28",
+      "source": "mercari",
+      "listingId": "m70957257028",
       "listingStatus": "販売中"
     }
   ]
