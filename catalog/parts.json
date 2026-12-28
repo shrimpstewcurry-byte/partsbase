@@ -31955,13 +31955,13 @@
       "upgrade": "対象外",
       "warranty": "保証・返品条件未確認。",
       "damage": "細かな傷。背面の拡張スロットカバー1枚欠品に見える。ネジ一部欠品の可能性。",
-      "memo": "12/28 14:00枠：メルカリ公式詳細で送料込み2,650円・販売中、出品35分前。出品者良126/悪0。外箱、純正120mmファン1基、説明書、ネジ類は出品者記載。写真で青い前面アクセント、アクリル側板、5.25インチベイ、フロントUSB3.0×2、内部、背面を確認。ファンは未装着で現物と作動未確認。掲載寸法はV2と混同の可能性があり、国内代理店の初代Blue仕様を採用。https://www.ask-corp.jp/products/cooler-master/middle-pccase/masterbox-mb600l.html",
+      "memo": "12/28 14:00枠：メルカリ公式詳細で送料込み2,650円・販売中、出品35分前。出品者良126/悪0。外箱、純正120mmファン1基、説明書、ネジ類は出品者記載。写真で青い前面アクセント、アクリル側板、5.25インチベイ、フロントUSB3.0×2、内部、背面を確認。ファンは未装着で現物と作動未確認。掲載寸法はV2と混同の可能性があり、国内代理店の初代Blue仕様を採用。https://www.ask-corp.jp/products/cooler-master/middle-pccase/masterbox-mb600l.html 12/28 23:30 JST枠：メルカリ公式詳細で販売終了確認。最終2,650円、候補から除外。",
       "need": "ファン・フロントUSB/電源スイッチ動作、ネジ・スペーサー、欠品カバー、ラジエーター実寸を確認。白360mm簡易水冷用には優先しない。",
       "support": "ATX/mATX/Mini-ITX、GPU長400mm、CPUクーラー高160mm、ATX電源奥行180mm。前面最大280mmラジエーター（国内代理店仕様）。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -31975,20 +31975,20 @@
       "socket": "対象外",
       "memory": "対象外",
       "specs": "ATX / mATX / Mini-ITX / GPU最大400mm / 空冷高160mm / 5.25インチベイ / USB3.0×2 / アクリル側板 / 120mmファン1基付属との記載",
-      "stockStatus": "販売中（12/28 14:00 JST枠）",
+      "stockStatus": "売り切れ（12/28 23:30 JST枠・メルカリ公式詳細）",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
         "bios": "対象外",
         "support": "ATX/mATX/Mini-ITX、GPU長400mm、CPUクーラー高160mm、ATX電源奥行180mm。前面最大280mmラジエーター（国内代理店仕様）。",
         "upgrade": "対象外",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m69027032340",
       "checkedAt": "2026-12-28",
       "source": "mercari",
       "listingId": "m69027032340",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "mercari-m29182807131",
