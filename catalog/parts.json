@@ -1,5 +1,5 @@
 {
-  "count": 675,
+  "count": 676,
   "currency": "JPY",
   "parts": [
     {
@@ -31939,6 +31939,55 @@
       "checkedAt": "2026-12-28",
       "source": "mercari",
       "listingId": "m91116784312",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-m69027032340",
+      "name": "Cooler Master MasterBox MB600L Blue（MCB-B600L-KA5N-S01相当）",
+      "cat": 6,
+      "store": "メルカリ",
+      "price": 2650,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古・動作問題なしと出品者記載。アクリルサイドパネル、青色アクセント。",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "保証・返品条件未確認。",
+      "damage": "細かな傷。背面の拡張スロットカバー1枚欠品に見える。ネジ一部欠品の可能性。",
+      "memo": "12/28 14:00枠：メルカリ公式詳細で送料込み2,650円・販売中、出品35分前。出品者良126/悪0。外箱、純正120mmファン1基、説明書、ネジ類は出品者記載。写真で青い前面アクセント、アクリル側板、5.25インチベイ、フロントUSB3.0×2、内部、背面を確認。ファンは未装着で現物と作動未確認。掲載寸法はV2と混同の可能性があり、国内代理店の初代Blue仕様を採用。https://www.ask-corp.jp/products/cooler-master/middle-pccase/masterbox-mb600l.html",
+      "need": "ファン・フロントUSB/電源スイッチ動作、ネジ・スペーサー、欠品カバー、ラジエーター実寸を確認。白360mm簡易水冷用には優先しない。",
+      "support": "ATX/mATX/Mini-ITX、GPU長400mm、CPUクーラー高160mm、ATX電源奥行180mm。前面最大280mmラジエーター（国内代理店仕様）。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-28",
+          "price": 2650
+        }
+      ],
+      "demo": false,
+      "revision": 1,
+      "category": "ケース",
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "ATX / mATX / Mini-ITX / GPU最大400mm / 空冷高160mm / 5.25インチベイ / USB3.0×2 / アクリル側板 / 120mmファン1基付属との記載",
+      "stockStatus": "販売中（12/28 14:00 JST枠）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "ATX/mATX/Mini-ITX、GPU長400mm、CPUクーラー高160mm、ATX電源奥行180mm。前面最大280mmラジエーター（国内代理店仕様）。",
+        "upgrade": "対象外",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m69027032340",
+      "checkedAt": "2026-12-28",
+      "source": "mercari",
+      "listingId": "m69027032340",
       "listingStatus": "販売中"
     }
   ]
