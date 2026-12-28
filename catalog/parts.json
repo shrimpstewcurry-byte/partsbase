@@ -1,5 +1,5 @@
 {
-  "count": 677,
+  "count": 678,
   "currency": "JPY",
   "parts": [
     {
@@ -32036,6 +32036,54 @@
         "buildExcluded": false
       },
       "checkedAt": "2026-12-28",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-m26368573171",
+      "name": "Crucial DDR4-3200 SO-DIMM 16GB（8GB×2、初期不具合返品対応記載）",
+      "cat": 3,
+      "store": "メルカリ",
+      "price": 9500,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古同一型番2枚、現物ラベルとCPU-Z各SPDシリアル一致、両スロット8GB DDR4-3200認識。負荷テスト未確認。",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "起動しない等の不具合は配送補償または返品対応と記載、受取評価前に連絡。具体的条件未確認。",
+      "damage": "目立つ傷・汚れなし（出品者記載）。現物表裏写真確認。",
+      "memo": "12/28 18:30 JST枠：15分前出品、送料込9,500円。現物Crucial CT8G4SFRA32A.M4FE 8GB×2、ラベル1.2V CL22、シリアルE64A665B / E64A6626はCPU-Z SPD両スロットと一致。CPU-Z 2022年5週、Micron DRAM、1 rank、JEDEC3200 CL22。負荷テストなし。売主良2192悪11、発送1〜2日、他サイト併売。9,980円Samsungより480円安い、初期不具合対応明記。ただしSamsungは負荷テスト証拠あり。",
+      "need": "受取評価前にノートで16GB認識・MemTest等を確認。返品条件を購入前確認。",
+      "support": "DDR4 SO-DIMM 260ピン・1.2V、ノートPC用。UDIMMやDDR5とは非互換。3200 MT/sはモジュール定格で、実速度は機器の上限まで。IdeaPad Gaming 3 15IMH05のi7-10750H構成はLenovo仕様でDDR4-2933。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-28",
+          "price": 9500
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "メモリ",
+      "socket": "対象外",
+      "memory": "DDR4-3200 SO-DIMM 8GB×2",
+      "specs": "Crucial CT8G4SFRA32A.M4FE / DDR4-3200 CL22 / 8GB×2 / SO-DIMM 260ピン / 1.2V / 1 rank",
+      "stockStatus": "販売中（12/28 18:30 JST枠確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "DDR4-3200 SO-DIMM",
+        "bios": "対象外",
+        "support": "DDR4 SO-DIMM 260ピン・1.2V、ノートPC用。UDIMMやDDR5とは非互換。3200 MT/sはモジュール定格で、実速度は機器の上限まで。IdeaPad Gaming 3 15IMH05のi7-10750H構成はLenovo仕様でDDR4-2933。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m26368573171",
+      "checkedAt": "2026-12-28",
+      "source": "mercari",
+      "listingId": "m26368573171",
       "listingStatus": "販売中"
     }
   ]
