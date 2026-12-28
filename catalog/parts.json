@@ -1,5 +1,5 @@
 {
-  "count": 681,
+  "count": 683,
   "currency": "JPY",
   "parts": [
     {
@@ -32230,6 +32230,104 @@
         "support": "17〜30型、2〜9kg、VESA75×75／100×100、クランプ・グロメット。天板厚・裏面スペース・モニター重量とネジの確認が必要。",
         "buildExcluded": false
       }
+    },
+    {
+      "id": "mercari-m51818977463",
+      "name": "ENERMAXケース自作PC · Ryzen 5 2600 / GTX 1080 8GB / DDR4 16GB / SSD 500GB",
+      "cat": 8,
+      "category": "中古完成品",
+      "store": "メルカリ（個人出品）",
+      "price": 35000,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古。Windowsタスクマネージャー掲載写真でCPU、メモリ、SSD、GPU認識を確認。負荷テスト未確認。",
+      "own": "未確保",
+      "bios": "未確認",
+      "upgrade": "AM4・BIOSによる",
+      "warranty": "出品者は返品不可と記載。初期不良対応未確認。",
+      "damage": "ケース外装に使用感。内部・端子の状態未確認。",
+      "memo": "12/29 00:30枠：公式メルカリで送料込み35,000円販売中、出品約15分前。出品者良38悪0。Windowsタスクマネージャー写真にRyzen 5 2600 6C12T、DDR4 16GB(2/4スロット・2667 MT/s)、Samsung SSD 860 EVO 500GB、GTX1080専用8GB。起動・認識証拠あり。電源、MB、負荷テスト、SSD健康、OS版・認証・初期化は未確認。本体のみ、簡易包装。現用5600X/2080より低性能、旧AM4サブ機用途。マザーが対応すればCPU更新の余地あり。",
+      "need": "電源、マザー、OS初期化/認証、SSD健康、負荷時安定性、梱包、初期不良対応を確認。電源コード別途。",
+      "support": "AM4 Ryzen 5 2600。マザーの正確な型番とBIOS、電源型番・容量・端子、ケース寸法未確認。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-29",
+          "price": 35000
+        }
+      ],
+      "demo": false,
+      "revision": 1,
+      "socket": "AM4",
+      "memory": "DDR4 16GB(2枚/2667MT/s認識)",
+      "specs": "Ryzen 5 2600 / GTX1080 8GB / DDR4 16GB 2667 / Samsung 860 EVO 500GB SATA / ENERMAXケース / Windows起動画面あり",
+      "stockStatus": "販売中（12/29 00:30 JST枠）",
+      "compatibility": {
+        "socket": "AM4",
+        "memory": "DDR4 16GB",
+        "bios": "未確認",
+        "support": "AM4 Ryzen 5 2600。マザーの正確な型番とBIOS、電源型番・容量・端子、ケース寸法未確認。",
+        "upgrade": "AM4・BIOSによる",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m51818977463",
+      "checkedAt": "2026-12-29",
+      "source": "mercari",
+      "listingId": "m51818977463",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-m29256994645",
+      "listingId": "m29256994645",
+      "url": "https://jp.mercari.com/item/m29256994645",
+      "name": "Palit GeForce RTX 2070 SUPER X 8G（認識画像あり）",
+      "cat": 2,
+      "category": "GPU",
+      "source": "mercari",
+      "store": "メルカリ（個人出品）",
+      "price": 23280,
+      "ship": 0,
+      "travel": 0,
+      "checkedAt": "2026-12-29",
+      "listingStatus": "販売中",
+      "stockStatus": "販売中（12/29 00:30 JST枠）",
+      "state": "中古。出品者は特に問題なしと記載。WindowsでRTX2070 SUPER 8GB認識画像あり。",
+      "own": "未確保",
+      "damage": "搭載中の写真でバックプレートに細かな埃、ネジ周辺変色。ファン・端子未確認。",
+      "warranty": "保証・初期不良対応未確認。",
+      "memo": "12/29 00:30 JST枠：公式メルカリで送料込23,280円販売中、出品21分前。良213悪0。Windowsシステム情報でRTX2070 SUPER 8GB認識。現物ラベルEAN4710562241020がPalit RTX2070 SUPER X 8G NE6207S019P2-180Fと一致する販売店情報。負荷テスト、ファン音、各端子テスト、保証未確認。直近成約22,000〜24,800円で相場並み。現用RTX2080より性能アップではない。",
+      "need": "GPU-Z、負荷テスト、ファン音・端子、補助電源と寸法、保証を確認。",
+      "specs": "RTX2070 SUPER / GDDR6 8GB / DP×3 HDMI（出品者記載） / Palit X 8G",
+      "support": "PCIe x16。個別の補助電源・長さと電源容量は購入前に確認。",
+      "compatibility": {
+        "socket": "PCIe x16",
+        "memory": "GDDR6 8GB",
+        "bios": "対象外",
+        "support": "PCIe x16。個別の補助電源・長さと電源容量は購入前に確認。",
+        "upgrade": "対象外",
+        "buildExcluded": false
+      },
+      "socket": "PCIe x16",
+      "memory": "GDDR6 8GB",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-29",
+          "price": 23280
+        }
+      ],
+      "demo": false,
+      "revision": 1
     }
   ]
 }
