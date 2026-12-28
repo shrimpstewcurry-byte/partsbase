@@ -1,4 +1,4 @@
-PartsBase 577件（円） 同期 2026-12-28T14:22:40+00:00
+PartsBase 578件（円） 同期 2026-12-28T14:52:50+00:00
 ASRock B550M Phantom Gaming 4｜7980｜ドスパラ通販
 MSI MAG A650BNL · 650W Bronze｜5910｜ドスパラ通販
 MONTECH XR (W-DP) White · 白ガラスATXケース｜6980｜ドスパラ通販
@@ -458,6 +458,7 @@ ASUS TUF B450M-PLUS GAMING（BIOS 4645）｜6000｜メルカリ（個人出品�
 ASUS PRIME B550M-A WIFI II（未開封）｜10900｜メルカリ（個人出品）
 ASRock B850M Steel Legend WiFi（白基板・銀ヒートシンク）｜17000｜メルカリ（個人出品）
 Samsung 860 EVO 500GB SATA SSD（健康度99%・2,698時間）｜7000｜メルカリ（個人出品）
+NB ERGONOMIC MODEL-F80 ガススプリング式モニターアーム（マットチャコール）｜2600｜メルカリ（個人出品）
 Samsung DDR4-3200 SO-DIMM 16GB（8GB×2・OCCT30分エラー0）｜9980｜メルカリ
 AMD Ryzen 5 7600（負荷テスト記載・CPU単品）｜18000｜メルカリ（個人出品）
 InWin 303 Black（IW-CF06B）｜4000｜メルカリ
