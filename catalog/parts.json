@@ -32249,27 +32249,31 @@
       "cat": 8,
       "category": "中古完成品",
       "store": "メルカリ（個人出品）",
-      "price": 35000,
+      "price": 30000,
       "ship": 0,
       "travel": 0,
-      "state": "中古。Windowsタスクマネージャー掲載写真でCPU、メモリ、SSD、GPU認識を確認。負荷テスト未確認。",
+      "state": "中古。タスクマネージャー写真で構成認識を確認。出品者記載で初期化・動作確認済み、Windows 10 Home。負荷テスト未確認。",
       "own": "未確保",
       "bios": "未確認",
       "upgrade": "AM4・BIOSによる",
       "warranty": "出品者は返品不可と記載。初期不良対応未確認。",
       "damage": "ケース外装に使用感。内部・端子の状態未確認。",
-      "memo": "12/29 00:30枠：公式メルカリで送料込み35,000円販売中、出品約15分前。出品者良38悪0。Windowsタスクマネージャー写真にRyzen 5 2600 6C12T、DDR4 16GB(2/4スロット・2667 MT/s)、Samsung SSD 860 EVO 500GB、GTX1080専用8GB。起動・認識証拠あり。電源、MB、負荷テスト、SSD健康、OS版・認証・初期化は未確認。本体のみ、簡易包装。現用5600X/2080より低性能、旧AM4サブ機用途。マザーが対応すればCPU更新の余地あり。",
-      "need": "電源、マザー、OS初期化/認証、SSD健康、負荷時安定性、梱包、初期不良対応を確認。電源コード別途。",
+      "memo": "12/29 00:30枠：公式メルカリで送料込み35,000円販売中、出品約15分前。出品者良38悪0。Windowsタスクマネージャー写真にRyzen 5 2600 6C12T、DDR4 16GB(2/4スロット・2667 MT/s)、Samsung SSD 860 EVO 500GB、GTX1080専用8GB。起動・認識証拠あり。電源、MB、負荷テスト、SSD健康、OS版・認証・初期化は未確認。本体のみ、簡易包装。現用5600X/2080より低性能、旧AM4サブ機用途。マザーが対応すればCPU更新の余地あり。 12/29 22:00 JST枠：メルカリ公式詳細がオークション形式・表示30,000円に変化、即購入価格ではないため通常販売一覧と構成計算から除外（売り切れではない）。最新説明はWindows 10 Home、初期化・動作確認済み、電源ケーブル付属、埼玉県ふじみ野市直接引取の値引き可（額未確定）。",
+      "need": "即購入価格なし、入札・落札額は未確定。電源、マザー、SSD健康、負荷時安定性、初期不良対応を確認。",
       "support": "AM4 Ryzen 5 2600。マザーの正確な型番とBIOS、電源型番・容量・端子、ケース寸法未確認。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
           "date": "2026-12-29",
           "price": 35000
+        },
+        {
+          "date": "2026-12-29",
+          "price": 30000
         }
       ],
       "demo": false,
@@ -32277,20 +32281,20 @@
       "socket": "AM4",
       "memory": "DDR4 16GB(2枚/2667MT/s認識)",
       "specs": "Ryzen 5 2600 / GTX1080 8GB / DDR4 16GB 2667 / Samsung 860 EVO 500GB SATA / ENERMAXケース / Windows起動画面あり",
-      "stockStatus": "販売中（12/29 00:30 JST枠）",
+      "stockStatus": "オークション形式（12/29 22:00 JST枠確認、表示30,000円は即購入価格ではない）",
       "compatibility": {
         "socket": "AM4",
         "memory": "DDR4 16GB",
         "bios": "未確認",
         "support": "AM4 Ryzen 5 2600。マザーの正確な型番とBIOS、電源型番・容量・端子、ケース寸法未確認。",
         "upgrade": "AM4・BIOSによる",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m51818977463",
       "checkedAt": "2026-12-29",
       "source": "mercari",
       "listingId": "m51818977463",
-      "listingStatus": "販売中"
+      "listingStatus": "オークション（入札価格）"
     },
     {
       "id": "mercari-m29256994645",
