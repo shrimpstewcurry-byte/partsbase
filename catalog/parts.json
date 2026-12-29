@@ -31920,13 +31920,13 @@
       "upgrade": "AM5",
       "warranty": "メーカー保証・初期不良対応未確認。",
       "damage": "外観写真で刻印7500F、IHSに大きな線傷は見えず、縁に少量のグリス様付着。裏接点に目立つ欠損は見えない。",
-      "memo": "12/28 11:00 JST枠：出品13分で発見、公式詳細14,980円送料込、1〜2日発送、評価良1422悪1。タイトル動作確認済USED、CPU本体のみ。写真4枚、IHS刻印・接点確認、診断/負荷試験画像はなく保証も未確認。既報13,500円（IHSに目立つ傷、CPU-Zあり）より1,480円高いが外観と取引評価で比較候補。AMD公式L3 32MB、65W。",
+      "memo": "12/28 11:00 JST枠：出品13分で発見、公式詳細14,980円送料込、1〜2日発送、評価良1422悪1。タイトル動作確認済USED、CPU本体のみ。写真4枚、IHS刻印・接点確認、診断/負荷試験画像はなく保証も未確認。既報13,500円（IHSに目立つ傷、CPU-Zあり）より1,480円高いが外観と取引評価で比較候補。AMD公式L3 32MB、65W。 12/30 04:00 JST枠：公式詳細status=sold、14,980円の販売終了を確認。履歴保持・構成候補除外。",
       "need": "テスト内容と初期不良対応を確認。GPU別途必須。",
       "support": "AM5 / DDR5 / 6C12T / L3 32MB / 65W / PCIe 5.0 / 内蔵GPUなし",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -31939,19 +31939,19 @@
       "socket": "AM5",
       "memory": "DDR5",
       "specs": "Ryzen 5 7500F / Zen 4 / 3.7〜5.0GHz / L3 32MB / 65W",
-      "stockStatus": "販売中（12/28 11:00 JST枠・公式詳細確認）",
+      "stockStatus": "売り切れ（12/30 04:00 JST枠・メルカリ公式詳細確認）",
       "compatibility": {
         "socket": "AM5",
         "memory": "DDR5",
         "bios": "対象マザーボードのCPU対応表・BIOS確認",
         "support": "AM5 / DDR5 / 6C12T / L3 32MB / 65W / PCIe 5.0 / 内蔵GPUなし",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m91116784312",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2026-12-30",
       "source": "mercari",
       "listingId": "m91116784312",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "mercari-m69027032340",
