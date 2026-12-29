@@ -32012,13 +32012,13 @@
       "upgrade": "Ryzen 5000・X3D対応",
       "warranty": "出品者はNCNR記載。保証なし。",
       "damage": "ソケット・基板の目立つ破損は写真上見当たらない。付属バックパネルのみ、M.2ネジ等は未確認。",
-      "memo": "12/28 14:30枠：メルカリ公式詳細で6,000円送料込み・販売中。出品約15分前、良208/悪0。UEFI 12/28 10:37 Ryzen 5 3600・DDR4 4GB×4の16GB認識（全4スロット）。CPU-Z同型番とBIOS 4645。各USB/LAN/サウンド/PCIe/M.2は出品者動作確認記載。Windows認証の引継ぎは保証しない。ASUS公式CPUサポート表 https://www.asus.com/jp/motherboards-components/motherboards/tuf-gaming/tuf-b450m-plus-gaming/helpdesk_cpu?model2Name=TUF-B450M-PLUS-GAMING",
+      "memo": "12/28 14:30枠：メルカリ公式詳細で6,000円送料込み・販売中。出品約15分前、良208/悪0。UEFI 12/28 10:37 Ryzen 5 3600・DDR4 4GB×4の16GB認識（全4スロット）。CPU-Z同型番とBIOS 4645。各USB/LAN/サウンド/PCIe/M.2は出品者動作確認記載。Windows認証の引継ぎは保証しない。ASUS公式CPUサポート表 https://www.asus.com/jp/motherboards-components/motherboards/tuf-gaming/tuf-b450m-plus-gaming/helpdesk_cpu?model2Name=TUF-B450M-PLUS-GAMING 12/29 11:30 JST枠：公式商品詳細で販売終了を確認。",
       "need": "実際の負荷試験、各ポート個別テスト、付属M.2ネジと初期不良対応を確認。",
       "support": "ASUS公式CPU表：2600Xは0220、5600Xは2409、5700Xと5800X3Dは3211、5700X3Dは3802以降。写真の4645は全対応範囲。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -32031,16 +32031,16 @@
       "socket": "AM4",
       "memory": "DDR4",
       "specs": "MicroATX / B450 / AM4 / DDR4 DIMM×4 / M.2 PCIe3.0×4 / BIOS 4645",
-      "stockStatus": "販売中（12/28 14:30 JST枠）",
+      "stockStatus": "販売終了（12/29 11:30 JST枠、メルカリ公式商品詳細で確認）",
       "compatibility": {
         "socket": "AM4",
         "memory": "DDR4",
         "bios": "4645（UEFI・CPU-Z画像で確認）",
         "support": "ASUS公式CPU表：2600Xは0220、5600Xは2409、5700Xと5800X3Dは3211、5700X3Dは3802以降。写真の4645は全対応範囲。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
-      "checkedAt": "2026-12-28",
-      "listingStatus": "販売中"
+      "checkedAt": "2026-12-29",
+      "listingStatus": "売り切れ"
     },
     {
       "id": "mercari-m26368573171",
@@ -32198,7 +32198,7 @@
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "demo": false,
       "socket": "対象外",
@@ -32207,8 +32207,8 @@
       "unknownPrice": false,
       "checkedAt": "2026-12-29",
       "source": "mercari",
-      "listingStatus": "販売中",
-      "stockStatus": "販売中（12/29 00:00 JST枠）",
+      "listingStatus": "売り切れ",
+      "stockStatus": "販売終了（12/29 11:30 JST枠、メルカリ公式商品詳細で確認）",
       "id": "mercari-m61004834503",
       "listingId": "m61004834503",
       "url": "https://jp.mercari.com/item/m61004834503",
@@ -32217,7 +32217,7 @@
       "price": 2600,
       "state": "新品未開封との出品者記載。箱写真でMODEL-F80、17〜30型、最大9kg、マットチャコール確認。",
       "damage": "外箱角に小さな潰れ・スレ。未開封のため内部・動作・付属品未確認。",
-      "memo": "12/29 00:00 JST枠：メルカリ公式詳細で送料込み2,600円販売中、出品約32分前。良336悪5、2〜3日発送。箱の実物写真でモデルF80を確認。公式F80の17〜30型・2〜9kg仕様 https://www.northbayou.ae/product/f80-gas-strut-desktop-mount/ 。国内公式F80系3,830円（送料別） https://nbergonomic.jp/products/f80-g 。新品未開封として低価格。",
+      "memo": "12/29 00:00 JST枠：メルカリ公式詳細で送料込み2,600円販売中、出品約32分前。良336悪5、2〜3日発送。箱の実物写真でモデルF80を確認。公式F80の17〜30型・2〜9kg仕様 https://www.northbayou.ae/product/f80-gas-strut-desktop-mount/ 。国内公式F80系3,830円（送料別） https://nbergonomic.jp/products/f80-g 。新品未開封として低価格。 12/29 11:30 JST枠：公式商品詳細で販売終了を確認。",
       "need": "モニター本体の重量・VESA穴、机の厚さと強度、ネジ、付属品、初期不良対応を確認。",
       "support": "17〜30型、2〜9kg、VESA75×75／100×100、クランプ・グロメット。天板厚・裏面スペース・モニター重量とネジの確認が必要。",
       "specs": "MODEL-F80 / ガススプリング / 17〜30型 / 2〜9kg / VESA75・100 / クランプ・グロメット / マットチャコール",
@@ -32232,7 +32232,7 @@
         "memory": "対象外",
         "bios": "対象外",
         "support": "17〜30型、2〜9kg、VESA75×75／100×100、クランプ・グロメット。天板厚・裏面スペース・モニター重量とネジの確認が必要。",
-        "buildExcluded": false
+        "buildExcluded": true
       }
     },
     {
