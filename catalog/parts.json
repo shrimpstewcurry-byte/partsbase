@@ -24147,13 +24147,13 @@
       "upgrade": "対象外",
       "warranty": "通販の初期不良対応：到着後1か月、購入時にソフマップ会員なら3か月（店舗規定）",
       "damage": "",
-      "memo": "税込12,980円＋送料550円＝13,530円（ポイント差引前）。付属品表記はクイックスタートガイド。店舗併売・店舗から出荷との表示を確認。注文時在庫・個体の負荷テスト内容は未確認。商品番号415572314、JAN 2133080062694。",
+      "memo": "税込12,980円＋送料550円＝13,530円（ポイント差引前）。付属品表記はクイックスタートガイド。店舗併売・店舗から出荷との表示を確認。注文時在庫・個体の負荷テスト内容は未確認。商品番号415572314、JAN 2133080062694。 2026/12/29 10:08 JST：ユーザーが登録時期・商品を確認し販売終了と報告。購入候補から除外（販売元ページの現時点の直接確認は未取得）。",
       "need": "ケースの空きとPCIe補助電源8ピンを確認",
       "support": "PCIe x16、補助電源8ピン×1、ケース内254×135×46.5mm（2.3スロット）を確認。メーカー推奨電源500W。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -24162,24 +24162,24 @@
         }
       ],
       "demo": false,
-      "revision": 0,
+      "revision": 1,
       "category": "GPU",
       "socket": "対象外",
       "memory": "対象外",
       "specs": "RX 5600 XT / 6GB GDDR6 / PCIe 4.0 x16 / 8ピン×1 / 254×135×46.5mm / 2.3スロット",
-      "stockStatus": "在庫要確認",
+      "stockStatus": "売り切れ（2026/12/29 10:08 JST ユーザー報告）",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
         "support": "PCIe x16、補助電源8ピン×1、ケース内254×135×46.5mm（2.3スロット）を確認。メーカー推奨電源500W。",
         "upgrade": "対象外",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://www.sofmap.com/product_detail.aspx?sku=415572314",
-      "checkedAt": "2026-12-15",
+      "checkedAt": "2026-12-29",
       "source": "sofmap",
       "listingId": "415572314",
-      "listingStatus": "掲載中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "dospara-IC693689",
