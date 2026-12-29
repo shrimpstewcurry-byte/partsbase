@@ -1,5 +1,5 @@
 {
-  "count": 686,
+  "count": 687,
   "currency": "JPY",
   "parts": [
     {
@@ -32503,6 +32503,54 @@
       "checkedAt": "2026-12-29",
       "source": "yahoo",
       "listingId": "z757662334",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-m50022804408",
+      "name": "TLET TLD-M2B50G3BA 500GB NVMe SSD（健康度95%・17,745時間）",
+      "cat": 4,
+      "store": "メルカリ（個人出品）",
+      "price": 6800,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古。掲載CDIで正常95%、17,745時間、総書込18,073GB、データエラー0。",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "出品者は返品・返金不可と明記。メーカー保証の適用は未確認。",
+      "damage": "掲載本体写真でラベルと端子が確認可能。",
+      "memo": "12/30 08:30 JST枠：メルカリ公式詳細で送料込6,800円・販売中。掲載CDIはUASP (NVM Express)経由、正常95%、使用17,745時間、投入730回、総読込12,270GB/総書込18,073GB、クリティカルワーニング・データエラー・エラーログ各0、アンセーフシャットダウン104回。診断と現物ラベルのS/N 230106194000220一致。東芝ライフスタイル公式 https://tlet.co.jp/pro_ssd/tld_m2b/ にて500GBモデルNVMe 1.3/PCIe Gen3x4、120TBW、公称読込2300/書込1500MB/s確認。速度実測・購入証明は未確認。出品者良20悪0、2〜3日発送。使用時間長め、保証なし。Samsung 860 EVO SATA 6,500円との差300円でNVMeが得られる。",
+      "need": "到着後NVMe直結の認識・CrystalDiskInfo・CrystalDiskMarkを確認。重要データの唯一の保存先にしない。",
+      "support": "M.2 2280 NVMe PCIe Gen3x4。NVMe対応M.2スロットが必要。M.2 SATA専用スロット不可。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-30",
+          "price": 6800
+        }
+      ],
+      "demo": false,
+      "revision": 1,
+      "category": "SSD／HDD",
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "TLET TLD-M2B50G3BA / 500GB / M.2 2280 NVMe 1.3 PCIe Gen3x4 / 120TBW",
+      "stockStatus": "販売中（12/30 08:30 JST枠・6,800円）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "M.2 2280 NVMe PCIe Gen3x4。対応するM.2スロットが必要。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m50022804408",
+      "checkedAt": "2026-12-30",
+      "source": "mercari",
+      "listingId": "m50022804408",
       "listingStatus": "販売中"
     }
   ]
