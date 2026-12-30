@@ -1,5 +1,5 @@
 {
-  "count": 687,
+  "count": 688,
   "currency": "JPY",
   "parts": [
     {
@@ -32552,6 +32552,54 @@
       "source": "mercari",
       "listingId": "m50022804408",
       "listingStatus": "売り切れ"
+    },
+    {
+      "id": "mercari-m93244780661",
+      "listingId": "m93244780661",
+      "source": "mercari",
+      "url": "https://jp.mercari.com/item/m93244780661",
+      "name": "ASRock B450M Steel Legend（白銀系・BIOS P4.60）",
+      "cat": 1,
+      "category": "マザーボード",
+      "store": "メルカリ（個人出品）",
+      "price": 4800,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古。約2週間前まで使用と記載。12/20のUEFI画面でRyzen 7 5700XとDDR4-2666 16GB×4（64GB）を認識。",
+      "own": "未確保",
+      "bios": "P4.60（UEFI画像）",
+      "upgrade": "Ryzen 5000対応。5700X3Dを使う場合はBIOS P8.01以降に更新が必要。",
+      "warranty": "出品者保証・返品条件の明記なし。",
+      "damage": "白銀ヒートシンクと白灰迷彩の黒基板。I/Oシールドと純正と思われるAM4ブラケット/バックプレートの写真あり。裏側には別のバックプレートが装着済み。",
+      "memo": "12/30 14:00 JST枠：メルカリ公式詳細で4,800円送料込み・販売中。写真でB450M Steel Legendの型番、白銀のヒートシンク、白灰迷彩黒PCB、I/Oパネル、純正形状のAM4取付金具を確認。UEFI写真2026/12/20 15:50、P4.60で5700X・DDR4-2666 64GB全4スロット認識。CPU・RAMは付属しない。出品者良137/悪0、発送は年始。各ポート・負荷試験・返品条件は未確認。同型中古成約5,000〜6,500円、価格面も有力。ASRock公式仕様 https://www.asrock.com/mb/AMD/B450M%20Steel%20Legend/index.jp.asp と5700X3D公式CPUサポート https://www.asrock.com/support/cpu.us.asp?s=AM4&u=759 を参照。",
+      "need": "AIOのAM4取付金具・バックプレートの適合、ケース360mmラジエーター設置、M.2ねじ、初期不良対応を確認。5700X3DならBIOS更新。",
+      "support": "AM4/mATX/DDR4×4。5700X認識済み。5700X3D公式P8.01以降。M.2_1 PCIe Gen3x4 NVMe、M.2_2 SATA専用。5V ARGBと水冷ポンプ対応端子あり。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-30",
+          "price": 4800
+        }
+      ],
+      "demo": false,
+      "revision": 1,
+      "socket": "AM4",
+      "memory": "DDR4",
+      "specs": "MicroATX / B450 / AM4 / DDR4×4 / NVMe M.2 Gen3x4 + M.2 SATA / BIOS P4.60 / 白銀ヒートシンク・黒基板白灰迷彩",
+      "stockStatus": "販売中（12/30 14:00 JST枠・4,800円送料込）",
+      "compatibility": {
+        "socket": "AM4",
+        "memory": "DDR4",
+        "bios": "P4.60（UEFI画像）",
+        "support": "5700X認識済み。5700X3Dは公式P8.01以降で、更新必須。",
+        "buildExcluded": false
+      },
+      "checkedAt": "2026-12-30",
+      "listingStatus": "販売中"
     }
   ]
 }
