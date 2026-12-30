@@ -1,5 +1,5 @@
 {
-  "count": 689,
+  "count": 690,
   "currency": "JPY",
   "parts": [
     {
@@ -32647,6 +32647,54 @@
         "buildExcluded": false
       },
       "checkedAt": "2026-12-30",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-2Jbd3o2NerT5wgxCTD8KBy",
+      "name": "SUNEAST SE800 512GB SATA SSD（健康度95%・1,877時間）",
+      "cat": 4,
+      "store": "メルカリShops Re:Tech",
+      "price": 7000,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古・通電動作確認済み、データ消去済み（店記載）。掲載CDI正常95%、1,877時間、ホスト書込7,711GB。",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "到着日を1日目とする7日間の初期不良保証。初期不良の返送料は店負担との保証条項。",
+      "damage": "掲載写真では端子・ケースに明確な破損なし。シリアルの現物表示は写真で判読できず。",
+      "memo": "12/30 16:00 JST枠：メルカリShops公式詳細で販売中・送料込7,000円。追加されたCDI写真を確認。SE800 512.1GB、SN 06162220N0401、FW S1128B0、正常95%、1,877時間、電源投入2,074回、ホスト読込10,249GB/書込7,711GB、NAND書込9,938GB。代替セクタ・訂正不能・保留・CRC・書換/消去失敗0。初期不良ブロック8（製造時項目）、電源オフリトラクト113。実物はSE800 512GB SATA III、管理E000092、シリアル照合不可。速度未測定。到着後7日初期不良保証、発送4〜7日。HP S700 7,200円/3ヶ月保証も候補だが、こちらはSMARTを確認可能。2台のLexarは健康度％非表示で7,700円のため見送り。",
+      "need": "購入後すぐシリアル・SMARTと速度を確認。SATAデータ/電源ケーブルが必要。",
+      "support": "2.5インチSATA。SATAデータケーブルとSATA電源が必要。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-30",
+          "price": 7000
+        }
+      ],
+      "demo": false,
+      "revision": 1,
+      "category": "SSD／HDD",
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "SUNEAST SE800 / 512GB / 2.5インチ SATA 6Gb/s",
+      "stockStatus": "販売中（12/30 16:00 JST枠・メルカリ公式詳細）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "2.5インチSATA。SATAデータケーブルとSATA電源が必要。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/shops/product/2Jbd3o2NerT5wgxCTD8KBy",
+      "checkedAt": "2026-12-30",
+      "source": "mercari",
+      "listingId": "2Jbd3o2NerT5wgxCTD8KBy",
       "listingStatus": "販売中"
     }
   ]
