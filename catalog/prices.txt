@@ -1,4 +1,4 @@
-PartsBase 575件（円） 同期 2026-12-30T05:53:14+00:00
+PartsBase 576件（円） 同期 2026-12-30T06:52:51+00:00
 ASRock B550M Phantom Gaming 4｜7980｜ドスパラ通販
 MSI MAG A650BNL · 650W Bronze｜5910｜ドスパラ通販
 MONTECH XR (W-DP) White · 白ガラスATXケース｜6980｜ドスパラ通販
@@ -451,6 +451,7 @@ Diginnos · Core i5-6500 / GTX 750 Ti｜10000｜ジモティー 越谷市大道
 白色コンパクトPCケース ＋ 玄人志向 KRPW-L5-600W/80+（セット）｜2880｜ジモティー 江戸川区西葛西
 Seasonic FOCUS 650W Gold ＋ G-GEAR PCケース（セット）｜3000｜ジモティー 松戸市金ケ作
 ASRock B650M Pro RS（白銀ヒートシンク・Aランク・欠品あり）｜9429｜ソフマップメルカリ店（メルカリShops）
+SUNEAST SE800 512GB SATA SSD（健康度95%・1,877時間）｜7000｜メルカリShops Re:Tech
 折り畳み式卓上VESAモニタースタンド 10～27インチ｜1666｜メルカリShops（オーエープラザ）
 ADATA DDR4-3200 SO-DIMM 16GB（8GB×2・同型）｜8000｜メルカリ
 AMD Ryzen 5 8400F（低予算AM5候補）｜11000｜メルカリ（個人出品）
