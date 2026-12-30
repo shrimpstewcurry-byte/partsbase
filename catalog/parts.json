@@ -32619,13 +32619,13 @@
       "upgrade": "対象外",
       "warranty": "保証・返品条件の明記なし",
       "damage": "現物の前後・側面・端子写真を確認。目立つ破損は見当たらない。ファンの隙間に多少の埃あり。",
-      "memo": "12/30 15:00 JST枠：公式メルカリで16,500円送料込み、販売中。出品者は2020年10月頃新品購入、動作確認・清掃済み、元箱付属と記載。評価良130悪0。商品説明はMECH OCだが現物ラベルはMECH GP OC、写真で8+6ピンとDP×3 HDMI×1を確認。MSI公式 https://www.msi.com/Graphics-Card/Radeon-RX-5700-MECH-GP-OC/Specification で8GB GDDR6、180W、232×126×46mm、推奨750W。直近同GPU成約18,000円（2件）、過去14,000〜15,000円もあり、今回は直近比較で割高ではない。現用RTX2080より性能は下、XTでも白モデルでもない。マイニング歴・VBIOS、負荷、温度、VRAM、端子動作、返品条件は未確認。",
+      "memo": "12/30 15:00 JST枠：公式メルカリで16,500円送料込み、販売中。出品者は2020年10月頃新品購入、動作確認・清掃済み、元箱付属と記載。評価良130悪0。商品説明はMECH OCだが現物ラベルはMECH GP OC、写真で8+6ピンとDP×3 HDMI×1を確認。MSI公式 https://www.msi.com/Graphics-Card/Radeon-RX-5700-MECH-GP-OC/Specification で8GB GDDR6、180W、232×126×46mm、推奨750W。直近同GPU成約18,000円（2件）、過去14,000〜15,000円もあり、今回は直近比較で割高ではない。現用RTX2080より性能は下、XTでも白モデルでもない。マイニング歴・VBIOS、負荷、温度、VRAM、端子動作、返品条件は未確認。 12/30 17:00 JST枠：公式詳細で販売終了確認。最終16,500円、登録・通知後約2時間以内。候補から除外。",
       "need": "購入前にGPU-Z・OCCT VRAM/3D負荷・温度/ファン音・映像端子・初期不良対応を確認。ケース寸法と8+6ピン対応、電源容量を確認。",
       "support": "PCIe 4.0 x16、GDDR6 8GB。補助8+6ピン。推奨電源750W（メーカー公称）、本体232×126×46mm。DP1.4×3/HDMI2.0b×1。",
       "perf": "RX 5600 XTより上のサブ機・甥用候補。RTX2080からの性能アップ用途には不向き。",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -32638,16 +32638,16 @@
       "socket": "PCIe x16",
       "memory": "GDDR6 8GB",
       "specs": "RX 5700 / MECH GP OC / GDDR6 8GB / PCIe Gen4 x16 / 180W / 8+6ピン / 232×126×46mm",
-      "stockStatus": "販売中（12/30 15:00 JST枠・16,500円送料込）",
+      "stockStatus": "売り切れ（12/30 17:00 JST枠・メルカリ公式詳細）",
       "compatibility": {
         "socket": "PCIe x16",
         "memory": "GDDR6 8GB",
         "bios": "VBIOS版数未確認",
         "support": "メーカー推奨750W、8+6ピン、232×126×46mm。現有ケース・電源との適合確認が必要。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "checkedAt": "2026-12-30",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "mercari-2Jbd3o2NerT5wgxCTD8KBy",
