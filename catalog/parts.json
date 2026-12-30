@@ -32423,13 +32423,13 @@
       "upgrade": "対象外",
       "warranty": "保証・返品条件未記載。",
       "damage": "目立った傷や汚れなし（出品者記載）。現物ラベル・端子写真。",
-      "memo": "12/29 21:00 JST枠：メルカリ公式詳細8,000円送料込み、販売中。現物ラベルCBDAD4S32008G22-BGN、DDR4 3200(22) 8GX8 SO-DIMM、1.2V、シリアル2M4500097855/2M4500097858。出品者は先月まで使用と記載、直近の認識・MemTest等未確認。売主評価良230悪0、千葉発送1〜2日。IdeaPad Gaming 3用候補、登録Samsung同容量9,980円に対して1,980円安いが動作証拠はSamsungの方が強い。 12/31 08:00 JST枠：公式詳細で7,600円送料込み・販売中を再確認。400円値下げ。動作試験・保証は引き続き未確認。",
+      "memo": "12/29 21:00 JST枠：メルカリ公式詳細8,000円送料込み、販売中。現物ラベルCBDAD4S32008G22-BGN、DDR4 3200(22) 8GX8 SO-DIMM、1.2V、シリアル2M4500097855/2M4500097858。出品者は先月まで使用と記載、直近の認識・MemTest等未確認。売主評価良230悪0、千葉発送1〜2日。IdeaPad Gaming 3用候補、登録Samsung同容量9,980円に対して1,980円安いが動作証拠はSamsungの方が強い。 12/31 08:00 JST枠：公式詳細で7,600円送料込み・販売中を再確認。400円値下げ。動作試験・保証は引き続き未確認。 12/31 09:00 JST枠：メルカリ公式商品詳細で販売終了（sold）を確認。7,600円時点の履歴を保持し、購入候補から除外。",
       "need": "受取評価前に両枚の認識・MemTest等を確認。購入前に初期不良時の対応を確認。",
       "support": "DDR4 SO-DIMM 260ピン・1.2V、ノートPC用。UDIMMやDDR5とは非互換。3200 MT/sはモジュール定格で、実速度は機器の上限まで。IdeaPad Gaming 3 15IMH05のi7-10750H構成はLenovo仕様でDDR4-2933。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -32447,19 +32447,19 @@
       "socket": "対象外",
       "memory": "DDR4-3200 SO-DIMM 8GB×2",
       "specs": "ADATA CBDAD4S32008G22-BGN / DDR4-3200 CL22 / 8GB×2 / SO-DIMM 260ピン / 1.2V",
-      "stockStatus": "販売中（12/31 08:00 JST枠・7,600円）",
+      "stockStatus": "販売終了（12/31 09:00 JST枠・メルカリ公式詳細）",
       "compatibility": {
         "socket": "対象外",
         "memory": "DDR4-3200 SO-DIMM",
         "bios": "対象外",
         "support": "DDR4 SO-DIMM 260ピン・1.2V、ノートPC用。UDIMMやDDR5とは非互換。3200 MT/sはモジュール定格で、実速度は機器の上限まで。IdeaPad Gaming 3 15IMH05のi7-10750H構成はLenovo仕様でDDR4-2933。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m11549735107",
       "checkedAt": "2026-12-31",
       "source": "mercari",
       "listingId": "m11549735107",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "yahoo-z757662334",
