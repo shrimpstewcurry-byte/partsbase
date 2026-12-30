@@ -1,5 +1,5 @@
 {
-  "count": 691,
+  "count": 692,
   "currency": "JPY",
   "parts": [
     {
@@ -32744,6 +32744,55 @@
       "source": "yahoo",
       "listingId": "z758780828",
       "listingStatus": "販売中"
+    },
+    {
+      "id": "dospara-IC700216",
+      "name": "ASRock B650M Pro X3D WiFi（黒基板・銀ヒートシンク）",
+      "cat": 1,
+      "store": "ドスパラ通販（通販センター）",
+      "price": 10900,
+      "ship": 660,
+      "travel": 0,
+      "state": "中古Cランク並品、販売ページ在庫1・購入可能。実物掲載写真：黒基板、銀ヒートシンク、白系I/Oカバー。箱、アンテナ2本、説明書、ケーブルとソケットカバーが見える。",
+      "own": "未確保",
+      "bios": "出荷時BIOS未確認／BIOS Flashback対応",
+      "upgrade": "AM5",
+      "warranty": "ドスパラ中古3ヶ月保証。中古不具合時は原則返金対応。",
+      "damage": "Cランク。ソケットカバーあり、ピンの詳細と起動テスト結果、M.2固定金具の全数は未確認。",
+      "memo": "12/30 21:00 JST枠：公式在庫1・購入ボタン・10,900円確認。公式本州送料660円、合計11,560円。12/22登録同型13,640円より2,080円安い。ソフマップB650M Pro RS 9,429円はM.2固定金具等欠品・保証期間未確認、本品は3ヶ月保証と写真で付属品確認できる点が優位。商品コード420698、管理3470004039。メーカー公式 https://www.asrock.com/MB/AMD/B650M%20Pro%20X3D%20WiFi/index.jp.asp 。送料 https://www.dospara.co.jp/shopping/shp_delivery.html",
+      "need": "M.2固定ネジ類、ピン、BIOS版とテスト詳細未確認。ケースmATX・360mmラジエーター対応、AIO AM5金具を実物確認。",
+      "support": "AM5 Ryzen 7000/8000/9000、DDR5×4、EXPO/XMP、ARGB 5V×3、CPU FAN×2・CHA FAN×3（CPU_FAN2/CHA最大3A）、BIOS Flashback。7000/9000はPCIe5.0 x16、8000はCPUによりレーン制限。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-30",
+          "price": 10900
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "マザーボード",
+      "socket": "AM5",
+      "memory": "DDR5",
+      "specs": "B650 / AM5 / MicroATX 244×244mm / DDR5×4 / 8+2+1 Dr.MOS / PCIe5.0 x16 / M.2×3 / Wi-Fi 6E / 2.5GbE / 前面USB-C",
+      "stockStatus": "販売中・在庫1（12/30 21:00 JST枠確認）",
+      "compatibility": {
+        "socket": "AM5",
+        "memory": "DDR5",
+        "bios": "出荷版未確認／BIOS Flashback対応",
+        "support": "Ryzen 7000/8000/9000・DDR5／microATX／5V ARGB・4pin FAN対応。",
+        "buildExcluded": false
+      },
+      "url": "https://www.dospara.co.jp/SBR1521/IC700216-1.html",
+      "checkedAt": "2026-12-30",
+      "source": "dospara",
+      "listingId": "IC700216",
+      "listingStatus": "販売中",
+      "shippingNote": "本州の中古パーツ単品送料660円（送料公式規定）"
     }
   ]
 }
