@@ -1,5 +1,5 @@
 {
-  "count": 692,
+  "count": 693,
   "currency": "JPY",
   "parts": [
     {
@@ -32793,6 +32793,54 @@
       "listingId": "IC700216",
       "listingStatus": "販売中",
       "shippingNote": "本州の中古パーツ単品送料660円（送料公式規定）"
+    },
+    {
+      "id": "offmall-6184922",
+      "name": "AMD Ryzen 7 7800X3D（ハードオフ6ヶ月保証）",
+      "cat": 0,
+      "category": "CPU",
+      "store": "ハードオフ千葉イオンマリンピア専門館店",
+      "price": 39600,
+      "ship": 600,
+      "travel": 0,
+      "state": "中古Bランク。店舗6ヶ月保証。掲載写真3枚で表裏・袋入りCPU確認。個別の負荷試験結果は未掲載。",
+      "own": "未確保",
+      "bios": "対象マザーボードのCPU対応表・BIOS確認",
+      "upgrade": "AM5",
+      "warranty": "店舗6ヶ月保証（個別保証条件は店舗規定）。",
+      "damage": "表面の刻印7800X3D、裏面接点写真で明らかな大きな破損は見当たらない。微細傷・付属品詳細は未確認。",
+      "memo": "12/31 07:30 JST枠：オフモール実ページでカートボタン、税込39,600円、埼玉県選択時の参考送料600円、計40,200円を確認。発送1〜2日、Bランク、6ヶ月保証。現物写真3枚で表面刻印と裏面接点、袋入りCPUを確認。メルカリ同型の直近成約36,000〜39,000円、現行個人売買41,200〜42,800円（直近調査）に対し保証付きで40,200円は有力。AM5の上位ゲーム用CPU。現用5600XからCPU依存の場面の改善が期待できるがRTX2080のGPU制約がありFPS差を断定しない。AMD公式 https://www.amd.com/ja/products/processors/desktops/ryzen/7000-series/amd-ryzen-7-7800x3d.html 。店舗商品番号1011070000016478。",
+      "need": "AM5対応マザーボード（対応BIOS）、DDR5、AIOのAM5金具、ケース360mmラジエーター対応を確認。負荷試験・付属品・保証の個別条件未確認。",
+      "support": "AM5 / DDR5 / 8C16T / Zen 4 / L3 96MB / 120W TDP / PCIe 5.0 / 内蔵Radeon Graphics",
+      "perf": "5600XからCPU依存ゲームの最低FPS改善を狙う上位AM5候補。GPU制約時は差が縮む。",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-31",
+          "price": 39600
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "socket": "AM5",
+      "memory": "DDR5",
+      "specs": "Ryzen 7 7800X3D / Zen 4 / 8C16T / 4.2〜5.0GHz / L3 96MB / TDP120W",
+      "stockStatus": "販売中（12/31 07:30 JST枠・公式実ページ確認）",
+      "compatibility": {
+        "socket": "AM5",
+        "memory": "DDR5",
+        "bios": "対象マザーボードのCPU対応表・BIOS確認",
+        "support": "AM5 / DDR5 / 8C16T / L3 96MB / TDP120W / 内蔵Radeon Graphics",
+        "buildExcluded": false
+      },
+      "url": "https://netmall.hardoff.co.jp/product/6184922/",
+      "checkedAt": "2026-12-31",
+      "source": "offmall",
+      "listingId": "6184922",
+      "listingStatus": "販売中"
     }
   ]
 }
