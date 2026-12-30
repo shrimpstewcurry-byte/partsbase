@@ -1,4 +1,4 @@
-PartsBase 577件（円） 同期 2026-12-30T11:51:46+00:00
+PartsBase 578件（円） 同期 2026-12-30T22:24:22+00:00
 ASRock B550M Phantom Gaming 4｜7980｜ドスパラ通販
 MSI MAG A650BNL · 650W Bronze｜5910｜ドスパラ通販
 MONTECH XR (W-DP) White · 白ガラスATXケース｜6980｜ドスパラ通販
@@ -529,6 +529,7 @@ Seagate HDD 500GB｜1100｜ハードオフ 葛飾水元店
 東芝 MK6475GSX · HDD 640GB｜1650｜ハードオフ 葛飾水元店
 WD Blue WD10EZEX · HDD 1TB｜1650｜ハードオフ 葛飾水元店
 WD Green WD30EZRX · HDD 3TB｜5500｜ハードオフ 葛飾水元店
+AMD Ryzen 7 7800X3D（ハードオフ6ヶ月保証）｜39600｜ハードオフ千葉イオンマリンピア専門館店
 ASRock B650M Pro RS（黒基板・白銀ヒートシンク）｜11000｜ハードオフ行田店（オフモール）
 MSI PRO B650-S（黒基板・ATX・3ヶ月保証、低価格代替）｜7700｜ハードオフ大阪大正店（オフモール）
 HP S700 500GB SATA（使用69時間・3ヶ月保証）｜6600｜ハードオフさいたま浦和南店（オフモール）
