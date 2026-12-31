@@ -1,4 +1,4 @@
-PartsBase 578件（円） 同期 2026-12-31T00:52:51+00:00
+PartsBase 579件（円） 同期 2026-12-31T01:52:39+00:00
 ASRock B550M Phantom Gaming 4｜7980｜ドスパラ通販
 MSI MAG A650BNL · 650W Bronze｜5910｜ドスパラ通販
 MONTECH XR (W-DP) White · 白ガラスATXケース｜6980｜ドスパラ通販
@@ -457,6 +457,7 @@ SUNEAST SE800 512GB SATA SSD（健康度95%・1,877時間）｜7000｜メルカ�
 AMD Ryzen 5 8400F（低予算AM5候補）｜11000｜メルカリ（個人出品）
 Alienware Aurora R9 · i7-9700 / RTX 2060 SUPER｜68600｜メルカリ（個人出品）
 ASRock B850M Steel Legend WiFi（白基板・銀ヒートシンク）｜17000｜メルカリ（個人出品）
+アイリスオーヤマ LUCA DA-1040 固定式モニターアーム｜1500｜メルカリ（個人出品）
 ENERMAXケース自作PC · Ryzen 5 2600 / GTX 1080 8GB / DDR4 16GB / SSD 500GB｜30000｜メルカリ（個人出品）
 Samsung DDR4-3200 SO-DIMM 16GB（8GB×2・OCCT30分エラー0）｜9980｜メルカリ
 InWin 303 Black（IW-CF06B）｜4000｜メルカリ
