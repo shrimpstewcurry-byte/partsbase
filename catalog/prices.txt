@@ -1,4 +1,4 @@
-PartsBase 580件（円） 同期 2026-12-31T11:52:20+00:00
+PartsBase 580件（円） 同期 2026-12-31T15:22:16+00:00
 ASRock B550M Phantom Gaming 4｜7980｜ドスパラ通販
 MSI MAG A650BNL · 650W Bronze｜5910｜ドスパラ通販
 MONTECH XR (W-DP) White · 白ガラスATXケース｜6980｜ドスパラ通販
@@ -463,7 +463,7 @@ ENERMAXケース自作PC · Ryzen 5 2600 / GTX 1080 8GB / DDR4 16GB / SSD 500GB�
 Samsung DDR4-3200 SO-DIMM 16GB（8GB×2・OCCT30分エラー0）｜9980｜メルカリ
 SK hynix DDR4-3200 SO-DIMM 16GB（8GB×2・1Rx8）｜9000｜メルカリ
 InWin 303 Black（IW-CF06B）｜4000｜メルカリ
-WD Blue SN550 500GB NVMe（WDS500G2B0C）｜8000｜メルカリ（個人出品）
+WD Blue SN550 500GB NVMe（WDS500G2B0C）｜8980｜メルカリ（個人出品）
 Seasonic SSR-550FM 550W Gold｜6600｜ハードオフ 葛飾水元店
 ドスパラセレクト 850W-GOLD-ATX31-BK｜9900｜ハードオフ 葛飾水元店
 Elgato Stream Deck +｜24200｜ハードオフ 葛飾水元店
