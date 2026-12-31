@@ -1,5 +1,5 @@
 {
-  "count": 699,
+  "count": 700,
   "currency": "JPY",
   "parts": [
     {
@@ -33099,7 +33099,7 @@
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "demo": false,
       "socket": "対象外",
@@ -33108,8 +33108,8 @@
       "unknownPrice": false,
       "checkedAt": "2026-12-31",
       "source": "mercari",
-      "listingStatus": "販売中",
-      "stockStatus": "販売中（12/31 18:00 JST枠、メルカリ公式詳細確認）",
+      "listingStatus": "売り切れ",
+      "stockStatus": "販売終了（12/31 21:00 JST枠、メルカリ公式詳細 sold）",
       "id": "mercari-m43781958569",
       "listingId": "m43781958569",
       "url": "https://jp.mercari.com/item/m43781958569",
@@ -33118,7 +33118,7 @@
       "price": 2222,
       "state": "中古。29型LG使用時、取り外し直前に高さ・角度調整と手を離しても保持することを確認したとの記載。",
       "damage": "使用傷・汚れ、箱角擦れあり。実使用写真にはNB黒アーム・クランプ・VESAプレート確認。",
-      "memo": "12/31 18:00 JST枠：メルカリ公式詳細で送料込み2,222円・販売中。現物写真で取り付け状態、元箱F100A表示（22〜35型・3〜12kg・VESA75/100）、各種ネジ、グロメット金具、六角レンチ3本を確認。最大伸長650mm（箱表記）。出品者良97悪2、発送2〜3日。モニターは含まれない。付属品全数、長時間保持、保証未確認。同型ジャンク扱い2,400円成約例より安く、使用時の保持確認あり。",
+      "memo": "12/31 18:00 JST枠：メルカリ公式詳細で送料込み2,222円・販売中。現物写真で取り付け状態、元箱F100A表示（22〜35型・3〜12kg・VESA75/100）、各種ネジ、グロメット金具、六角レンチ3本を確認。最大伸長650mm（箱表記）。出品者良97悪2、発送2〜3日。モニターは含まれない。付属品全数、長時間保持、保証未確認。同型ジャンク扱い2,400円成約例より安く、使用時の保持確認あり。 12/31 21:00 JST枠に販売終了確認。",
       "need": "モニター背面VESA、スタンド除外重量3〜12kg、天板強度・厚み、付属品の完全性・クランプ締結、ガス圧保持と保証確認。",
       "support": "VESA75×75/100×100、22〜35型、3〜12kg。ガススプリング式、クランプ・グロメット式。天板厚・強度とスタンドなし重量の確認が必要。",
       "specs": "F100A / ガス式 / 22〜35型 / 3〜12kg / VESA75・100 / 最大伸長650mm / ブラック",
@@ -33135,6 +33135,54 @@
         "support": "VESA75×75/100×100、22〜35型、3〜12kg。ガススプリング式、クランプ・グロメット式。天板厚・強度とスタンドなし重量の確認が必要。",
         "buildExcluded": true
       }
+    },
+    {
+      "id": "mercari-m29400688721",
+      "name": "Silicon Power DDR4-3200 SO-DIMM 16GB（8GB×2）",
+      "cat": 3,
+      "store": "メルカリ",
+      "price": 9100,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古、CPU-Zで両スロット8GB・DDR4-3200・1Rank認識の画像あり。現物同型2枚・連番、表裏各4チップ。",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "起動不能等の不具合は受取評価前に配送補償または返品対応と明記。長期保証なし。",
+      "damage": "目立った傷や汚れなし（出品者記載）。",
+      "memo": "12/31 21:00 JST枠：送料込み9,100円・メルカリ公式詳細販売中。SP008GBSFU320B02、CL22-22-22-52、1.2V、現物連番26009774300115/116。CPU-Z SPDのSlot1/2両方8GB、Samsung DRAM、single rank、JEDEC DDR4-3200 CL22、2026年第12週、SPD連番83590173/174を確認。現物ラベルとSPDは番号形式が異なり直接一致確認不可。8チップ/1rankから1Rx8と推定。MemTest・長時間負荷・実際のデュアルチャネル画面は未確認。出品者評価良2238悪12、1〜2日発送。SK hynix 9,000円より100円高いが認識画像と初期不良対応あり。",
+      "need": "評価前に16GB認識・デュアルチャネルとMemTest確認。",
+      "support": "DDR4 SO-DIMM 260ピン・1.2V、ノートPC用。UDIMM/DDR5非互換。IdeaPad Gaming 3 15IMH05のi7-10750H構成はLenovo仕様でDDR4-2933のため3200品は上限速度で動作する見込み。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-31",
+          "price": 9100
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "メモリ",
+      "socket": "対象外",
+      "memory": "DDR4-3200 SO-DIMM 8GB×2",
+      "specs": "Silicon Power SP008GBSFU320B02 / DDR4-3200 / 8GB×2 / CL22 / 1.2V / SO-DIMM 260ピン / single rank（1Rx8推定）",
+      "stockStatus": "販売中（12/31 21:00 JST枠、メルカリ公式詳細）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "DDR4-3200 SO-DIMM",
+        "bios": "対象外",
+        "support": "DDR4 SO-DIMM 260ピン・1.2V、ノートPC用。UDIMM/DDR5非互換。IdeaPad Gaming 3 15IMH05のi7-10750H構成はLenovo仕様でDDR4-2933のため3200品は上限速度で動作する見込み。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m29400688721",
+      "checkedAt": "2026-12-31",
+      "source": "mercari",
+      "listingId": "m29400688721",
+      "listingStatus": "販売中"
     }
   ]
 }
