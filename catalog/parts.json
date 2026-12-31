@@ -1,5 +1,5 @@
 {
-  "count": 695,
+  "count": 696,
   "currency": "JPY",
   "parts": [
     {
@@ -32941,6 +32941,55 @@
       "source": "yahoo",
       "listingId": "z759222642",
       "listingStatus": "販売中"
+    },
+    {
+      "cat": 10,
+      "category": "その他",
+      "ship": 0,
+      "travel": 0,
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "保証・返品条件未確認。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "demo": false,
+      "socket": "対象外",
+      "memory": "対象外",
+      "revision": 0,
+      "unknownPrice": false,
+      "checkedAt": "2026-12-31",
+      "source": "mercari",
+      "listingStatus": "販売中",
+      "stockStatus": "販売中（12/31 11:00 JST枠、メルカリ公式詳細確認）",
+      "id": "mercari-m48389016462",
+      "listingId": "m48389016462",
+      "url": "https://jp.mercari.com/item/m48389016462",
+      "store": "メルカリ（個人出品）",
+      "name": "アイリスオーヤマ LUCA DA-1040 固定式モニターアーム",
+      "price": 1500,
+      "state": "使用済み、組み立て跡あり・比較的きれいとの記載。現物外箱で型番確認、開封箱写真にポール・VESAプレート・クランプ・袋入り小物を確認。",
+      "damage": "使用済み、組み立て跡あり。締結部・付属ネジの完全性は未確認。",
+      "memo": "12/31 11:00 JST枠：送料込み1,500円、良29悪0、2〜3日発送。1/9から出品者不在予定。公式仕様 https://www.irisohyama.co.jp/products/electrical-appliances/office-appliances/oa-equipment/display-arm/display-arm-3type 。新品比較ヨドバシ2,760円掲載（在庫未確認） https://www.yodobashi.com/product/100000001006028369/ 。ガス式ではなく固定ポール型で前後可動幅は小さいが机上を空ける用途には安価。",
+      "need": "使用するモニター重量・VESAと天板厚・強度、固定ネジ全数・締結状態・保証を確認。",
+      "support": "VESA75×75/100×100、耐荷重8kg、天板厚10〜85mmクランプ式。固定ポール型、画面回転±180°、傾斜±30°、旋回±90°。",
+      "specs": "DA-1040 / 固定ポール式 / VESA75・100 / 最大8kg / クランプ / 天板10〜85mm / ブラック",
+      "history": [
+        {
+          "date": "2026-12-31",
+          "price": 1500
+        }
+      ],
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "VESA75×75/100×100、耐荷重8kg、天板厚10〜85mmクランプ式。固定ポール型、画面回転±180°、傾斜±30°、旋回±90°。",
+        "buildExcluded": true
+      }
     }
   ]
 }
