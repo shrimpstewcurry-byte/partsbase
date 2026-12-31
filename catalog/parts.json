@@ -1,5 +1,5 @@
 {
-  "count": 697,
+  "count": 698,
   "currency": "JPY",
   "parts": [
     {
@@ -33038,6 +33038,54 @@
       "source": "mercari",
       "listingId": "m42147285418",
       "listingStatus": "売り切れ"
+    },
+    {
+      "id": "mercari-m77250955077",
+      "name": "SK hynix DDR4-3200 SO-DIMM 16GB（8GB×2・1Rx8）",
+      "cat": 3,
+      "store": "メルカリ",
+      "price": 9000,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古。メモリ増設で不要、出品者は動作確認済みと記載。現物2枚のラベルで同一基本型番・1Rx8を確認。異なる製造週/HP部品番号。",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "出品者は動作保証不可と明記。",
+      "damage": "中古相当の傷汚れあり（出品者記載）。",
+      "memo": "12/31 16:30 JST枠：送料込み9,000円・公式詳細販売中。両方HMA81GS6DJR8N-XN、8GB 1Rx8 PC4-3200AA-SA2-11。製造週2218/2231、HP PN L06334-372/L47725-001で異なる。動作確認の記載はあるが認識画面・MemTest等の結果なし。売主評価良33悪0、送料込み2〜3日発送。登録済みSamsung 9,980円より980円安いが検証証拠はSamsungが上。直近成約8,000〜9,500円の範囲。",
+      "need": "受取評価前に16GB認識・デュアルチャネル・MemTestを確認。保証不可のため購入前に初期不良対応を確認。",
+      "support": "DDR4 SO-DIMM 260ピン・1.2V、ノートPC用。UDIMM/DDR5非互換。IdeaPad Gaming 3 15IMH05のi7-10750H構成はLenovo仕様でDDR4-2933のため3200品は上限速度で動作する見込み。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-31",
+          "price": 9000
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "メモリ",
+      "socket": "対象外",
+      "memory": "DDR4-3200 SO-DIMM 8GB×2",
+      "specs": "SK hynix HMA81GS6DJR8N-XN / DDR4-3200 / 8GB×2 / 1Rx8 / SO-DIMM 260ピン / 1.2V",
+      "stockStatus": "販売中（12/31 16:30 JST枠、メルカリ公式詳細）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "DDR4-3200 SO-DIMM",
+        "bios": "対象外",
+        "support": "DDR4 SO-DIMM 260ピン・1.2V、ノートPC用。UDIMM/DDR5非互換。IdeaPad Gaming 3 15IMH05のi7-10750H構成はLenovo仕様でDDR4-2933のため3200品は上限速度で動作する見込み。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m77250955077",
+      "checkedAt": "2026-12-31",
+      "source": "mercari",
+      "listingId": "m77250955077",
+      "listingStatus": "販売中"
     }
   ]
 }
