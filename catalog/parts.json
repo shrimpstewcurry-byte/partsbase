@@ -33005,13 +33005,13 @@
       "upgrade": "対象外",
       "warranty": "保証・返品条件は明記なし。",
       "damage": "目立った傷や汚れなし（出品者記載）。表面写真あり、個体ラベル・裏面は未確認。",
-      "memo": "12/31 11:30 JST枠：メルカリ公式商品詳細で送料込9,800円・販売中。売主良98悪0、発送1〜2日。メーカー仕様 https://www.gskill.com/specification/165/168/1536220026/F4-3200C16D-16GTZSW-Specification 。同型動作確認済の成約12,800円(m86114049237)、同型11,800円(m44015742194)より安い。純白ではなく銀に白アクセント。CPU-Z、MemTest、正確な個体ラベルは未確認。",
+      "memo": "12/31 11:30 JST枠：メルカリ公式商品詳細で送料込9,800円・販売中。売主良98悪0、発送1〜2日。メーカー仕様 https://www.gskill.com/specification/165/168/1536220026/F4-3200C16D-16GTZSW-Specification 。同型動作確認済の成約12,800円(m86114049237)、同型11,800円(m44015742194)より安い。純白ではなく銀に白アクセント。CPU-Z、MemTest、正確な個体ラベルは未確認。 12/31 14:30 JST枠に送料込9,800円のまま販売終了を公式詳細で確認。",
       "need": "受取評価前に両枚認識・MemTest、XMP/DOCP安定性確認。返品条件やラベルは購入前確認。",
       "support": "DDR4デスクトップ用288ピンUDIMM、8GB×2、XMP2.0 3200MT/s CL16-18-18-38 1.35V。AM4のDDR4マザーボード向け、DDR5/AM5・SO-DIMM非互換。XMP/DOCPの速度はCPU・MB依存。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -33025,19 +33025,19 @@
       "socket": "対象外",
       "memory": "DDR4-3200 UDIMM 8GB×2",
       "specs": "F4-3200C16D-16GTZSW / DDR4-3200 CL16-18-18-38 / 8GB×2 / 1.35V XMP2.0 / 銀白 / 非RGB",
-      "stockStatus": "販売中（12/31 11:30 JST枠、公式詳細確認）",
+      "stockStatus": "売り切れ（12/31 14:30 JST枠、メルカリ公式商品詳細で販売終了確認）",
       "compatibility": {
         "socket": "対象外",
         "memory": "DDR4-3200 UDIMM",
         "bios": "対象外",
         "support": "DDR4デスクトップ用288ピンUDIMM、8GB×2、XMP2.0 3200MT/s CL16-18-18-38 1.35V。AM4のDDR4マザーボード向け、DDR5/AM5・SO-DIMM非互換。XMP/DOCPの速度はCPU・MB依存。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m42147285418",
       "checkedAt": "2026-12-31",
       "source": "mercari",
       "listingId": "m42147285418",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     }
   ]
 }
