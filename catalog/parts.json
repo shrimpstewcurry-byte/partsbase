@@ -27367,11 +27367,15 @@
         {
           "date": "2026-12-20",
           "price": 8000
+        },
+        {
+          "date": "2027-01-01",
+          "price": 8980
         }
       ],
       "demo": false,
       "revision": 2,
-      "stockStatus": "販売中（12/20 21:00 JST枠確認）",
+      "stockStatus": "販売中（1/1 00:30 JST枠確認、値上げ・予算超過）",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
@@ -27380,19 +27384,19 @@
         "buildExcluded": false
       },
       "url": "https://jp.mercari.com/item/m97430403870",
-      "checkedAt": "2026-12-20",
+      "checkedAt": "2027-01-01",
       "source": "mercari",
       "listingStatus": "販売中",
       "listingId": "m97430403870",
       "name": "WD Blue SN550 500GB NVMe（WDS500G2B0C）",
       "cat": 4,
       "category": "SSD／HDD",
-      "price": 8000,
-      "state": "中古・出品者によると取り外し直前まで正常動作",
+      "price": 8980,
+      "state": "中古・出品者によると動作確認済み",
       "bios": "対象外",
       "upgrade": "対象外",
       "warranty": "出品者は返品不可と記載。メーカー保証未確認",
-      "memo": "21:30 JST枠、公式アプリで販売中・送料込み。出品者記載型番WDS500G2B0C-00PXH0。出品者は取り外し直前まで動作と記載、SMART値なし。",
+      "memo": "1/1 00:30 JST枠、公式アプリで販売中・送料込み8,980円。8,000円から値上げ、500GB SSDの登録・通知目安8,500円未満を超過。出品者はほぼ新品・動作確認済みと記載、SMART値未確認。",
       "need": "購入前に健康度・使用時間・書込量・エラー数を確認推奨。",
       "support": "M.2 2280 NVMe、PCIe Gen3×4。SATA専用M.2には非対応。",
       "socket": "対象外",
