@@ -1,5 +1,5 @@
 {
-  "count": 694,
+  "count": 695,
   "currency": "JPY",
   "parts": [
     {
@@ -32715,13 +32715,13 @@
       "upgrade": "対象外",
       "warranty": "個別保証・初期不良対応の明記なし。",
       "damage": "実物表裏・端子とラベルを確認、目立つ破損なし。CDIシリアル一致。",
-      "memo": "12/30 18:00 JST枠：Yahoo!フリマ実ページで購入手続きボタン、7,980円送料無料。12/30 16:25出品。MochaPapa 本人確認済、評価3583、発送1〜2日。現物PN BNV3500512G-RGX、SN BSAC36040209178はCDI画像一致。正常100%、510h、118回、読込6,586GB、書込2,206GB、クリティカル警告・データエラー・エラーログ0、予備領域100%、unsafe shutdown9回。速度実測・保証不明。SUNEAST SATA 7,000円との差980円、NVMe優先条件内。1,000〜2,000円クーポン適用可なら6,980〜5,980円（本人の条件未確認）。24カウントダウンボーナス最大10%は要エントリー・時間条件・期間限定ポイントであり値引きと区別。",
+      "memo": "12/30 18:00 JST枠：Yahoo!フリマ実ページで購入手続きボタン、7,980円送料無料。12/30 16:25出品。MochaPapa 本人確認済、評価3583、発送1〜2日。現物PN BNV3500512G-RGX、SN BSAC36040209178はCDI画像一致。正常100%、510h、118回、読込6,586GB、書込2,206GB、クリティカル警告・データエラー・エラーログ0、予備領域100%、unsafe shutdown9回。速度実測・保証不明。SUNEAST SATA 7,000円との差980円、NVMe優先条件内。1,000〜2,000円クーポン適用可なら6,980〜5,980円（本人の条件未確認）。24カウントダウンボーナス最大10%は要エントリー・時間条件・期間限定ポイントであり値引きと区別。 12/31 10:00 JST枠：実ページに16時間で売れました、購入日時12/31 09:11と表示。購入候補から除外。",
       "need": "購入後SMART/速度、初期不良対応を確認。NVMe対応M.2 2280スロットが必要。",
       "support": "M.2 2280 PCIe Gen3 x4 NVMe。NVMe対応M.2スロット必要（SATA専用不可）。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -32735,19 +32735,19 @@
       "socket": "M.2 2280",
       "memory": "対象外",
       "specs": "BIWIN NV3500 / BNV3500512G-RGX / 512GB / M.2 2280 PCIe Gen3 x4 NVMe 1.4",
-      "stockStatus": "販売中（12/30 18:00 JST枠・Yahoo!フリマ実ページ）",
+      "stockStatus": "売り切れ（12/31 09:11購入・10:00 JST枠確認）",
       "compatibility": {
         "socket": "M.2 2280",
         "memory": "対象外",
         "bios": "NVMe対応確認",
         "support": "M.2 2280 PCIe Gen3 x4 NVMe。NVMe対応M.2スロット必要（SATA専用不可）。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://paypayfleamarket.yahoo.co.jp/item/z758780828",
-      "checkedAt": "2026-12-30",
+      "checkedAt": "2026-12-31",
       "source": "yahoo",
       "listingId": "z758780828",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "dospara-IC700216",
@@ -32892,6 +32892,54 @@
       "checkedAt": "2026-12-31",
       "source": "mercari",
       "listingId": "m93217917450",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "yahoo-z759222642",
+      "name": "ADATA LEGEND 860 500GB NVMe SSD（健康度100%・2時間）",
+      "cat": 4,
+      "store": "Yahoo!フリマ（個人出品）",
+      "price": 8480,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古・未使用に近い。動作確認済み。掲載CDI正常100%、使用2時間、書込70GB。",
+      "own": "未確保",
+      "bios": "NVMe対応確認",
+      "upgrade": "対象外",
+      "warranty": "個別保証・初期不良対応の明記なし、購入後取消不可と記載。",
+      "damage": "実物ラベル・端子写真とCDIシリアル一致。目立つ破損なし。",
+      "memo": "12/31 10:00 JST枠：Yahoo!フリマ実ページで購入手続きボタン、8,480円送料無料、12/31 09:13出品。出品者 mma******** 本人確認済ゴールド、評価2845、千葉発送1〜2日。現物 SLEG-860-500GCS、SN 2G372LA595FU、CDI画像一致。正常100%、2h、13回、読込46GB・書込70GB、予備領域100%、クリティカル警告・データエラー・エラーログ0、unsafe shutdown2。PCIe Gen3 x4で測定、SSDはGen4 x4対応。メーカー500GB仕様公称5,000/3,000MB/s、160TBW、実測速度・保証は未確認。Hanye SATA7,000円との差1,480円でNVMe優先範囲。1,000〜2,000円クーポン適用可なら7,480〜6,480円（本人条件未確認）。24カウントダウンボーナス最大10%は要エントリー・期間限定ポイント。",
+      "need": "購入後SMART/速度、初期不良対応を確認。NVMe対応M.2 2280スロットが必要。",
+      "support": "M.2 2280 PCIe Gen4 x4 NVMe 1.4。Gen3互換、NVMe対応M.2スロットが必要。SATA専用不可。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2026-12-31",
+          "price": 8480
+        }
+      ],
+      "demo": false,
+      "revision": 1,
+      "category": "SSD／HDD",
+      "socket": "M.2 2280",
+      "memory": "対象外",
+      "specs": "ADATA LEGEND 860 / SLEG-860-500GCS / 500GB / M.2 2280 PCIe Gen4 x4 NVMe 1.4 / 公称5000/3000MB/s / 160TBW",
+      "stockStatus": "販売中（12/31 10:00 JST枠・Yahoo!フリマ実ページ）",
+      "compatibility": {
+        "socket": "M.2 2280",
+        "memory": "対象外",
+        "bios": "NVMe対応確認",
+        "support": "M.2 2280 PCIe Gen4 x4 NVMe 1.4。Gen3互換、NVMe対応M.2スロットが必要。SATA専用不可。",
+        "buildExcluded": false
+      },
+      "url": "https://paypayfleamarket.yahoo.co.jp/item/z759222642",
+      "checkedAt": "2026-12-31",
+      "source": "yahoo",
+      "listingId": "z759222642",
       "listingStatus": "販売中"
     }
   ]
