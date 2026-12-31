@@ -1,5 +1,5 @@
 {
-  "count": 700,
+  "count": 701,
   "currency": "JPY",
   "parts": [
     {
@@ -26624,7 +26624,7 @@
       "cat": 8,
       "category": "中古完成品",
       "store": "メルカリ（個人出品）",
-      "price": 68600,
+      "price": 68500,
       "ship": 0,
       "travel": 0,
       "state": "中古・整備と負荷テスト済み（出品者記載）",
@@ -26633,13 +26633,13 @@
       "upgrade": "換装時は適合確認",
       "warranty": "出品者は初回起動不良の対応を記載。期間・メーカー保証は未確認。",
       "damage": "外装に小傷あり（出品者記載）。",
-      "memo": "12/19 15:30 JST、公式メルカリ連携で販売中、送料込み。出品者は分解整備・負荷テスト済み、480GB SSD新品、Windows 11認証済みと記載。DDR4 16GB×1、Dell 850W、Wi-Fi/Bluetoothあり。SSDの銘柄・接続方式と保証期間は未確認。 12/23 18:00枠：送料込み68,600円に値下げ。",
+      "memo": "12/19 15:30 JST、公式メルカリ連携で販売中、送料込み。出品者は分解整備・負荷テスト済み、480GB SSD新品、Windows 11認証済みと記載。DDR4 16GB×1、Dell 850W、Wi-Fi/Bluetoothあり。SSDの銘柄・接続方式と保証期間は未確認。 12/23 18:00枠：送料込み68,600円に値下げ。 1/1 01:00 JST枠：公式詳細sold、最終表示68,500円（実際の成約額は未確認）。履歴保持・構成候補から除外。",
       "need": "初回不良の対応条件とSSD型番を要確認。",
       "support": "Dell Alienware Aurora R9。既製機なので部品換装時は規格・寸法・BIOSを確認。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -26649,6 +26649,10 @@
         {
           "date": "2026-12-23",
           "price": 68600
+        },
+        {
+          "date": "2027-01-01",
+          "price": 68500
         }
       ],
       "demo": false,
@@ -26656,19 +26660,19 @@
       "socket": "LGA1151（第9世代）",
       "memory": "DDR4 16GB×1",
       "specs": "Core i7-9700 / RTX 2060 SUPER 8GB / 16GB / SSD 480GB / 850W / Windows 11",
-      "stockStatus": "販売中（12/23 18:00枠確認）",
+      "stockStatus": "販売終了（1/1 01:00 JST枠、メルカリ公式詳細sold確認）",
       "compatibility": {
         "socket": "LGA1151（第9世代）",
         "memory": "DDR4 16GB×1",
         "bios": "出品者によると更新済み",
         "support": "Dell Alienware Aurora R9。既製機なので部品換装時は規格・寸法・BIOSを確認。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m18860394205",
-      "checkedAt": "2026-12-23",
+      "checkedAt": "2027-01-01",
       "source": "mercari",
       "listingId": "m18860394205",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "mercari-m68620251904",
@@ -33186,6 +33190,54 @@
       "checkedAt": "2026-12-31",
       "source": "mercari",
       "listingId": "m29400688721",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-m36713845815",
+      "name": "Crucial MX500 500GB SATA SSD（健康度100%・246時間）",
+      "cat": 4,
+      "store": "メルカリ（個人出品）",
+      "price": 7599,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古・動作確認済みと記載。掲載CDI正常100%、246時間、書込630GB。",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "初期不良対応条件・メーカー保証継承は未確認。",
+      "damage": "写真でラベル・端子を確認、シリアル一致。",
+      "memo": "1/1 01:00 JST枠：公式メルカリ詳細で販売中、送料込み7,599円。掲載CDI 9.7.2でCT500MX500SSD1 500.1GB、SN 21032C79F8C5、FW M3CR032（本体ラベル出荷時M3CR023）、100%、246h、106回、ホスト書込630GB、代替NAND・訂正不能・保留・回復不能・CRC・読込/書込/消去失敗の表示値0。実物ラベルSN一致。出品者良1058悪8、1〜2日発送、動作確認記載、速度測定・保証条件は未確認。比較①7,000円の同型は健康96%・8,902h・書込5,835GBで、599円差なら本品の状態が良好。M.2 NVMeが使える場合は既報ADATA LEGEND860 8,480円（健康100%、2h）も優先検討。",
+      "need": "到着後にCDIとCrystalDiskMarkを確認。保証・初期不良条件未確認。",
+      "support": "2.5インチ SATA III 6Gb/s。SATAデータと電源ケーブル必要。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2027-01-01",
+          "price": 7599
+        }
+      ],
+      "demo": false,
+      "revision": 1,
+      "category": "SSD／HDD",
+      "socket": "対象外",
+      "memory": "対象外",
+      "specs": "Crucial MX500 / CT500MX500SSD1 / 500GB / 2.5インチ SATA III 6Gb/s",
+      "stockStatus": "販売中（1/1 01:00 JST枠確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "2.5インチSATA／SATAデータ・電源ケーブル必要。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m36713845815",
+      "checkedAt": "2027-01-01",
+      "source": "mercari",
+      "listingId": "m36713845815",
       "listingStatus": "販売中"
     }
   ]
