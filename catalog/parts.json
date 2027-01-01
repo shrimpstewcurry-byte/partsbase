@@ -26313,7 +26313,7 @@
       "name": "ASRock B550M Phantom Gaming 4",
       "cat": 1,
       "store": "ドスパラ通販",
-      "price": 7980,
+      "price": 8980,
       "ship": 0,
       "travel": 0,
       "state": "新品",
@@ -26322,7 +26322,7 @@
       "upgrade": "X3Dは出荷時のBIOS版数を要確認",
       "warranty": "国内正規保証2年（商品ページ記載）",
       "damage": "新品",
-      "memo": "通常新品、税込7,980円・送料無料・カート表示・24時間以内出荷表示を販売ページで確認。秋葉原本店も在庫あり表示。I/Oパネル、SATAケーブル×2、M.2ネジセットが付属（商品仕様）。",
+      "memo": "通常新品、税込7,980円・送料無料・カート表示・24時間以内出荷表示を販売ページで確認。秋葉原本店も在庫あり表示。I/Oパネル、SATAケーブル×2、M.2ネジセットが付属（商品仕様）。 2027/01/01 17:15 JST頃：商品詳細で価格8,980円を確認。",
       "need": "X3Dを載せる前にBIOS確認。古い版の場合は手持ちの対応CPUで更新する。",
       "support": "ASRock公式表：5600X P1.00以降、5700X3D P3.20以降、5800X3D P1.90以降。本個体の出荷時BIOSは未確認。",
       "perf": "未判定",
@@ -26334,6 +26334,10 @@
         {
           "date": "2026-12-19",
           "price": 7980
+        },
+        {
+          "date": "2027-01-01",
+          "price": 8980
         }
       ],
       "demo": false,
@@ -26342,7 +26346,7 @@
       "socket": "AM4",
       "memory": "DDR4",
       "specs": "B550／AM4／MicroATX／DDR4×4／M.2×2（上段PCIe Gen4×4、下段PCIe Gen3×2またはSATA）、SATA×4",
-      "stockStatus": "販売中（12/19 06:00 JST確認）",
+      "stockStatus": "販売中（2027-01-01 17:15 JST頃、商品詳細確認）",
       "compatibility": {
         "socket": "AM4",
         "memory": "DDR4",
@@ -26351,7 +26355,7 @@
         "bios": "出荷時の版数は未確認"
       },
       "url": "https://www.dospara.co.jp/SBR1297/IC469040.html",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2027-01-01",
       "source": "dospara",
       "listingId": "IC469040",
       "listingStatus": "販売中"
@@ -26438,7 +26442,7 @@
       "socket": "対象外",
       "memory": "対象外",
       "specs": "512GB / 2.5インチ / SATA",
-      "stockStatus": "販売中（12/19 11:00 JST確認）",
+      "stockStatus": "商品ページで「この商品は存在しません」と表示（2027-01-01 17:15 JST頃）。販売終了理由は未確定。",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
@@ -26447,10 +26451,10 @@
         "buildExcluded": false
       },
       "url": "https://paypayfleamarket.yahoo.co.jp/item/z749862522",
-      "checkedAt": "2026-12-19",
+      "checkedAt": "2027-01-01",
       "source": "yahoo-fleamarket",
       "listingId": "z749862522",
-      "listingStatus": "販売中"
+      "listingStatus": "販売状態未確認"
     },
     {
       "id": "mercari-m10655840714",
@@ -27083,7 +27087,7 @@
       "name": "InWin 303 Black（IW-CF06B）",
       "cat": 6,
       "store": "メルカリ",
-      "price": 4000,
+      "price": 3900,
       "ship": 0,
       "travel": 0,
       "state": "中古・2か月前まで使用（出品者記載）。ファン4基付き。",
@@ -27092,7 +27096,7 @@
       "upgrade": "対象外",
       "warranty": "現状渡し・返品不可と出品者記載。",
       "damage": "スレ・傷・ホコリ残り。ガラス割れ・欠けなしと出品者記載。",
-      "memo": "12/27 19:00 JST日次確認：同一出品ID・同型番でメルカリ公式詳細availableを確認、販売再開。4,000円送料込み。 ファン4基、ネジ類・GPUホルダー、取説あり。一部純正付属品欠品。前面端子とファン個別のテストは未確認。公式仕様で寸法確認。",
+      "memo": "12/27 19:00 JST日次確認：同一出品ID・同型番でメルカリ公式詳細availableを確認、販売再開。4,000円送料込み。 ファン4基、ネジ類・GPUホルダー、取説あり。一部純正付属品欠品。前面端子とファン個別のテストは未確認。公式仕様で寸法確認。 2027/01/01 17:15 JST頃：商品詳細で価格3,900円を確認。",
       "need": "前面I/O、付属ファン、必要なネジとスペーサーを確認。",
       "support": "ATX／Micro-ATX／Mini-ITX。公式上限GPU長350mm・高さ164mm、CPUクーラー高160mm、ATX電源200mm。",
       "perf": "未判定",
@@ -27108,6 +27112,10 @@
         {
           "date": "2026-12-27",
           "price": 4000
+        },
+        {
+          "date": "2027-01-01",
+          "price": 3900
         }
       ],
       "demo": false,
@@ -27116,7 +27124,7 @@
       "socket": "対象外",
       "memory": "対象外",
       "specs": "ATX / mATX / Mini-ITX / GPU長350mm / クーラー高160mm / 中古ファン4基付き / 本体約10.88kg",
-      "stockStatus": "販売中（12/27 19:00 JST日次確認・再開）",
+      "stockStatus": "販売中（2027-01-01 17:15 JST頃、商品詳細確認）",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
@@ -27126,7 +27134,7 @@
         "buildExcluded": false
       },
       "url": "https://jp.mercari.com/item/m83501457819",
-      "checkedAt": "2026-12-27",
+      "checkedAt": "2027-01-01",
       "source": "mercari",
       "listingId": "m83501457819",
       "listingStatus": "販売中"
@@ -28822,7 +28830,7 @@
       "socket": "AM4",
       "memory": "DDR4",
       "specs": "Ryzen 7 5800X3D / 10th Anniversary Edition / AM4 / 8C16T / 96MB L3 / 105W / CPU単品",
-      "stockStatus": "販売状態未確認（12/22 14:00 JST枠：商品ページ404、販売終了未確定）",
+      "stockStatus": "商品ページで「この商品は存在しません」と表示（2027-01-01 17:15 JST頃）。販売終了理由は未確定。",
       "compatibility": {
         "socket": "AM4",
         "memory": "DDR4",
@@ -28831,10 +28839,10 @@
         "buildExcluded": false
       },
       "url": "https://paypayfleamarket.yahoo.co.jp/item/z752498286",
-      "checkedAt": "2026-12-22",
+      "checkedAt": "2027-01-01",
       "source": "yahoo",
       "listingId": "z752498286",
-      "listingStatus": "販売中"
+      "listingStatus": "販売状態未確認"
     },
     {
       "id": "mercari-m78072759276",
@@ -29450,7 +29458,7 @@
       "cat": 0,
       "category": "CPU",
       "store": "Yahoo!フリマ（個人出品）",
-      "price": 49999,
+      "price": 48800,
       "ship": 0,
       "travel": 0,
       "state": "新品未使用・未開封、国内正規代理店品、12/17購入（出品者記載）。外箱と納品書の一部の写真を確認。",
@@ -29459,7 +29467,7 @@
       "upgrade": "AM4",
       "warranty": "納品書付属との記載。AMDメーカー保証は原則初回購入者のみ。販売店保証の譲渡可否は未確認。",
       "damage": "出品者は外箱良好と記載。未開封との申告、現物の全ての封印・動作は未確認。",
-      "memo": "12/22 14:00 JST枠、現行商品ページで購入手続き有効、49,999円送料無料。出品12/21 20:29、出品元埼玉、Black phantom ゴールド評価10・本人確認済み。出品写真の5800X3D外箱ラベル、納品書の一部を確認。既報同額候補は404で購入可否不明のため代替として登録。1,000〜2,000円クーポン適用時47,999〜48,999円（適用未確認）、最大10%ポイント還元は別条件・要エントリー。AMD保証規定 https://www.amd.com/content/dam/amd/en/documents/products/processors/general/processor-warranty-update.pdf 、CFD https://www.cfd.co.jp/biz/other/support-warranty.html 。",
+      "memo": "12/22 14:00 JST枠、現行商品ページで購入手続き有効、49,999円送料無料。出品12/21 20:29、出品元埼玉、Black phantom ゴールド評価10・本人確認済み。出品写真の5800X3D外箱ラベル、納品書の一部を確認。既報同額候補は404で購入可否不明のため代替として登録。1,000〜2,000円クーポン適用時47,999〜48,999円（適用未確認）、最大10%ポイント還元は別条件・要エントリー。AMD保証規定 https://www.amd.com/content/dam/amd/en/documents/products/processors/general/processor-warranty-update.pdf 、CFD https://www.cfd.co.jp/biz/other/support-warranty.html 。 2027/01/01 17:15 JST頃：商品詳細で価格48,800円を確認。",
       "need": "現用BIOSと封印、代理店・販売店保証の譲渡可否、納品書を確認。クーラー別途。",
       "support": "AM4、DDR4、8コア16スレッド、96MB L3、105W、内蔵GPUなし。現用PRIME B550M-AはBIOS 2423以降で5800X3D対応。",
       "perf": "未判定",
@@ -29471,6 +29479,10 @@
         {
           "date": "2026-12-22",
           "price": 49999
+        },
+        {
+          "date": "2027-01-01",
+          "price": 48800
         }
       ],
       "demo": false,
@@ -29478,7 +29490,7 @@
       "socket": "AM4",
       "memory": "DDR4",
       "specs": "Ryzen 7 5800X3D / 10th Anniversary Edition / AM4 / 8C16T / 96MB L3 / 105W / CPU単品",
-      "stockStatus": "販売中（12/22 14:00 JST枠・現行商品ページ確認）",
+      "stockStatus": "販売中（2027-01-01 17:15 JST頃、商品詳細確認）",
       "compatibility": {
         "socket": "AM4",
         "memory": "DDR4",
@@ -29487,7 +29499,7 @@
         "buildExcluded": false
       },
       "url": "https://paypayfleamarket.yahoo.co.jp/item/z753362526",
-      "checkedAt": "2026-12-22",
+      "checkedAt": "2027-01-01",
       "source": "yahoo",
       "listingId": "z753362526",
       "listingStatus": "販売中"
@@ -29526,7 +29538,7 @@
       "socket": "対象外",
       "memory": "DDR4-3200 SO-DIMM 8GB×2 1Rx8",
       "specs": "Samsung / M471A1K43EB1-CWE + M471A1K43DB1-CWE / DDR4-3200 PC4-3200AA-SA1-11 / 260ピン SO-DIMM / 8GB×2 / 1Rx8",
-      "stockStatus": "販売中（12/22 16:00 JST枠確認）",
+      "stockStatus": "商品ページで「この商品は存在しません」と表示（2027-01-01 17:15 JST頃）。販売終了理由は未確定。",
       "compatibility": {
         "socket": "対象外",
         "memory": "DDR4-3200 SO-DIMM",
@@ -29535,10 +29547,10 @@
         "buildExcluded": true
       },
       "url": "https://paypayfleamarket.yahoo.co.jp/item/z753084468",
-      "checkedAt": "2026-12-22",
+      "checkedAt": "2027-01-01",
       "source": "yahoo",
       "listingId": "z753084468",
-      "listingStatus": "販売中"
+      "listingStatus": "販売状態未確認"
     },
     {
       "cat": 10,
@@ -32503,7 +32515,7 @@
       "socket": "AM5",
       "memory": "DDR5",
       "specs": "Ryzen 5 7500F / Zen 4 / 3.7〜5.0GHz / L3 32MB / 65W",
-      "stockStatus": "販売中（12/29 23:00 JST枠）",
+      "stockStatus": "商品ページで「この商品は存在しません」と表示（2027-01-01 17:15 JST頃）。販売終了理由は未確定。",
       "compatibility": {
         "socket": "AM5",
         "memory": "DDR5",
@@ -32512,10 +32524,10 @@
         "buildExcluded": false
       },
       "url": "https://paypayfleamarket.yahoo.co.jp/item/z757662334",
-      "checkedAt": "2026-12-29",
+      "checkedAt": "2027-01-01",
       "source": "yahoo",
       "listingId": "z757662334",
-      "listingStatus": "販売中"
+      "listingStatus": "販売状態未確認"
     },
     {
       "id": "mercari-m50022804408",
@@ -32907,7 +32919,7 @@
       "name": "ADATA LEGEND 860 500GB NVMe SSD（健康度100%・2時間）",
       "cat": 4,
       "store": "Yahoo!フリマ（個人出品）",
-      "price": 8480,
+      "price": 8280,
       "ship": 0,
       "travel": 0,
       "state": "中古・未使用に近い。動作確認済み。掲載CDI正常100%、使用2時間、書込70GB。",
@@ -32916,18 +32928,22 @@
       "upgrade": "対象外",
       "warranty": "個別保証・初期不良対応の明記なし、購入後取消不可と記載。",
       "damage": "実物ラベル・端子写真とCDIシリアル一致。目立つ破損なし。",
-      "memo": "12/31 10:00 JST枠：Yahoo!フリマ実ページで購入手続きボタン、8,480円送料無料、12/31 09:13出品。出品者 mma******** 本人確認済ゴールド、評価2845、千葉発送1〜2日。現物 SLEG-860-500GCS、SN 2G372LA595FU、CDI画像一致。正常100%、2h、13回、読込46GB・書込70GB、予備領域100%、クリティカル警告・データエラー・エラーログ0、unsafe shutdown2。PCIe Gen3 x4で測定、SSDはGen4 x4対応。メーカー500GB仕様公称5,000/3,000MB/s、160TBW、実測速度・保証は未確認。Hanye SATA7,000円との差1,480円でNVMe優先範囲。1,000〜2,000円クーポン適用可なら7,480〜6,480円（本人条件未確認）。24カウントダウンボーナス最大10%は要エントリー・期間限定ポイント。",
+      "memo": "12/31 10:00 JST枠：Yahoo!フリマ実ページで購入手続きボタン、8,480円送料無料、12/31 09:13出品。出品者 mma******** 本人確認済ゴールド、評価2845、千葉発送1〜2日。現物 SLEG-860-500GCS、SN 2G372LA595FU、CDI画像一致。正常100%、2h、13回、読込46GB・書込70GB、予備領域100%、クリティカル警告・データエラー・エラーログ0、unsafe shutdown2。PCIe Gen3 x4で測定、SSDはGen4 x4対応。メーカー500GB仕様公称5,000/3,000MB/s、160TBW、実測速度・保証は未確認。Hanye SATA7,000円との差1,480円でNVMe優先範囲。1,000〜2,000円クーポン適用可なら7,480〜6,480円（本人条件未確認）。24カウントダウンボーナス最大10%は要エントリー・期間限定ポイント。 2027/01/01 17:15 JST頃：商品詳細で価格8,280円を確認。 購入日時2027/01/01 13:19 JSTを実ページで確認。履歴のみ保持。",
       "need": "購入後SMART/速度、初期不良対応を確認。NVMe対応M.2 2280スロットが必要。",
       "support": "M.2 2280 PCIe Gen4 x4 NVMe 1.4。Gen3互換、NVMe対応M.2スロットが必要。SATA専用不可。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
           "date": "2026-12-31",
           "price": 8480
+        },
+        {
+          "date": "2027-01-01",
+          "price": 8280
         }
       ],
       "demo": false,
@@ -32936,19 +32952,19 @@
       "socket": "M.2 2280",
       "memory": "対象外",
       "specs": "ADATA LEGEND 860 / SLEG-860-500GCS / 500GB / M.2 2280 PCIe Gen4 x4 NVMe 1.4 / 公称5000/3000MB/s / 160TBW",
-      "stockStatus": "販売中（12/31 10:00 JST枠・Yahoo!フリマ実ページ）",
+      "stockStatus": "売り切れ（Yahoo!フリマ商品ページ・2027/01/01 13:19購入、最終価格8,280円）",
       "compatibility": {
         "socket": "M.2 2280",
         "memory": "対象外",
         "bios": "NVMe対応確認",
         "support": "M.2 2280 PCIe Gen4 x4 NVMe 1.4。Gen3互換、NVMe対応M.2スロットが必要。SATA専用不可。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://paypayfleamarket.yahoo.co.jp/item/z759222642",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-01",
       "source": "yahoo",
       "listingId": "z759222642",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "cat": 10,
