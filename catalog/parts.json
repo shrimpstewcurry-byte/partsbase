@@ -1,5 +1,5 @@
 {
-  "count": 707,
+  "count": 708,
   "currency": "JPY",
   "parts": [
     {
@@ -33322,18 +33322,23 @@
       "upgrade": "対象外",
       "warranty": "購入者環境での動作保証なし、初期不良返品条件は未確認。",
       "damage": "やや傷や汚れあり。緑基板、現物2枚のラベルとチップ確認。製造週・リビジョン違い。",
-      "memo": "2027/01/01 17:25 JST実ページに購入ボタン、送料込7,900円。17:05出品、評価434本人確認済、2〜3日発送。ラベルとCPU-ZのSPDから、表記は同型とあるが実際は HMA81GU6DJR8N-XN（2020週11、SN34670096）と HMA81GU6CJR8N-XN（2021週22、SN24117D99）の異なるDRAMリビジョン。JEDEC 3200 CL22-22-22-52 1.2Vは一致、ペアで認識・負荷試験済み。24カウントダウンボーナス最大10%対象・要エントリー、ポイント条件/本人適用未確認。1,000〜2,000円クーポン適用なら¥6,900〜5,900（未確認）。MercariのI-O DATA同速度2枚9,890円（テスト画像なし）より安く証拠が強い。",
+      "memo": "2027/01/01 17:25 JST実ページに購入ボタン、送料込7,900円。17:05出品、評価434本人確認済、2〜3日発送。ラベルとCPU-ZのSPDから、表記は同型とあるが実際は HMA81GU6DJR8N-XN（2020週11、SN34670096）と HMA81GU6CJR8N-XN（2021週22、SN24117D99）の異なるDRAMリビジョン。JEDEC 3200 CL22-22-22-52 1.2Vは一致、ペアで認識・負荷試験済み。24カウントダウンボーナス最大10%対象・要エントリー、ポイント条件/本人適用未確認。1,000〜2,000円クーポン適用なら¥6,900〜5,900（未確認）。MercariのI-O DATA同速度2枚9,890円（テスト画像なし）より安く証拠が強い。 1/1 18:30 JST枠で公式実ページに売却済み、購入日時18:21と明示（出品17:05、1時間16分）。",
       "need": "受取評価前にAM4のA2/B2へ挿し16GB認識、DDR4-3200動作とMemTest86を再確認。クーポンと保証条件は未確認。",
       "support": "DDR4-3200 JEDEC CL22、1.2V、288ピン非ECC UDIMM、8GB×2、各1Rx8。AM4 B450/B550等のDDR4対応デスクトップ向け。DDR5/AM5、ノートSO-DIMM非互換。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
           "date": "2027-01-01",
           "price": 7900
+        },
+        {
+          "date": "2027-01-01",
+          "price": 7900,
+          "status": "売り切れ"
         }
       ],
       "demo": false,
@@ -33342,19 +33347,19 @@
       "socket": "対象外",
       "memory": "DDR4-3200 UDIMM 8GB×2",
       "specs": "SK hynix HMA81GU6DJR8N-XN + HMA81GU6CJR8N-XN / DDR4-3200 PC4-25600 / 8GB×2 / 1Rx8 / 1.2V / CL22 / UDIMM",
-      "stockStatus": "販売中（1/1 17:25 JST実ページ購入手続き確認）",
+      "stockStatus": "売り切れ（1/1 18:21購入、出品17:05）",
       "compatibility": {
         "socket": "対象外",
         "memory": "DDR4-3200 UDIMM",
         "bios": "対象外",
         "support": "DDR4-3200 JEDEC CL22、1.2V、288ピン非ECC UDIMM、8GB×2、各1Rx8。AM4 B450/B550等のDDR4対応デスクトップ向け。DDR5/AM5、ノートSO-DIMM非互換。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://paypayfleamarket.yahoo.co.jp/item/z760236894",
       "checkedAt": "2027-01-01",
       "source": "yahoo",
       "listingId": "z760236894",
-      "listingStatus": "販売中",
+      "listingStatus": "売り切れ",
       "unknownPrice": false
     },
     {
@@ -33549,6 +33554,55 @@
       "url": "https://jp.mercari.com/item/m17819153550",
       "source": "mercari",
       "listingId": "m17819153550"
+    },
+    {
+      "id": "yahoo-z760238766",
+      "listingId": "z760238766",
+      "url": "https://paypayfleamarket.yahoo.co.jp/item/z760238766",
+      "name": "Palit GeForce RTX 2070 DUAL 8GB（FF15ベンチ実測）",
+      "cat": 2,
+      "category": "グラボ",
+      "source": "yahoo",
+      "store": "Yahoo!フリマ（個人出品）",
+      "price": 22100,
+      "ship": 0,
+      "travel": 0,
+      "checkedAt": "2027-01-01",
+      "listingStatus": "販売中",
+      "stockStatus": "販売中（1/1 18:23 JST実ページ購入手続き確認）",
+      "state": "中古・出品者動作確認済み、全映像出力正常の記載。FF15ベンチ画像1920×1080標準品質フルスクリーン12,324点（非常に快適）、i5-9400F、RTX2070、GPU-Z画像8GB GDDR6 Samsung 256bit・2304 shaders確認。",
+      "own": "未確保",
+      "damage": "やや傷や汚れあり、金属部のくすみ（出品者記載）。2ファンと固定I/Oブラケット・映像端子の写真あり。",
+      "warranty": "保証・初期不良返品条件未確認。",
+      "memo": "2027/1/1 18:30 JST枠、17:05出品、22,100円送料込、ゴールド出品者・本人確認・評価194、静岡より1〜2日発送。バイオRE4/レクイエムでゲームプレイ正常、取り外し前FF15完走と全端子正常を出品者記載。1,000〜2,000円クーポンがあれば20,100〜21,100円（本人適用未確認）。24カウントダウンボーナス最大10%は要エントリー、ポイント還元であって値引きではない。直近2060S成約21,000〜24,000円に近く、先に案内したブラケット欠品2060Sより状態・付属が明確。彼女用候補、現メイン2080からの性能アップではない。",
+      "need": "型番シール、GPU長、補助電源端子数、電源とケース適合、負荷時温度・VRAMエラー・ファン異音・初期不良対応を確認。",
+      "specs": "RTX 2070 TU106 / 8GB GDDR6 Samsung / 256bit / 2304 shaders / PCIe 3.0 x16 / デュアルファン",
+      "support": "PCIe x16、写真で2スロットI/Oブラケット、DP×3・HDMI×1・DVI×1を確認。正確な外形・補助電源端子未確認。",
+      "compatibility": {
+        "socket": "PCIe",
+        "memory": "8GB GDDR6",
+        "bios": "対象外",
+        "support": "PCIe x16、2スロットI/Oブラケットあり。正確な外形・補助電源端子未確認。",
+        "buildExcluded": false
+      },
+      "socket": "PCIe",
+      "memory": "8GB GDDR6",
+      "bios": "対象外",
+      "upgrade": "彼女用・別機候補",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2027-01-01",
+          "price": 22100
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "unknownPrice": false
     }
   ]
 }
