@@ -1,5 +1,5 @@
 {
-  "count": 705,
+  "count": 707,
   "currency": "JPY",
   "parts": [
     {
@@ -33372,13 +33372,13 @@
       "upgrade": "AM4",
       "warranty": "初期不良返品や販売店保証未確認。",
       "damage": "やや傷や汚れあり表記、写真では目立つピン折れ・曲がりなし。",
-      "memo": "1/1 17:27 JST実ページで購入ボタン、15,000円送料無料。16:44出品、Foccacio（評価29・本人確認済・ゴールド）、2〜3日発送。取り外し直前まで安定と記載。CPU-Z/負荷試験画像なし。写真に純正クーラー・箱あり、同梱内容は明記なし。13,500円の同時期Yahoo個体はBIOS表示のみWindowsインストール不能ジャンク。メルカリ動作記載18,000円より3,000円安い。直近成約14,600〜16,000円。24カウントダウン最大10%要エントリー、本人適用未確認。クーポン1,000〜2,000円適用時13,000〜14,000円（未確認）。",
+      "memo": "1/1 17:27 JST実ページで購入ボタン、15,000円送料無料。16:44出品、Foccacio（評価29・本人確認済・ゴールド）、2〜3日発送。取り外し直前まで安定と記載。CPU-Z/負荷試験画像なし。写真に純正クーラー・箱あり、同梱内容は明記なし。13,500円の同時期Yahoo個体はBIOS表示のみWindowsインストール不能ジャンク。メルカリ動作記載18,000円より3,000円安い。直近成約14,600〜16,000円。24カウントダウン最大10%要エントリー、本人適用未確認。クーポン1,000〜2,000円適用時13,000〜14,000円（未確認）。 1/1 18:00 JST枠：Yahoo!フリマ実ページに『48分で売れました』、購入日時1/1 17:33を確認。販売終了・構成候補除外。",
       "need": "付属品・初期不良対応を確認。受取後ピン・POST・負荷動作確認。",
       "support": "AM4 / DDR4-3200 / 6C12T / 3.7–4.6GHz / 32MB L3 / 65W / 内蔵GPUなし。B450/B550の対応BIOS確認。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -33391,19 +33391,19 @@
       "socket": "AM4",
       "memory": "DDR4",
       "specs": "Ryzen 5 5600X / 6C12T / 3.7–4.6GHz / L3 32MB / 65W / AM4",
-      "stockStatus": "販売中（1/1 17:27 JST実ページ購入手続き確認）",
+      "stockStatus": "販売終了（1/1 17:33購入、18:00 JST枠の実ページで確認）",
       "compatibility": {
         "socket": "AM4",
         "memory": "DDR4",
         "bios": "対応BIOS要確認",
         "support": "AM4 / DDR4-3200 / 6C12T / 3.7–4.6GHz / 32MB L3 / 65W / 内蔵GPUなし。B450/B550の対応BIOS確認。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://paypayfleamarket.yahoo.co.jp/item/z760219674",
       "checkedAt": "2027-01-01",
       "source": "yahoo",
       "listingId": "z760219674",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "mercari-2JbhjxGQGZDeXxmWp46kLm",
@@ -33453,6 +33453,102 @@
       "listingId": "2JbhjxGQGZDeXxmWp46kLm",
       "listingStatus": "販売中",
       "shippingNote": "送料込み（店舗併売）"
+    },
+    {
+      "cat": 4,
+      "category": "SSD／HDD",
+      "travel": 0,
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "demo": false,
+      "revision": 0,
+      "socket": "対象外",
+      "memory": "対象外",
+      "checkedAt": "2027-01-01",
+      "listingStatus": "販売中",
+      "id": "yahoo-auction-j1258015533",
+      "name": "WD Blue SN550 500GB NVMe（健康99%・2週間返品対応）",
+      "store": "Yahoo!オークション（BSD）",
+      "price": 7200,
+      "ship": 230,
+      "state": "中古・簡易動作確認済/CDI正常と記載、現物ラベルと手書き診断値99%・約2,300時間・2,286回。",
+      "warranty": "到着2週間以内の無償交換・返金、返送着払いと明記。新規/評価条件の制限あり。",
+      "damage": "やや傷や汚れあり。実物表裏写真あり。",
+      "memo": "1/1 18:00 JST枠：ヤフオク実ページに即決7,200円＋全国一律230円＝7,430円。1/3 19:21終了予定、入札0件。登録管理S1882の現物写真にWD Blue SN550 500GBと紙の健康99%、使用約2,300時間、電源投入2,286回。CDIそのもの・総書込量・エラー・速度測定・シリアル診断照合は未掲載。BSD本人確認済・評価15,856、1〜2日発送。商品到着2週間以内は無償の返品交換または返金、着払い返送と明記。新規や評価率98%以下・評価10点以下の入札を遠慮するよう記載、本人の条件適合は未確認。既報MX500 SATA7,399円と31円差。メーカー資料 https://documents.westerndigital.com/content/dam/doc-library/ja_jp/assets/public/western-digital/product/internal-drives/wd-blue-nvme-ssd/product-brief-wd-blue-sn550-nvme-ssd.pdf",
+      "need": "落札前に出品者の評価条件を確認。到着後保証期間内にCDI（書込量、エラー、実物照合）と速度確認。",
+      "support": "M.2 2280 PCIe Gen3 x4 NVMe。NVMe対応M.2スロット必要。",
+      "history": [
+        {
+          "date": "2027-01-01",
+          "price": 7200
+        }
+      ],
+      "specs": "WD Blue SN550 / WDS500G2B0C系 / 500GB / M.2 2280 / PCIe Gen3 x4 NVMe",
+      "stockStatus": "即決販売中（1/1 18:00 JST実ページ確認、1/3 19:21終了予定）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "M.2 2280 PCIe NVMe。B550のNVMe対応スロットで利用可能。",
+        "buildExcluded": false
+      },
+      "url": "https://auctions.yahoo.co.jp/jp/auction/j1258015533",
+      "source": "yahoo-auction",
+      "listingId": "j1258015533"
+    },
+    {
+      "cat": 4,
+      "category": "SSD／HDD",
+      "travel": 0,
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "demo": false,
+      "revision": 0,
+      "socket": "対象外",
+      "memory": "対象外",
+      "checkedAt": "2027-01-01",
+      "listingStatus": "販売中",
+      "id": "mercari-m17819153550",
+      "name": "Lexar NS100 512GB SATA（使用3時間・書込54GB）",
+      "store": "メルカリ（個人出品）",
+      "price": 6980,
+      "ship": 0,
+      "state": "中古。CDI正常、使用3時間、8回、書込54GB（消去前）、読み33GB、新規不良ブロック・CRC 0。健康度％表示なし。",
+      "warranty": "初期不良返品・メーカー保証継承未確認。",
+      "damage": "写真で本体表裏・端子・ラベル確認、SN一致。",
+      "memo": "1/1 18:00 JST枠：公式詳細販売中・送料込み6,980円。実物LNS100-512-A10/SN LCF5402002746、CDI9.8.0の同一SN、FW SN07373、正常（健康度％表示なし）、3h、8回、総読33GB・総書54GB、05新規不良ブロック・C7 CRC 0を画像で確認。消去前測定値。出品者良65悪0、1〜2日発送。動作確認・DiskPart clean all記載。実測速度・初期不良保証は未確認。メーカー https://americas.lexar.com/product/ssd-ns100/ 。既報SATA MX5007399円と419円差、WD SN550 7430円優先も検討。",
+      "need": "到着後CDI（消去後の書込量など）とCrystalDiskMarkを確認。初期不良対応は未確認。",
+      "support": "2.5インチ SATA III 6Gb/s。SATAデータ・電源ケーブル必要。",
+      "history": [
+        {
+          "date": "2027-01-01",
+          "price": 6980
+        }
+      ],
+      "specs": "Lexar NS100 / LNS100-512-A10 / 512GB / 2.5インチ SATA III 6Gb/s",
+      "stockStatus": "販売中（1/1 18:00 JST公式詳細確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "対象外",
+        "bios": "対象外",
+        "support": "2.5インチ SATA／SATAデータ・電源ケーブル必要。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/item/m17819153550",
+      "source": "mercari",
+      "listingId": "m17819153550"
     }
   ]
 }
