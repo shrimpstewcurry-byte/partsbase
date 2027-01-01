@@ -1,4 +1,4 @@
-PartsBase 581件（円） 同期 2027-01-01T10:53:46+00:00
+PartsBase 581件（円） 同期 2027-01-01T10:54:55+00:00
 ASRock B550M Phantom Gaming 4｜8980｜ドスパラ通販
 MSI MAG A650BNL · 650W Bronze｜5910｜ドスパラ通販
 MONTECH XR (W-DP) White · 白ガラスATXケース｜6980｜ドスパラ通販
@@ -577,6 +577,6 @@ AMD Ryzen 7 5800X3D 10th Anniversary Edition BOX（新品未開封・納品書�
 Samsung DDR4-3200 SO-DIMM 16GB（8GB×2・1Rx8・MemTest86 3周PASS）｜9800｜Yahoo!フリマ
 AMD Ryzen 7 5800X3D 10th Anniversary Edition（未開封・納品書付き）｜48800｜Yahoo!フリマ（個人出品）
 AMD Ryzen 5 7500F（数回使用・動作確認済み表記）｜15000｜Yahoo!フリマ（個人出品）
-ADTEC / Micron DDR4-3200 UDIMM 16GB（8GB×2・CPU-Z認識）｜9600｜Yahoo!フリマ（個人出品）
+ADTEC / Micron DDR4-3200 UDIMM 16GB（8GB×2・1Rx8・CPU-Z認識）｜9600｜Yahoo!フリマ（個人出品）
 AMD Ryzen 5 7500F（動作確認済み表記・評価3583）｜14580｜Yahoo!フリマ（個人出品）
 Micron DDR4-3200 SO-DIMM 16GB（8GB×2・1Rx16）｜8240｜Yahoo!フリマ（個人出品）
