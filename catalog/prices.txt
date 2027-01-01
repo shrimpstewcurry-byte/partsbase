@@ -1,4 +1,4 @@
-PartsBase 581件（円） 同期 2027-01-01T09:24:49+00:00
+PartsBase 580件（円） 同期 2027-01-01T09:53:13+00:00
 ASRock B550M Phantom Gaming 4｜8980｜ドスパラ通販
 MSI MAG A650BNL · 650W Bronze｜5910｜ドスパラ通販
 MONTECH XR (W-DP) White · 白ガラスATXケース｜6980｜ドスパラ通販
@@ -457,7 +457,6 @@ GIGABYTE B550M DS3H（Aランク・mATX）｜7329｜ソフマップメルカリ�
 折り畳み式卓上VESAモニタースタンド 10～27インチ｜1666｜メルカリShops（オーエープラザ）
 AMD Ryzen 5 8400F（低予算AM5候補）｜11000｜メルカリ（個人出品）
 Lexar NS100 512GB SATA（使用3時間・書込54GB）｜6980｜メルカリ（個人出品）
-Crucial MX500 500GB SATA SSD（健康度100%・246時間）｜7399｜メルカリ（個人出品）
 ASRock B850M Steel Legend WiFi（白基板・銀ヒートシンク）｜17000｜メルカリ（個人出品）
 ENERMAXケース自作PC · Ryzen 5 2600 / GTX 1080 8GB / DDR4 16GB / SSD 500GB｜30000｜メルカリ（個人出品）
 Samsung DDR4-3200 SO-DIMM 16GB（8GB×2・OCCT30分エラー0）｜9980｜メルカリ
@@ -579,4 +578,4 @@ Samsung DDR4-3200 SO-DIMM 16GB（8GB×2・1Rx8・MemTest86 3周PASS）｜9800｜
 AMD Ryzen 7 5800X3D 10th Anniversary Edition（未開封・納品書付き）｜48800｜Yahoo!フリマ（個人出品）
 AMD Ryzen 5 7500F（数回使用・動作確認済み表記）｜15000｜Yahoo!フリマ（個人出品）
 AMD Ryzen 5 7500F（動作確認済み表記・評価3583）｜14580｜Yahoo!フリマ（個人出品）
-Palit GeForce RTX 2070 DUAL 8GB（FF15ベンチ実測）｜22100｜Yahoo!フリマ（個人出品）
+Micron DDR4-3200 SO-DIMM 16GB（8GB×2・1Rx16）｜8240｜Yahoo!フリマ（個人出品）
