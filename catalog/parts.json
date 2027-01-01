@@ -1,5 +1,5 @@
 {
-  "count": 710,
+  "count": 711,
   "currency": "JPY",
   "parts": [
     {
@@ -33711,6 +33711,54 @@
       "demo": false,
       "revision": 0,
       "unknownPrice": false
+    },
+    {
+      "id": "yahoo-z759617124",
+      "name": "AMD Ryzen 7 5800X3D BOX（中古・動作確認記載）",
+      "cat": 0,
+      "category": "CPU",
+      "store": "Yahoo!フリマ（個人出品）",
+      "price": 45980,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古・目立った傷や汚れなし。サブPC使用、使用時間短め・ピン折れなし・スッポン履歴なしとの出品者申告。負荷試験未掲載。",
+      "own": "未確保",
+      "bios": "ASUS PRIME B550M-A公式対応BIOS 2423以上、現用BIOS要確認",
+      "upgrade": "AM4",
+      "warranty": "発送後返品・返金不可との記載。動作保証・メーカー保証未確認。",
+      "damage": "ピン折れなしとの出品者申告。写真の微細傷・ピンの詳細は未確認。",
+      "memo": "1/1 22:00 JST枠：Yahoo!フリマ商品詳細で購入手続き表示、送料込み45,980円確認（一覧46,490円より値下がり）。12/31 18:03出品、福岡、1〜2日発送、あざらし評価89・本人確認済。メルカリ現行中古46,500円（4年使用）・51,200〜52,000円、成約49,250〜51,000円、新品の32,000円成約も単発で確認（未テスト・既売）。既登録未開封48,800円より2,820円安い。クーポン適用時43,980〜44,980円（適用未確認）。AM4既存環境を維持してゲーム性能を上げる用途、AM5新規構築とは区別。",
+      "need": "現用BIOS、CPUピン・刻印、使用状況、動作確認ログ、初期不良対応を確認。適合クーラー別途。",
+      "support": "AM4、DDR4、8コア16スレッド、96MB L3、105W、内蔵GPUなし。現用PRIME B550M-AはBIOS 2423以降で5800X3D対応。",
+      "perf": "5600XからCPU依存ゲームの最低FPS改善を期待。GPU制約時は差が縮む。",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2027-01-01",
+          "price": 45980
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "socket": "AM4",
+      "memory": "DDR4",
+      "specs": "Ryzen 7 5800X3D / AM4 / 8C16T / 96MB L3 / 105W / CPU単品",
+      "stockStatus": "販売中（2027-01-01 22:00 JST枠、商品詳細で購入手続き表示確認）",
+      "compatibility": {
+        "socket": "AM4",
+        "memory": "DDR4",
+        "bios": "ASUS PRIME B550M-A BIOS 2423以上",
+        "support": "AM4 / DDR4 / 8C16T / 105W / クーラー別途",
+        "buildExcluded": false
+      },
+      "url": "https://paypayfleamarket.yahoo.co.jp/item/z759617124",
+      "checkedAt": "2027-01-01",
+      "source": "yahoo",
+      "listingId": "z759617124",
+      "listingStatus": "販売中"
     }
   ]
 }
