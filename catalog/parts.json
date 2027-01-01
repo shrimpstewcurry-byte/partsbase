@@ -1,5 +1,5 @@
 {
-  "count": 703,
+  "count": 705,
   "currency": "JPY",
   "parts": [
     {
@@ -33356,6 +33356,103 @@
       "listingId": "z760236894",
       "listingStatus": "販売中",
       "unknownPrice": false
+    },
+    {
+      "id": "yahoo-z760219674",
+      "name": "AMD Ryzen 5 5600X BOX（純正クーラー・箱写真あり）",
+      "cat": 0,
+      "category": "CPU",
+      "store": "Yahoo!フリマ（個人出品）",
+      "price": 15000,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古。CPU入れ替え直前まで安定動作（出品者記載）。実物前面型番5600X・背面ピン写真確認、明らかな曲がり欠損なし。箱・純正クーラー写真あり。",
+      "own": "未確保",
+      "bios": "対応BIOS要確認",
+      "upgrade": "AM4",
+      "warranty": "初期不良返品や販売店保証未確認。",
+      "damage": "やや傷や汚れあり表記、写真では目立つピン折れ・曲がりなし。",
+      "memo": "1/1 17:27 JST実ページで購入ボタン、15,000円送料無料。16:44出品、Foccacio（評価29・本人確認済・ゴールド）、2〜3日発送。取り外し直前まで安定と記載。CPU-Z/負荷試験画像なし。写真に純正クーラー・箱あり、同梱内容は明記なし。13,500円の同時期Yahoo個体はBIOS表示のみWindowsインストール不能ジャンク。メルカリ動作記載18,000円より3,000円安い。直近成約14,600〜16,000円。24カウントダウン最大10%要エントリー、本人適用未確認。クーポン1,000〜2,000円適用時13,000〜14,000円（未確認）。",
+      "need": "付属品・初期不良対応を確認。受取後ピン・POST・負荷動作確認。",
+      "support": "AM4 / DDR4-3200 / 6C12T / 3.7–4.6GHz / 32MB L3 / 65W / 内蔵GPUなし。B450/B550の対応BIOS確認。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2027-01-01",
+          "price": 15000
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "socket": "AM4",
+      "memory": "DDR4",
+      "specs": "Ryzen 5 5600X / 6C12T / 3.7–4.6GHz / L3 32MB / 65W / AM4",
+      "stockStatus": "販売中（1/1 17:27 JST実ページ購入手続き確認）",
+      "compatibility": {
+        "socket": "AM4",
+        "memory": "DDR4",
+        "bios": "対応BIOS要確認",
+        "support": "AM4 / DDR4-3200 / 6C12T / 3.7–4.6GHz / 32MB L3 / 65W / 内蔵GPUなし。B450/B550の対応BIOS確認。",
+        "buildExcluded": false
+      },
+      "url": "https://paypayfleamarket.yahoo.co.jp/item/z760219674",
+      "checkedAt": "2027-01-01",
+      "source": "yahoo",
+      "listingId": "z760219674",
+      "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-2JbhjxGQGZDeXxmWp46kLm",
+      "name": "GIGABYTE B550M DS3H（Aランク・mATX）",
+      "cat": 1,
+      "store": "ソフマップメルカリ店（メルカリShops）",
+      "price": 7329,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古Aランク。実物表面写真で黒基板、I/Oパネル等付属記載。BIOS/rev/テスト具体内容未確認。",
+      "own": "未確保",
+      "bios": "現物rev/BIOS未確認。対応BIOSと更新方法要確認",
+      "upgrade": "AM4",
+      "warranty": "返品・返金・動作保証は購入サイト規定、対象外は当ショップ規定（ショップ詳細情報）を適用。具体的な初期不良対応期間・動作保証期間は未確認。ソフマップ直販の保証期間を適用できるとは限らない。",
+      "damage": "Aランク表記。写真で基板等確認、ソケット詳細や動作範囲未確認。",
+      "memo": "1/1 17:26 JSTメルカリ公式詳細で販売中・7,329円送料込。管理コード2133079457128、取説・I/Oシールド・ドライバーディスク・SATAケーブル2本付属記載、2〜3日発送。店舗併売。新ASRock B550M Phantom Gaming 4 8,980円との差1,651円。5600X 15,000円と合計22,329円。公式Rev.1.0–1.3仕様 https://www.gigabyte.com/jp/Motherboard/B550M-DS3H-rev-10-11-12-13/sp 。現物rev未確認のため個別照合必要。",
+      "need": "正確な基板rev・対応BIOS・M.2固定具・AM4バックプレート・動作確認範囲・初期不良対応を確認。ケース・360mm AIO・ARGB/PWM端子適合確認。",
+      "support": "AM4 B550 microATX、DDR4 DIMM×4、Ryzen 5000対応BIOS要確認。Rev.1.0–1.3公式はPCIe4.0 x16、M.2×2、5V ARGB、Q-Flash Plus、PWMファン/AIO対応。現物revとBIOS未確認。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2027-01-01",
+          "price": 7329
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "マザーボード",
+      "socket": "AM4",
+      "memory": "DDR4",
+      "specs": "B550 / AM4 / microATX / DDR4×4 / M.2×2 / 黒基板 / PCIe4.0 x16（対応CPU時、rev要確認）",
+      "stockStatus": "販売中（1/1 17:26 JSTメルカリ公式詳細確認）",
+      "compatibility": {
+        "socket": "AM4",
+        "memory": "DDR4",
+        "bios": "現物rev/BIOS未確認",
+        "support": "AM4 B550 microATX、DDR4 DIMM×4、Ryzen 5000対応BIOS要確認。Rev.1.0–1.3公式はPCIe4.0 x16、M.2×2、5V ARGB、Q-Flash Plus、PWMファン/AIO対応。現物revとBIOS未確認。",
+        "buildExcluded": false
+      },
+      "url": "https://jp.mercari.com/shops/product/2JbhjxGQGZDeXxmWp46kLm",
+      "checkedAt": "2027-01-01",
+      "source": "mercari",
+      "listingId": "2JbhjxGQGZDeXxmWp46kLm",
+      "listingStatus": "販売中",
+      "shippingNote": "送料込み（店舗併売）"
     }
   ]
 }
