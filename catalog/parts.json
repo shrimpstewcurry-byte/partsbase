@@ -1,5 +1,5 @@
 {
-  "count": 708,
+  "count": 709,
   "currency": "JPY",
   "parts": [
     {
@@ -33222,13 +33222,13 @@
       "upgrade": "対象外",
       "warranty": "初期不良対応条件・メーカー保証継承は未確認。",
       "damage": "写真でラベル・端子を確認、シリアル一致。",
-      "memo": "1/1 01:00 JST枠：公式メルカリ詳細で販売中、送料込み7,599円。掲載CDI 9.7.2でCT500MX500SSD1 500.1GB、SN 21032C79F8C5、FW M3CR032（本体ラベル出荷時M3CR023）、100%、246h、106回、ホスト書込630GB、代替NAND・訂正不能・保留・回復不能・CRC・読込/書込/消去失敗の表示値0。実物ラベルSN一致。出品者良1058悪8、1〜2日発送、動作確認記載、速度測定・保証条件は未確認。比較①7,000円の同型は健康96%・8,902h・書込5,835GBで、599円差なら本品の状態が良好。M.2 NVMeが使える場合は既報ADATA LEGEND860 8,480円（健康100%、2h）も優先検討。 1/1 11:00 JST枠：送料込7,399円へ200円値下げ、販売中。",
+      "memo": "1/1 01:00 JST枠：公式メルカリ詳細で販売中、送料込み7,599円。掲載CDI 9.7.2でCT500MX500SSD1 500.1GB、SN 21032C79F8C5、FW M3CR032（本体ラベル出荷時M3CR023）、100%、246h、106回、ホスト書込630GB、代替NAND・訂正不能・保留・回復不能・CRC・読込/書込/消去失敗の表示値0。実物ラベルSN一致。出品者良1058悪8、1〜2日発送、動作確認記載、速度測定・保証条件は未確認。比較①7,000円の同型は健康96%・8,902h・書込5,835GBで、599円差なら本品の状態が良好。M.2 NVMeが使える場合は既報ADATA LEGEND860 8,480円（健康100%、2h）も優先検討。 1/1 11:00 JST枠：送料込7,399円へ200円値下げ、販売中。 1/1 19:00 JST枠：メルカリ公式商品詳細で販売終了（status=sold）確認、7,399円。購入日時未公表。",
       "need": "到着後にCDIとCrystalDiskMarkを確認。保証・初期不良条件未確認。",
       "support": "2.5インチ SATA III 6Gb/s。SATAデータと電源ケーブル必要。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -33238,6 +33238,11 @@
         {
           "date": "2027-01-01",
           "price": 7399
+        },
+        {
+          "date": "2027-01-01",
+          "price": 7399,
+          "status": "売り切れ"
         }
       ],
       "demo": false,
@@ -33246,19 +33251,19 @@
       "socket": "対象外",
       "memory": "対象外",
       "specs": "Crucial MX500 / CT500MX500SSD1 / 500GB / 2.5インチ SATA III 6Gb/s",
-      "stockStatus": "販売中（1/1 11:00 JST枠確認）",
+      "stockStatus": "売り切れ（1/1 19:00 JST枠確認）",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
         "bios": "対象外",
         "support": "2.5インチSATA／SATAデータ・電源ケーブル必要。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m36713845815",
       "checkedAt": "2027-01-01",
       "source": "mercari",
       "listingId": "m36713845815",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "mercari-m38144658601",
@@ -33564,17 +33569,17 @@
       "category": "グラボ",
       "source": "yahoo",
       "store": "Yahoo!フリマ（個人出品）",
-      "price": 22100,
+      "price": 21000,
       "ship": 0,
       "travel": 0,
       "checkedAt": "2027-01-01",
-      "listingStatus": "販売中",
-      "stockStatus": "販売中（1/1 18:23 JST実ページ購入手続き確認）",
+      "listingStatus": "売り切れ",
+      "stockStatus": "売り切れ（1/1 19:00 JST枠確認）",
       "state": "中古・出品者動作確認済み、全映像出力正常の記載。FF15ベンチ画像1920×1080標準品質フルスクリーン12,324点（非常に快適）、i5-9400F、RTX2070、GPU-Z画像8GB GDDR6 Samsung 256bit・2304 shaders確認。",
       "own": "未確保",
       "damage": "やや傷や汚れあり、金属部のくすみ（出品者記載）。2ファンと固定I/Oブラケット・映像端子の写真あり。",
       "warranty": "保証・初期不良返品条件未確認。",
-      "memo": "2027/1/1 18:30 JST枠、17:05出品、22,100円送料込、ゴールド出品者・本人確認・評価194、静岡より1〜2日発送。バイオRE4/レクイエムでゲームプレイ正常、取り外し前FF15完走と全端子正常を出品者記載。1,000〜2,000円クーポンがあれば20,100〜21,100円（本人適用未確認）。24カウントダウンボーナス最大10%は要エントリー、ポイント還元であって値引きではない。直近2060S成約21,000〜24,000円に近く、先に案内したブラケット欠品2060Sより状態・付属が明確。彼女用候補、現メイン2080からの性能アップではない。",
+      "memo": "2027/1/1 18:30 JST枠、17:05出品、22,100円送料込、ゴールド出品者・本人確認・評価194、静岡より1〜2日発送。バイオRE4/レクイエムでゲームプレイ正常、取り外し前FF15完走と全端子正常を出品者記載。1,000〜2,000円クーポンがあれば20,100〜21,100円（本人適用未確認）。24カウントダウンボーナス最大10%は要エントリー、ポイント還元であって値引きではない。直近2060S成約21,000〜24,000円に近く、先に案内したブラケット欠品2060Sより状態・付属が明確。彼女用候補、現メイン2080からの性能アップではない。 1/1 19:00 JST枠：Yahoo!フリマの実ページで18:30購入・21,000円、17:05出品から1時間25分で売却。",
       "need": "型番シール、GPU長、補助電源端子数、電源とケース適合、負荷時温度・VRAMエラー・ファン異音・初期不良対応を確認。",
       "specs": "RTX 2070 TU106 / 8GB GDDR6 Samsung / 256bit / 2304 shaders / PCIe 3.0 x16 / デュアルファン",
       "support": "PCIe x16、写真で2スロットI/Oブラケット、DP×3・HDMI×1・DVI×1を確認。正確な外形・補助電源端子未確認。",
@@ -33583,7 +33588,7 @@
         "memory": "8GB GDDR6",
         "bios": "対象外",
         "support": "PCIe x16、2スロットI/Oブラケットあり。正確な外形・補助電源端子未確認。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "socket": "PCIe",
       "memory": "8GB GDDR6",
@@ -33592,12 +33597,66 @@
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
           "date": "2027-01-01",
           "price": 22100
+        },
+        {
+          "date": "2027-01-01",
+          "price": 21000,
+          "status": "売り切れ"
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "unknownPrice": false
+    },
+    {
+      "id": "yahoo-z760150780",
+      "listingId": "z760150780",
+      "url": "https://paypayfleamarket.yahoo.co.jp/item/z760150780",
+      "name": "Micron DDR4-3200 SO-DIMM 16GB（8GB×2・1Rx16）",
+      "cat": 3,
+      "category": "メモリ",
+      "source": "yahoo",
+      "store": "Yahoo!フリマ（個人出品）",
+      "price": 8240,
+      "ship": 0,
+      "travel": 0,
+      "checkedAt": "2027-01-01",
+      "listingStatus": "販売中",
+      "stockStatus": "販売中（1/1 19:00 JST枠、実ページ購入ボタン確認）",
+      "state": "中古、出品前にMemTest86 PASSと出品者記載。試験結果画像・テスト時間・何周かはなし。写真で同型2枚、8GB 1Rx16、PC4-3200AA-SC0-13、型番MTA4ATF1G64HZ-3G2F1、製造週2141を確認。",
+      "damage": "やや傷や汚れあり。写真で現物両面を確認。",
+      "own": "未確保",
+      "warranty": "初期不良返品・保証条件未確認。",
+      "memo": "1/1 19:00 JST枠。15:02出品、¥8,240送料無料。ゴールド出品者評価1548、本人確認前、神奈川2〜3日発送。24カウントダウンボーナス最大10%対象・要エントリー、ポイント還元で値引きとは別。クーポン1,000〜2,000円適用可能なら7,240〜6,240円（本人適用未確認）。既報SK hynix 1Rx8 9,000円より760円安く、クーポン活用なら差が大きい。1Rx16は1Rx8より一部ゲーム/CPUボトルネックで不利な場合があるため速度重視はSK hynix優先。",
+      "need": "受取後16GB認識・デュアルチャネル・MemTest86確認、初期不良対応とクーポン条件要確認。",
+      "specs": "Micron MTA4ATF1G64HZ-3G2F1 ×2 / 8GB×2 / 1Rx16 / PC4-3200AA SO-DIMM",
+      "support": "ノートPC用260ピンDDR4 SO-DIMM、8GB×2、1Rx16、DDR4-3200 JEDEC 1.2V。IdeaPad Gaming 3 15IMH05はDDR4-2933上限で動作クロックが下がる見込み。デスクトップUDIMM・DDR5非対応。",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "DDR4-3200 SO-DIMM",
+        "bios": "対象外",
+        "support": "ノートPC用260ピンDDR4 SO-DIMM、8GB×2、1Rx16、DDR4-3200 JEDEC 1.2V。IdeaPad Gaming 3 15IMH05はDDR4-2933上限で動作クロックが下がる見込み。デスクトップUDIMM・DDR5非対応。",
+        "buildExcluded": false
+      },
+      "socket": "対象外",
+      "memory": "DDR4-3200 SO-DIMM 8GB×2",
+      "bios": "対象外",
+      "upgrade": "彼女のノートPC向け",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2027-01-01",
+          "price": 8240
         }
       ],
       "demo": false,
