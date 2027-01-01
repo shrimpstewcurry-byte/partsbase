@@ -1,4 +1,4 @@
-PartsBase 581件（円） 同期 2027-01-01T10:54:55+00:00
+PartsBase 581件（円） 同期 2027-01-01T11:01:49+00:00
 ASRock B550M Phantom Gaming 4｜8980｜ドスパラ通販
 MSI MAG A650BNL · 650W Bronze｜5910｜ドスパラ通販
 MONTECH XR (W-DP) White · 白ガラスATXケース｜6980｜ドスパラ通販
@@ -541,7 +541,7 @@ EPOS GSX-1000 USBオーディオアンプ｜11000｜ハードオフ 草加店
 KAYSUDA SP200U USBスピーカーフォン｜3300｜ハードオフ 草加店
 Intel Core i3-8100｜2750｜ハードオフ 草加店
 Crucial CT16G4DFD8266 DDR4-2666 16GB｜11000｜ハードオフ 草加店
-Corsair Vengeance DDR4 8GB×2｜8800｜ハードオフ 草加店
+Corsair Vengeance LPX CMK16GX4M2A2666C16 DDR4-2666 8GB×2｜8800｜ハードオフ 草加店
 Intel Core i7-6700K｜8800｜ハードオフ 草加店
 Corsair ValueSelect CMSO16GX3M2A1333C9 DDR3 8GB×2｜5500｜ハードオフ 草加店
 VIPER DDR4 メモリ｜13200｜ハードオフ 草加店
