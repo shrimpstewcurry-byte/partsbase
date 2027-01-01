@@ -1,5 +1,5 @@
 {
-  "count": 702,
+  "count": 703,
   "currency": "JPY",
   "parts": [
     {
@@ -33307,6 +33307,55 @@
       "source": "mercari",
       "listingId": "m38144658601",
       "listingStatus": "売り切れ"
+    },
+    {
+      "id": "yahoo-z760236894",
+      "name": "SK hynix DDR4-3200 UDIMM 16GB（8GB×2・MemTest86 PASS）",
+      "cat": 3,
+      "store": "Yahoo!フリマ（個人出品）",
+      "price": 7900,
+      "ship": 0,
+      "travel": 0,
+      "state": "中古、出品者動作確認。CPU-Zで16GB・2×64bit・DDR4-3200 CL22、SPD両スロット8GB各1rank。Ryzen 5 3600のMemTest86 v11.1で4周終了、PASS・エラー0、15.9GB・3200MT/s・2chを画像確認。",
+      "own": "未確保",
+      "bios": "対象外",
+      "upgrade": "対象外",
+      "warranty": "購入者環境での動作保証なし、初期不良返品条件は未確認。",
+      "damage": "やや傷や汚れあり。緑基板、現物2枚のラベルとチップ確認。製造週・リビジョン違い。",
+      "memo": "2027/01/01 17:25 JST実ページに購入ボタン、送料込7,900円。17:05出品、評価434本人確認済、2〜3日発送。ラベルとCPU-ZのSPDから、表記は同型とあるが実際は HMA81GU6DJR8N-XN（2020週11、SN34670096）と HMA81GU6CJR8N-XN（2021週22、SN24117D99）の異なるDRAMリビジョン。JEDEC 3200 CL22-22-22-52 1.2Vは一致、ペアで認識・負荷試験済み。24カウントダウンボーナス最大10%対象・要エントリー、ポイント条件/本人適用未確認。1,000〜2,000円クーポン適用なら¥6,900〜5,900（未確認）。MercariのI-O DATA同速度2枚9,890円（テスト画像なし）より安く証拠が強い。",
+      "need": "受取評価前にAM4のA2/B2へ挿し16GB認識、DDR4-3200動作とMemTest86を再確認。クーポンと保証条件は未確認。",
+      "support": "DDR4-3200 JEDEC CL22、1.2V、288ピン非ECC UDIMM、8GB×2、各1Rx8。AM4 B450/B550等のDDR4対応デスクトップ向け。DDR5/AM5、ノートSO-DIMM非互換。",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2027-01-01",
+          "price": 7900
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "category": "メモリ",
+      "socket": "対象外",
+      "memory": "DDR4-3200 UDIMM 8GB×2",
+      "specs": "SK hynix HMA81GU6DJR8N-XN + HMA81GU6CJR8N-XN / DDR4-3200 PC4-25600 / 8GB×2 / 1Rx8 / 1.2V / CL22 / UDIMM",
+      "stockStatus": "販売中（1/1 17:25 JST実ページ購入手続き確認）",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "DDR4-3200 UDIMM",
+        "bios": "対象外",
+        "support": "DDR4-3200 JEDEC CL22、1.2V、288ピン非ECC UDIMM、8GB×2、各1Rx8。AM4 B450/B550等のDDR4対応デスクトップ向け。DDR5/AM5、ノートSO-DIMM非互換。",
+        "buildExcluded": false
+      },
+      "url": "https://paypayfleamarket.yahoo.co.jp/item/z760236894",
+      "checkedAt": "2027-01-01",
+      "source": "yahoo",
+      "listingId": "z760236894",
+      "listingStatus": "販売中",
+      "unknownPrice": false
     }
   ]
 }
