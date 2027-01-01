@@ -1,4 +1,4 @@
-PartsBase 580件（円） 同期 2027-01-01T01:23:43+00:00
+PartsBase 580件（円） 同期 2027-01-01T01:52:28+00:00
 ASRock B550M Phantom Gaming 4｜7980｜ドスパラ通販
 MSI MAG A650BNL · 650W Bronze｜5910｜ドスパラ通販
 MONTECH XR (W-DP) White · 白ガラスATXケース｜6980｜ドスパラ通販
@@ -455,7 +455,7 @@ ASRock B650M Pro RS（白銀ヒートシンク・Aランク・欠品あり）｜
 SUNEAST SE800 512GB SATA SSD（健康度95%・1,877時間）｜7000｜メルカリShops Re:Tech
 折り畳み式卓上VESAモニタースタンド 10～27インチ｜1666｜メルカリShops（オーエープラザ）
 AMD Ryzen 5 8400F（低予算AM5候補）｜11000｜メルカリ（個人出品）
-Crucial MX500 500GB SATA SSD（健康度100%・246時間）｜7599｜メルカリ（個人出品）
+Crucial MX500 500GB SATA SSD（健康度100%・246時間）｜7399｜メルカリ（個人出品）
 Crucial MX500 500GB SATA SSD（動作確認記載・健康度未確認）｜5000｜メルカリ（個人出品）
 ASRock B850M Steel Legend WiFi（白基板・銀ヒートシンク）｜17000｜メルカリ（個人出品）
 アイリスオーヤマ LUCA DA-1040 固定式モニターアーム｜1500｜メルカリ（個人出品）
