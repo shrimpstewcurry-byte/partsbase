@@ -33522,14 +33522,14 @@
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "demo": false,
       "revision": 0,
       "socket": "対象外",
       "memory": "対象外",
-      "checkedAt": "2027-01-01",
-      "listingStatus": "販売中",
+      "checkedAt": "2027-01-02",
+      "listingStatus": "売り切れ",
       "id": "mercari-m17819153550",
       "name": "Lexar NS100 512GB SATA（使用3時間・書込54GB）",
       "store": "メルカリ（個人出品）",
@@ -33538,7 +33538,7 @@
       "state": "中古。CDI正常、使用3時間、8回、書込54GB（消去前）、読み33GB、新規不良ブロック・CRC 0。健康度％表示なし。",
       "warranty": "初期不良返品・メーカー保証継承未確認。",
       "damage": "写真で本体表裏・端子・ラベル確認、SN一致。",
-      "memo": "1/1 18:00 JST枠：公式詳細販売中・送料込み6,980円。実物LNS100-512-A10/SN LCF5402002746、CDI9.8.0の同一SN、FW SN07373、正常（健康度％表示なし）、3h、8回、総読33GB・総書54GB、05新規不良ブロック・C7 CRC 0を画像で確認。消去前測定値。出品者良65悪0、1〜2日発送。動作確認・DiskPart clean all記載。実測速度・初期不良保証は未確認。メーカー https://americas.lexar.com/product/ssd-ns100/ 。既報SATA MX5007399円と419円差、WD SN550 7430円優先も検討。",
+      "memo": "1/1 18:00 JST枠：公式詳細販売中・送料込み6,980円。実物LNS100-512-A10/SN LCF5402002746、CDI9.8.0の同一SN、FW SN07373、正常（健康度％表示なし）、3h、8回、総読33GB・総書54GB、05新規不良ブロック・C7 CRC 0を画像で確認。消去前測定値。出品者良65悪0、1〜2日発送。動作確認・DiskPart clean all記載。実測速度・初期不良保証は未確認。メーカー https://americas.lexar.com/product/ssd-ns100/ 。既報SATA MX5007399円と419円差、WD SN550 7430円優先も検討。 1/2 14:00 JST枠：メルカリ公式詳細で販売終了を確認、候補から除外。売却の正確な時刻は不明。",
       "need": "到着後CDI（消去後の書込量など）とCrystalDiskMarkを確認。初期不良対応は未確認。",
       "support": "2.5インチ SATA III 6Gb/s。SATAデータ・電源ケーブル必要。",
       "history": [
@@ -33548,13 +33548,13 @@
         }
       ],
       "specs": "Lexar NS100 / LNS100-512-A10 / 512GB / 2.5インチ SATA III 6Gb/s",
-      "stockStatus": "販売中（1/1 18:00 JST公式詳細確認）",
+      "stockStatus": "売り切れ（1/2 14:00 JST枠 メルカリ公式詳細確認）",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
         "bios": "対象外",
         "support": "2.5インチ SATA／SATAデータ・電源ケーブル必要。",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m17819153550",
       "source": "mercari",
