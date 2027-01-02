@@ -1,5 +1,5 @@
 {
-  "count": 711,
+  "count": 712,
   "currency": "JPY",
   "parts": [
     {
@@ -33764,6 +33764,55 @@
       "source": "yahoo",
       "listingId": "z759617124",
       "listingStatus": "販売中"
+    },
+    {
+      "id": "mercari-m71782958655",
+      "listingId": "m71782958655",
+      "url": "https://jp.mercari.com/item/m71782958655",
+      "name": "ADATA DDR4-3200 SO-DIMM 16GB（8GB×2）",
+      "cat": 3,
+      "category": "メモリ",
+      "source": "mercari",
+      "store": "メルカリ（個人出品）",
+      "price": 7000,
+      "ship": 0,
+      "travel": 0,
+      "checkedAt": "2027-01-02",
+      "listingStatus": "販売中",
+      "stockStatus": "販売中（1/2 13:30 JST枠、公式詳細）",
+      "state": "中古。Dell Inspiron 15（3520）から32GB増設で取り外し、直前まで正常動作との出品者説明。商品名3200、型番・rank・認識画面・MemTest結果は未確認。",
+      "damage": "目立った傷や汚れなし（出品者分類、画像詳細未確認）。",
+      "own": "未確保",
+      "warranty": "初期不良対応・相性保証未確認。",
+      "memo": "1/2 13:30 JST枠、出品約10分、送料込み7,000円、売主評価良256悪3、1〜2日発送、東京都。昨日売却のMicron 1Rx16 8,240円より1,240円、登録中SK hynix 1Rx8 9,000円より2,000円安い。現物画像は取得できず、同型か1Rx8/1Rx16か未確認。価格優先候補。",
+      "need": "購入前に両ラベル型番・rank・速度と初期不良対応確認。受取後は16GBデュアルチャネル認識・MemTest86確認。",
+      "support": "DDR4 SO-DIMM 260ピン、ノートPC用8GB×2。商品名3200、JEDECプロファイル詳細未確認。Lenovo IdeaPad Gaming 3 15IMH05 i7-10750Hは公式DDR4-2933上限のため対応プロファイルがあれば2933で動く見込み。UDIMM/DDR5非互換。",
+      "specs": "ADATA DDR4-3200（商品名記載）/ SO-DIMM / 8GB×2 / rank・型番未確認",
+      "compatibility": {
+        "socket": "対象外",
+        "memory": "DDR4 SO-DIMM",
+        "bios": "対象外",
+        "support": "DDR4 SO-DIMM 260ピン、ノートPC用8GB×2。商品名3200、JEDECプロファイル詳細未確認。Lenovo IdeaPad Gaming 3 15IMH05 i7-10750Hは公式DDR4-2933上限のため対応プロファイルがあれば2933で動く見込み。UDIMM/DDR5非互換。",
+        "buildExcluded": false
+      },
+      "socket": "対象外",
+      "memory": "DDR4-3200 SO-DIMM 8GB×2",
+      "bios": "対象外",
+      "upgrade": "彼女のノートPC向け",
+      "perf": "未判定",
+      "fps": "",
+      "cool": false,
+      "excluded": false,
+      "checks": [],
+      "history": [
+        {
+          "date": "2027-01-02",
+          "price": 7000
+        }
+      ],
+      "demo": false,
+      "revision": 0,
+      "unknownPrice": false
     }
   ]
 }
