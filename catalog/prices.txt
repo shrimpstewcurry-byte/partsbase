@@ -1,4 +1,4 @@
-PartsBase 581件（円） 同期 2027-01-02T01:51:24+00:00
+PartsBase 582件（円） 同期 2027-01-02T04:22:23+00:00
 ASRock B550M Phantom Gaming 4｜8980｜ドスパラ通販
 MSI MAG A650BNL · 650W Bronze｜5910｜ドスパラ通販
 MONTECH XR (W-DP) White · 白ガラスATXケース｜6980｜ドスパラ通販
@@ -459,6 +459,7 @@ AMD Ryzen 5 8400F（低予算AM5候補）｜11000｜メルカリ（個人出品�
 Lexar NS100 512GB SATA（使用3時間・書込54GB）｜6980｜メルカリ（個人出品）
 ASRock B850M Steel Legend WiFi（白基板・銀ヒートシンク）｜17000｜メルカリ（個人出品）
 ENERMAXケース自作PC · Ryzen 5 2600 / GTX 1080 8GB / DDR4 16GB / SSD 500GB｜30000｜メルカリ（個人出品）
+ADATA DDR4-3200 SO-DIMM 16GB（8GB×2）｜7000｜メルカリ（個人出品）
 Samsung DDR4-3200 SO-DIMM 16GB（8GB×2・OCCT30分エラー0）｜9980｜メルカリ
 SK hynix DDR4-3200 SO-DIMM 16GB（8GB×2・1Rx8）｜9000｜メルカリ
 InWin 303 Black（IW-CF06B）｜3900｜メルカリ
