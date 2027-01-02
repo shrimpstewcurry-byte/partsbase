@@ -22989,13 +22989,13 @@
       "upgrade": "対象外",
       "warranty": "5年（国内正規保証の規定に準ずる）",
       "damage": "",
-      "memo": "販売ページで税込5,910円・送料無料・24時間以内出荷・購入ボタンを確認。ケーブル固定式。PCIe 6+2ピン×2はメーカー仕様。離島等は配送条件を確認。 12/20 19:00 JST枠：ドスパラ通販の購入欄で在庫なし。店舗在庫とは区別。 12/28 19:00 JST枠：同じドスパラ商品ページに税込5,910円、24時間以内出荷、カートに入れる表示が復活。既存の販売終了非表示を解除（電源単品チャット通知停止は継続）。",
+      "memo": "販売ページで税込5,910円・送料無料・24時間以内出荷・購入ボタンを確認。ケーブル固定式。PCIe 6+2ピン×2はメーカー仕様。離島等は配送条件を確認。 12/20 19:00 JST枠：ドスパラ通販の購入欄で在庫なし。店舗在庫とは区別。 12/28 19:00 JST枠：同じドスパラ商品ページに税込5,910円、24時間以内出荷、カートに入れる表示が復活。既存の販売終了非表示を解除（電源単品チャット通知停止は継続）。 1/2 19:00 JST：公式通販購入欄が在庫なし。店舗在庫とは区別し、通販候補から除外（電源単品のチャット通知停止は継続）。",
       "need": "ケースのATX電源規格・配線スペースとGPU補助電源コネクターを確認",
       "support": "標準ATX電源。ケースのATX対応・奥行きと、グラボの補助電源を要確認。",
       "perf": "未判定",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -23004,25 +23004,25 @@
         }
       ],
       "demo": false,
-      "revision": 2,
+      "revision": 3,
       "category": "電源",
       "socket": "対象外",
       "memory": "対象外",
       "specs": "650W / 80 PLUS Bronze / ATX / 奥行き140mm / PCIe 6+2ピン×2 / 非モジュラー",
-      "stockStatus": "販売中（12/28 19:00 JST枠：通販24時間以内出荷・カート確認）",
+      "stockStatus": "売り切れ",
       "compatibility": {
         "socket": "対象外",
         "memory": "対象外",
         "bios": "対象外",
         "support": "標準ATX電源。ケースのATX対応・奥行きと、グラボの補助電源を要確認。",
         "upgrade": "対象外",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://www.dospara.co.jp/SBR83/IC501875.html",
-      "checkedAt": "2026-12-28",
+      "checkedAt": "2027-01-02",
       "source": "dospara",
       "listingId": "IC501875",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "find-hanada-20261211-unknown-left-top",
@@ -32277,7 +32277,7 @@
       "cat": 8,
       "category": "中古完成品",
       "store": "メルカリ（個人出品）",
-      "price": 30000,
+      "price": 34000,
       "ship": 0,
       "travel": 0,
       "state": "中古。タスクマネージャー写真で構成認識を確認。出品者記載で初期化・動作確認済み、Windows 10 Home。負荷テスト未確認。",
@@ -32286,7 +32286,7 @@
       "upgrade": "AM4・BIOSによる",
       "warranty": "出品者は返品不可と記載。初期不良対応未確認。",
       "damage": "ケース外装に使用感。内部・端子の状態未確認。",
-      "memo": "12/29 00:30枠：公式メルカリで送料込み35,000円販売中、出品約15分前。出品者良38悪0。Windowsタスクマネージャー写真にRyzen 5 2600 6C12T、DDR4 16GB(2/4スロット・2667 MT/s)、Samsung SSD 860 EVO 500GB、GTX1080専用8GB。起動・認識証拠あり。電源、MB、負荷テスト、SSD健康、OS版・認証・初期化は未確認。本体のみ、簡易包装。現用5600X/2080より低性能、旧AM4サブ機用途。マザーが対応すればCPU更新の余地あり。 12/29 22:00 JST枠：メルカリ公式詳細がオークション形式・表示30,000円に変化、即購入価格ではないため通常販売一覧と構成計算から除外（売り切れではない）。最新説明はWindows 10 Home、初期化・動作確認済み、電源ケーブル付属、埼玉県ふじみ野市直接引取の値引き可（額未確定）。",
+      "memo": "12/29 00:30枠：公式メルカリで送料込み35,000円販売中、出品約15分前。出品者良38悪0。Windowsタスクマネージャー写真にRyzen 5 2600 6C12T、DDR4 16GB(2/4スロット・2667 MT/s)、Samsung SSD 860 EVO 500GB、GTX1080専用8GB。起動・認識証拠あり。電源、MB、負荷テスト、SSD健康、OS版・認証・初期化は未確認。本体のみ、簡易包装。現用5600X/2080より低性能、旧AM4サブ機用途。マザーが対応すればCPU更新の余地あり。 12/29 22:00 JST枠：メルカリ公式詳細がオークション形式・表示30,000円に変化、即購入価格ではないため通常販売一覧と構成計算から除外（売り切れではない）。最新説明はWindows 10 Home、初期化・動作確認済み、電源ケーブル付属、埼玉県ふじみ野市直接引取の値引き可（額未確定）。 1/2 19:00 JST：メルカリ公式詳細でstatus=sold、オークション形式の表示34,000円。入札不可・販売終了を確認。実際の落札・支払額は未確認。",
       "need": "即購入価格なし、入札・落札額は未確定。電源、マザー、SSD健康、負荷時安定性、初期不良対応を確認。",
       "support": "AM4 Ryzen 5 2600。マザーの正確な型番とBIOS、電源型番・容量・端子、ケース寸法未確認。",
       "perf": "未判定",
@@ -32302,14 +32302,18 @@
         {
           "date": "2026-12-29",
           "price": 30000
+        },
+        {
+          "date": "2027-01-02",
+          "price": 34000
         }
       ],
       "demo": false,
-      "revision": 1,
+      "revision": 2,
       "socket": "AM4",
       "memory": "DDR4 16GB(2枚/2667MT/s認識)",
       "specs": "Ryzen 5 2600 / GTX1080 8GB / DDR4 16GB 2667 / Samsung 860 EVO 500GB SATA / ENERMAXケース / Windows起動画面あり",
-      "stockStatus": "オークション形式（12/29 22:00 JST枠確認、表示30,000円は即購入価格ではない）",
+      "stockStatus": "売り切れ",
       "compatibility": {
         "socket": "AM4",
         "memory": "DDR4 16GB",
@@ -32319,10 +32323,10 @@
         "buildExcluded": true
       },
       "url": "https://jp.mercari.com/item/m51818977463",
-      "checkedAt": "2026-12-29",
+      "checkedAt": "2027-01-02",
       "source": "mercari",
       "listingId": "m51818977463",
-      "listingStatus": "オークション（入札価格）"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "mercari-m29256994645",
@@ -32833,13 +32837,13 @@
       "upgrade": "AM5",
       "warranty": "店舗6ヶ月保証（個別保証条件は店舗規定）。",
       "damage": "表面の刻印7800X3D、裏面接点写真で明らかな大きな破損は見当たらない。微細傷・付属品詳細は未確認。",
-      "memo": "12/31 07:30 JST枠：オフモール実ページでカートボタン、税込39,600円、埼玉県選択時の参考送料600円、計40,200円を確認。発送1〜2日、Bランク、6ヶ月保証。現物写真3枚で表面刻印と裏面接点、袋入りCPUを確認。メルカリ同型の直近成約36,000〜39,000円、現行個人売買41,200〜42,800円（直近調査）に対し保証付きで40,200円は有力。AM5の上位ゲーム用CPU。現用5600XからCPU依存の場面の改善が期待できるがRTX2080のGPU制約がありFPS差を断定しない。AMD公式 https://www.amd.com/ja/products/processors/desktops/ryzen/7000-series/amd-ryzen-7-7800x3d.html 。店舗商品番号1011070000016478。",
+      "memo": "12/31 07:30 JST枠：オフモール実ページでカートボタン、税込39,600円、埼玉県選択時の参考送料600円、計40,200円を確認。発送1〜2日、Bランク、6ヶ月保証。現物写真3枚で表面刻印と裏面接点、袋入りCPUを確認。メルカリ同型の直近成約36,000〜39,000円、現行個人売買41,200〜42,800円（直近調査）に対し保証付きで40,200円は有力。AM5の上位ゲーム用CPU。現用5600XからCPU依存の場面の改善が期待できるがRTX2080のGPU制約がありFPS差を断定しない。AMD公式 https://www.amd.com/ja/products/processors/desktops/ryzen/7000-series/amd-ryzen-7-7800x3d.html 。店舗商品番号1011070000016478。 1/2 19:00 JST：公式商品ページにSOLDOUT表示を確認。表示39,600円＋登録送料600円。購入候補から除外。",
       "need": "AM5対応マザーボード（対応BIOS）、DDR5、AIOのAM5金具、ケース360mmラジエーター対応を確認。負荷試験・付属品・保証の個別条件未確認。",
       "support": "AM5 / DDR5 / 8C16T / Zen 4 / L3 96MB / 120W TDP / PCIe 5.0 / 内蔵Radeon Graphics",
       "perf": "5600XからCPU依存ゲームの最低FPS改善を狙う上位AM5候補。GPU制約時は差が縮む。",
       "fps": "",
       "cool": false,
-      "excluded": false,
+      "excluded": true,
       "checks": [],
       "history": [
         {
@@ -32848,23 +32852,23 @@
         }
       ],
       "demo": false,
-      "revision": 0,
+      "revision": 1,
       "socket": "AM5",
       "memory": "DDR5",
       "specs": "Ryzen 7 7800X3D / Zen 4 / 8C16T / 4.2〜5.0GHz / L3 96MB / TDP120W",
-      "stockStatus": "販売中（12/31 07:30 JST枠・公式実ページ確認）",
+      "stockStatus": "売り切れ",
       "compatibility": {
         "socket": "AM5",
         "memory": "DDR5",
         "bios": "対象マザーボードのCPU対応表・BIOS確認",
         "support": "AM5 / DDR5 / 8C16T / L3 96MB / TDP120W / 内蔵Radeon Graphics",
-        "buildExcluded": false
+        "buildExcluded": true
       },
       "url": "https://netmall.hardoff.co.jp/product/6184922/",
-      "checkedAt": "2026-12-31",
+      "checkedAt": "2027-01-02",
       "source": "offmall",
       "listingId": "6184922",
-      "listingStatus": "販売中"
+      "listingStatus": "売り切れ"
     },
     {
       "id": "mercari-m93217917450",
